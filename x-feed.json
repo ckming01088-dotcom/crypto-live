@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-29T13:09:31+08:00",
+ "asOf": "2026-11-29T14:05:29.227+08:00",
  "source": "X 公开帖快照（含中文译文）",
  "accounts": [
   {
@@ -86,6 +86,20 @@
  ],
  "posts": [
   {
+   "id": "2126907506936946723",
+   "accountId": "elonmusk",
+   "name": "Elon Musk",
+   "zh": "马斯克",
+   "username": "elonmusk",
+   "text": "That’s what she said https://t.co/yEvfdwbRek",
+   "createdAt": "2026-11-29T05:14:00.000Z",
+   "url": "https://x.com/elonmusk/status/2126907506936946723",
+   "kind": "quote",
+   "likes": 3552,
+   "reposts": 593,
+   "textZh": "她就是这么说的 https://t.co/yEvfdwbRek"
+  },
+  {
    "id": "2126893489006797243",
    "accountId": "elonmusk",
    "name": "Elon Musk",
@@ -95,8 +109,8 @@
    "createdAt": "2026-11-29T04:18:18.000Z",
    "url": "https://x.com/elonmusk/status/2126893489006797243",
    "kind": "quote",
-   "likes": 4574,
-   "reposts": 416,
+   "likes": 7095,
+   "reposts": 585,
    "textZh": "俄罗斯人率先进入轨道，但只有美国人走上过月球 https://t.co/XEUoJJBctJ"
   },
   {
@@ -109,8 +123,8 @@
    "createdAt": "2026-11-28T23:01:50.000Z",
    "url": "https://x.com/elonmusk/status/2126813848846123230",
    "kind": "quote",
-   "likes": 7307,
-   "reposts": 945,
+   "likes": 7667,
+   "reposts": 994,
    "textZh": "星链有助于连接学校 https://t.co/fT380DEQcp"
   },
   {
@@ -123,8 +137,8 @@
    "createdAt": "2026-11-28T23:00:19.000Z",
    "url": "https://x.com/elonmusk/status/2126813465587138885",
    "kind": "post",
-   "likes": 30116,
-   "reposts": 2340,
+   "likes": 32460,
+   "reposts": 2525,
    "textZh": "按设计在运作\n谁的意图？\n算了 …"
   },
   {
@@ -137,8 +151,8 @@
    "createdAt": "2026-11-28T22:46:17.000Z",
    "url": "https://x.com/elonmusk/status/2126809937158255086",
    "kind": "quote",
-   "likes": 3932,
-   "reposts": 389,
+   "likes": 4141,
+   "reposts": 404,
    "textZh": "正是如此 https://t.co/gya3qQ1nbj"
   },
   {
@@ -151,8 +165,8 @@
    "createdAt": "2026-11-28T22:20:35.000Z",
    "url": "https://x.com/elonmusk/status/2126803467662426393",
    "kind": "quote",
-   "likes": 4751,
-   "reposts": 518,
+   "likes": 4958,
+   "reposts": 534,
    "textZh": "走廊监督员是有其用意的 https://t.co/OM3VPj4d48"
   },
   {
@@ -165,23 +179,9 @@
    "createdAt": "2026-11-28T21:29:46.000Z",
    "url": "https://x.com/elonmusk/status/2126790680169112061",
    "kind": "quote",
-   "likes": 45123,
-   "reposts": 11718,
+   "likes": 47331,
+   "reposts": 12316,
    "textZh": "跟着钱走：\n\nUSAID 用你们纳税人的钱收买了数千名记者！ https://t.co/g7x9gq4WES"
-  },
-  {
-   "id": "2126789613788316014",
-   "accountId": "elonmusk",
-   "name": "Elon Musk",
-   "zh": "马斯克",
-   "username": "elonmusk",
-   "text": "Don’t mess with 𝕏 https://t.co/rhgrWzx2Fa",
-   "createdAt": "2026-11-28T21:25:32.000Z",
-   "url": "https://x.com/elonmusk/status/2126789613788316014",
-   "kind": "quote",
-   "likes": 8681,
-   "reposts": 1192,
-   "textZh": "别招惹 𝕏 https://t.co/rhgrWzx2Fa"
   },
   {
    "id": "2126567714625880064",
@@ -193,8 +193,8 @@
    "createdAt": "2026-11-28T06:43:47.000Z",
    "url": "https://x.com/cz_binance/status/2126567714625880064",
    "kind": "quote",
-   "likes": 1735,
-   "reposts": 198,
+   "likes": 1749,
+   "reposts": 202,
    "textZh": "受影响的 iOS 版本（18.4–18.7）用户，将在我们生态中大多数能够检测操作系统的应用和网站上看到这条警告弹窗，包括 @TrustWallet、@CoinMarketCap、@PancakeFi、@BnbChain、@BinanceWallet...\n\n我鼓励所有其他加密应用也这样做。每一点努力都有帮助！ https://t.co/5KCcuS93Hq https://t.co/G34jJZNW1C"
   },
   {
@@ -207,7 +207,7 @@
    "createdAt": "2026-11-28T06:20:45.000Z",
    "url": "https://x.com/cz_binance/status/2126561915925414299",
    "kind": "quote",
-   "likes": 702,
+   "likes": 710,
    "reposts": 104,
    "textZh": "今天将与 @ellazhang516 在 EASY Residency Season 5 Demo Day 进行炉边谈话，曼谷时间下午 2:45。欢迎观看直播 👇 https://t.co/VOfe0xBqsf"
   },
@@ -221,7 +221,7 @@
    "createdAt": "2026-11-27T10:58:34.000Z",
    "url": "https://x.com/cz_binance/status/2126269445467422728",
    "kind": "quote",
-   "likes": 1137,
+   "likes": 1140,
    "reposts": 104,
    "textZh": "今天第二场 AMA，在美丽的 Stonehill 高尔夫俱乐部。现场都是很有影响力的人。交流很棒。🙏 https://t.co/yh21husud4"
   },
@@ -235,8 +235,8 @@
    "createdAt": "2026-11-27T10:47:27.000Z",
    "url": "https://x.com/cz_binance/status/2126266645476000044",
    "kind": "quote",
-   "likes": 1649,
-   "reposts": 139,
+   "likes": 1651,
+   "reposts": 140,
    "textZh": "今天两场 AMA 中的第一场。得赶去下一个活动，所以没留下来拍照。明天炉边谈话结束后会做签售，再拍一些自拍。 https://t.co/WNbVmjimQO"
   },
   {
@@ -249,7 +249,7 @@
    "createdAt": "2026-11-27T06:01:51.000Z",
    "url": "https://x.com/cz_binance/status/2126194774931857559",
    "kind": "post",
-   "likes": 5886,
+   "likes": 5887,
    "reposts": 359,
    "textZh": "谁在曼谷？"
   },
@@ -263,8 +263,8 @@
    "createdAt": "2026-11-27T02:32:26.000Z",
    "url": "https://x.com/cz_binance/status/2126142072491245817",
    "kind": "post",
-   "likes": 5621,
-   "reposts": 287,
+   "likes": 5624,
+   "reposts": 288,
    "textZh": "感恩节快乐！🦃"
   },
   {
@@ -277,7 +277,7 @@
    "createdAt": "2026-11-26T12:29:51.000Z",
    "url": "https://x.com/cz_binance/status/2125930030572437822",
    "kind": "quote",
-   "likes": 1985,
+   "likes": 1986,
    "reposts": 176,
    "textZh": "继续建设！ https://t.co/HyXXmgwOuv"
   },
@@ -305,8 +305,8 @@
    "createdAt": "2026-11-29T02:30:01.000Z",
    "url": "https://x.com/justinsuntron/status/2126866238387155292",
    "kind": "quote",
-   "likes": 75,
-   "reposts": 5,
+   "likes": 87,
+   "reposts": 6,
    "textZh": "曼谷第一天很顺利。今天主舞台见。🇹🇭 https://t.co/nqmfNu9Oy7"
   },
   {
@@ -319,7 +319,7 @@
    "createdAt": "2026-11-29T01:58:49.000Z",
    "url": "https://x.com/justinsuntron/status/2126858387673759928",
    "kind": "quote",
-   "likes": 62,
+   "likes": 69,
    "reposts": 3,
    "textZh": "曼谷有不错的阅读地点。📕 https://t.co/qkYWaZ7eX7"
   },
@@ -333,7 +333,7 @@
    "createdAt": "2026-11-28T15:36:19.000Z",
    "url": "https://x.com/justinsuntron/status/2126701732608790899",
    "kind": "quote",
-   "likes": 127,
+   "likes": 128,
    "reposts": 14,
    "textZh": "ethereum:0x4f8e5de400de08b164e7421b3ee387f461becd1a，带有 ETH/WSTETH/WBTC 金库 https://t.co/mj89RtnAdC"
   },
@@ -347,8 +347,8 @@
    "createdAt": "2026-11-28T07:23:59.000Z",
    "url": "https://x.com/justinsuntron/status/2126577829307654434",
    "kind": "post",
-   "likes": 4860,
-   "reposts": 519,
+   "likes": 4913,
+   "reposts": 526,
    "textZh": "今天这起 WLFI 事件，不过是内部循环借贷套现、内部人违规出售、违法冻结投资者资产以及投资者欺诈的又一次上演。我呼吁各大交易所、监管机构、司法机关和法院，尽快对 WLFI 和 USD1 采取相关措施，包括但不限于发布警示名单、即刻下架、限制充值，以及要求披露违法资金去向。相关团队成员已经在批量删除社交媒体和相关沟通信息，试图掩盖罪行。行动刻不容缓。"
   },
   {
@@ -361,8 +361,8 @@
    "createdAt": "2026-11-28T07:23:00.000Z",
    "url": "https://x.com/justinsuntron/status/2126577582841954410",
    "kind": "post",
-   "likes": 4862,
-   "reposts": 528,
+   "likes": 4879,
+   "reposts": 533,
    "textZh": "今天这起 WLFI 事件，不过是内部循环借贷套现、内部人违规出售、违法冻结投资者资产以及投资者欺诈的又一次上演。我呼吁各大交易所、监管机构、司法机关和法院尽快对 WLFI 和 USD1 采取行动，包括但不限于发布警示名单、即刻下架、限制充值，以及要求披露违法资金的去向。相关团队成员已经在批量删除社交媒体和沟通内容，试图掩盖罪行。行动刻不容缓。"
   },
   {
@@ -403,8 +403,8 @@
    "createdAt": "2026-11-28T17:29:41.000Z",
    "url": "https://x.com/saylor/status/2126730262054883547",
    "kind": "post",
-   "likes": 2943,
-   "reposts": 270,
+   "likes": 3011,
+   "reposts": 274,
    "textZh": "挣脱束缚 https://t.co/4PAjlJNwTH"
   },
   {
@@ -417,8 +417,8 @@
    "createdAt": "2026-11-27T14:43:25.000Z",
    "url": "https://x.com/saylor/status/2126326029728063994",
    "kind": "post",
-   "likes": 4523,
-   "reposts": 372,
+   "likes": 4532,
+   "reposts": 374,
    "textZh": "11 月 25 日，作为美元信贷三个月基准的 13 周美国国债（IRX）报价贴现率为 4.16%。Stretch（$STRC）的有效收益率为 12.24%。我们的目标是让 Stretch 成为建立在比特币之上的数字信贷的三个月基准。"
   },
   {
@@ -501,7 +501,7 @@
    "createdAt": "2026-11-27T16:45:53.000Z",
    "url": "https://x.com/ColeMacro/status/2126356850128126323",
    "kind": "quote",
-   "likes": 1569,
+   "likes": 1570,
    "reposts": 180,
    "textZh": "美元最大化主义者们，该认输了。不存在可以无代价贬值的货币。这是你们自找的。你们以为可以花自己没有的钱，把差额印出来，还能让美元永远充当世界储备货币。货币史上没有任何依据支撑这种幻想。 https://t.co/mU9zhPJsD7"
   },
@@ -529,7 +529,7 @@
    "createdAt": "2026-11-25T18:40:17.000Z",
    "url": "https://x.com/ColeMacro/status/2125660862216372239",
    "kind": "quote",
-   "likes": 612,
+   "likes": 613,
    "reposts": 44,
    "textZh": "流动性紧缩越深，我越预期比特币在未来几年会涨得更高。我们有意把 $ASST 的结构做成能够应对这样的时刻。\n\n美联储 @federalreserve 和财政部 @USTreasury 越快纠正政策错误，对美元越有利。比特币无论如何都会赢，但在出现我们现在看到的这类政策错误时，实际上会赢得更快。\n\n系好安全带，享受这把弹弓正在积蓄的张力。 https://t.co/dRFN7a8PTR"
   },
@@ -595,13 +595,13 @@
    "name": "LEI",
    "zh": "市场备忘",
    "username": "TheMarketMemo",
-   "text": "本週末的開放式問答中有不少讀者認為美股市場見底了，抄底的意願很強。\n\n從趨勢交易的角度看，下降趨勢要轉為上升趨勢，須經過幾個步驟：\n1）價格站上短期移動平均線，\n2）短期移動平均線拐頭向上運行，\n3）中期移動平均線進行多頭交叉\n⋯⋯趨勢就是這樣一步一步走出來的。",
+   "text": "本週末的開放式問答中有不少讀者認為美股市場見底了，抄底的意願很強。\n\n從趨勢交易的角度看，下降趨勢要轉為上升趨勢，須經過幾個步驟：\n1）價格站上短期移動平均線，\n2）短期移動平均線拐頭向上運行，\n3）中期移動平均線進行多頭交叉\n⋯⋯趨勢就是這樣一步一步走出來的。  \n\n所以，我們不需要判斷絕對的底部，放棄抄底的想法，而是跟隨趨勢，走一步做一步即可。",
    "createdAt": "2026-11-29T04:30:07.000Z",
    "url": "https://x.com/TheMarketMemo/status/2126896463716446668",
    "kind": "post",
-   "likes": 72,
-   "reposts": 4,
-   "textZh": "本周末的开放式问答中有不少读者认为美股市场见底了，抄底的意愿很强。\n\n从趋势交易的角度看，下降趋势要转为上升趋势，须经过几个步骤：\n1）价格站上短期移动平均线，\n2）短期移动平均线拐头向上运行，\n3）中期移动平均线进行多头交叉\n⋯⋯趋势就是这样一步一步走出来的。"
+   "likes": 150,
+   "reposts": 8,
+   "textZh": "本周末的开放式问答中有不少读者认为美股市场见底了，抄底的意愿很强。\n\n从趋势交易的角度看，下降趋势要转为上升趋势，须经过几个步骤：\n1）价格站上短期移动平均线，\n2）短期移动平均线拐头向上运行，\n3）中期移动平均线进行多头交叉\n⋯⋯趋势就是这样一步一步走出来的。  \n\n所以，我们不需要判断绝对的底部，放弃抄底的想法，而是跟随趋势，走一步做一步即可。"
   },
   {
    "id": "2126581658447212816",
@@ -613,7 +613,7 @@
    "createdAt": "2026-11-28T07:39:12.000Z",
    "url": "https://x.com/TheMarketMemo/status/2126581658447212816",
    "kind": "post",
-   "likes": 80,
+   "likes": 81,
    "reposts": 2,
    "textZh": "周末开放式问答：你在投资/交易中遇到的问题，我将尽力回复。"
   },
@@ -627,8 +627,8 @@
    "createdAt": "2026-11-28T03:00:02.000Z",
    "url": "https://x.com/TheMarketMemo/status/2126511406073983014",
    "kind": "post",
-   "likes": 409,
-   "reposts": 44,
+   "likes": 411,
+   "reposts": 46,
    "textZh": "首先我想表达一个观点：相信一个故事，或者说「用信仰做投资」，本质上是一种懒惰。 https://t.co/Uo8rcsTMdo"
   },
   {
@@ -697,7 +697,7 @@
    "createdAt": "2026-11-29T00:47:21.000Z",
    "url": "https://x.com/Jackyi_ld/status/2126840404423450756",
    "kind": "post",
-   "likes": 87,
+   "likes": 91,
    "reposts": 4,
    "textZh": "高手常死于抄底和杠杆，其实少了一句前提，是不会止盈止损的高手，往往会在舍不得和犹豫中错过操作机会。所有的下跌不可能是一根直线，连印度A股市都大反弹了，美股也迎来了下跌中的反弹，加密资产再弱也会有反弹机会，只是这次反弹后建议清理杠杆和保留现金策略。"
   },
@@ -711,7 +711,7 @@
    "createdAt": "2026-11-27T03:13:02.000Z",
    "url": "https://x.com/Jackyi_ld/status/2126152289971044478",
    "kind": "post",
-   "likes": 127,
+   "likes": 128,
    "reposts": 2,
    "textZh": "昨晚当面跟胡海泉兄求证A股亏损，他说完全没有的事情，他从不炒股票，谣言越传越离谱，他甚至辟谣了也没用。谣言主要是满足了自媒体和亏损股民，至于真相已经不重要了，互联网只相信自己愿意相信的。比特币跌多了就会有反弹，上次从55反弹到64，这次从57反弹有机会到66～68附近。不过整体趋势没有变，执行现金策略，挣到反弹就撤，防范极端金融风险。另外X粉丝过十万，感谢大家关注交流和共同进步。"
   },
