@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-30T15:03:34.982+08:00",
+ "asOf": "2026-11-30T16:11:25.625+08:00",
  "source": "X 公开帖快照（含中文译文）",
  "accounts": [
   {
@@ -296,6 +296,20 @@
    "textZh": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement…"
   },
   {
+   "id": "2127306507369021840",
+   "name": "H.E. Justin Sun 👨‍🚀 🌞",
+   "zh": "孙宇晨",
+   "username": "justinsuntron",
+   "accountId": "justinsuntron",
+   "text": "小 TRX 来了 https://t.co/Etwjjv9t0L",
+   "createdAt": "2026-11-30T07:39:29.000Z",
+   "url": "https://x.com/justinsuntron/status/2127306507369021840",
+   "kind": "quote",
+   "likes": 46,
+   "reposts": 4,
+   "textZh": "小 TRX 来了 https://t.co/Etwjjv9t0L"
+  },
+  {
    "id": "2127040994642477444",
    "name": "H.E. Justin Sun 👨‍🚀 🌞",
    "zh": "孙宇晨",
@@ -378,20 +392,6 @@
    "likes": 155,
    "reposts": 26,
    "textZh": "ethereum:0x4f8e5de400de08b164e7421b3ee387f461becd1a，带有 ETH/WSTETH/WBTC 金库 https://t.co/mj89RtnAdC"
-  },
-  {
-   "id": "2126577829307654434",
-   "name": "H.E. Justin Sun 👨‍🚀 🌞",
-   "zh": "孙宇晨",
-   "username": "justinsuntron",
-   "accountId": "justinsuntron",
-   "text": "今天这起 WLFI 事件，不过是内部循环借贷套现、内部人违规出售、违法冻结投资者资产以及投资者欺诈的又一次上演。我呼吁各大交易所、监管机构、司法机关和法院，尽快对 WLFI 和 USD1 采取相关措施，包括但不限于发布警示名单、即刻下架、限制充值，以及要求披露违法资金去向。相关团队成员已经在批量删除社交媒体和相关沟通信息，试图掩盖罪行。行动刻不容缓。",
-   "createdAt": "2026-11-28T07:23:59.000Z",
-   "url": "https://x.com/justinsuntron/status/2126577829307654434",
-   "kind": "original",
-   "likes": 5635,
-   "reposts": 684,
-   "textZh": "今天这起 WLFI 事件，不过是内部循环借贷套现、内部人违规出售、违法冻结投资者资产以及投资者欺诈的又一次上演。我呼吁各大交易所、监管机构、司法机关和法院，尽快对 WLFI 和 USD1 采取相关措施，包括但不限于发布警示名单、即刻下架、限制充值，以及要求披露违法资金去向。相关团队成员已经在批量删除社交媒体和相关沟通信息，试图掩盖罪行。行动刻不容缓。"
   },
   {
    "id": "2127032751249392051",
