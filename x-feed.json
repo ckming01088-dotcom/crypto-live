@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-30T16:11:25.625+08:00",
+ "asOf": "2026-11-30T18:05:10.566+08:00",
  "source": "X 公开帖快照（含中文译文）",
  "accounts": [
   {
@@ -296,6 +296,20 @@
    "textZh": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement…"
   },
   {
+   "id": "2127338634923970696",
+   "name": "H.E. Justin Sun 👨‍🚀 🌞",
+   "zh": "孙宇晨",
+   "username": "justinsuntron",
+   "accountId": "justinsuntron",
+   "text": "What a week in Bangkok. Thank you to everyone who made it happen. 🇹🇭 https://t.co/E8vZq2W1DV",
+   "createdAt": "2026-11-30T09:47:09.000Z",
+   "url": "https://x.com/justinsuntron/status/2127338634923970696",
+   "kind": "quote",
+   "likes": 28,
+   "reposts": 3,
+   "textZh": "曼谷的这一周太棒了。感谢所有促成这一切的人。🇹🇭 https://t.co/E8vZq2W1DV"
+  },
+  {
    "id": "2127306507369021840",
    "name": "H.E. Justin Sun 👨‍🚀 🌞",
    "zh": "孙宇晨",
@@ -378,20 +392,6 @@
    "likes": 142,
    "reposts": 16,
    "textZh": "曼谷有不错的阅读地点。📕 https://t.co/qkYWaZ7eX7"
-  },
-  {
-   "id": "2126701732608790899",
-   "name": "H.E. Justin Sun 👨‍🚀 🌞",
-   "zh": "孙宇晨",
-   "username": "justinsuntron",
-   "accountId": "justinsuntron",
-   "text": "ethereum:0x4f8e5de400de08b164e7421b3ee387f461becd1a with ETH/WSTETH/WBTC vault https://t.co/mj89RtnAdC",
-   "createdAt": "2026-11-28T15:36:19.000Z",
-   "url": "https://x.com/justinsuntron/status/2126701732608790899",
-   "kind": "quote",
-   "likes": 155,
-   "reposts": 26,
-   "textZh": "ethereum:0x4f8e5de400de08b164e7421b3ee387f461becd1a，带有 ETH/WSTETH/WBTC 金库 https://t.co/mj89RtnAdC"
   },
   {
    "id": "2127032751249392051",
