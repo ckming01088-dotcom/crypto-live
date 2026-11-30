@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-30T18:05:10.566+08:00",
+ "asOf": "2026-11-30T21:09:48.344+08:00",
  "source": "X 公开帖快照（含中文译文）",
  "accounts": [
   {
@@ -394,6 +394,20 @@
    "textZh": "曼谷有不错的阅读地点。📕 https://t.co/qkYWaZ7eX7"
   },
   {
+   "id": "2127388006688669732",
+   "name": "Michael Saylor",
+   "zh": "Saylor",
+   "username": "saylor",
+   "accountId": "saylor",
+   "text": "Strategy has acquired 1,195 $BTC and repurchased $227M of $STRC. As of 11/29/26, we hold 852,500 BTC and $4.5B of USD Assets. $MSTR https://t.co/Pf8oftYezi",
+   "createdAt": "2026-11-30T13:03:20.000Z",
+   "url": "https://x.com/saylor/status/2127388006688669732",
+   "kind": "original",
+   "likes": 625,
+   "reposts": 96,
+   "textZh": "Strategy 已购入 1,195 $BTC，并回购了 $227M 的 $STRC。截至 11/29/26，我们持有 852,500 BTC 以及 $4.5B 的美元资产。$MSTR https://t.co/Pf8oftYezi"
+  },
+  {
    "id": "2127032751249392051",
    "name": "Michael Saylor",
    "zh": "Saylor",
@@ -478,18 +492,18 @@
    "textZh": "Stretch（$STRC）过去一年回报率为 13.24%，在本次对比中胜过全部七只固定收益 ETF。最接近的是短期国债，回报率为 3.67%。所有回报均包含分红。 https://t.co/5aLFmek8ah"
   },
   {
-   "id": "2125574561735520444",
-   "name": "Michael Saylor",
-   "zh": "Saylor",
-   "username": "saylor",
-   "accountId": "saylor",
-   "text": "Stretch ($STRC) returned 13% over the past year, leading all six benchmarks shown. The S&P 500 ETF gained 9%, while Bitcoin fell 32%. https://t.co/e7eSGCJUWk",
-   "createdAt": "2026-11-25T12:57:21.000Z",
-   "url": "https://x.com/saylor/status/2125574561735520444",
+   "id": "2127387704283599107",
+   "name": "Matt Cole",
+   "zh": "Cole",
+   "username": "ColeMacro",
+   "accountId": "ColeMacro",
+   "text": "Strive acquired 48 $BTC for $3M at an average cost of $62,257 per bitcoin, bringing total holdings to ₿43,452.\n\n$ASST $SATA $SATS https://t.co/oJTrePzCqR",
+   "createdAt": "2026-11-30T13:02:08.000Z",
+   "url": "https://x.com/ColeMacro/status/2127387704283599107",
    "kind": "original",
-   "likes": 3263,
-   "reposts": 265,
-   "textZh": "过去一年，Stretch（$STRC）回报率为 13%，在所示的六个基准中领先。标普 500 ETF 上涨了 9%，而比特币下跌了 32%。https://t.co/e7eSGCJUWk"
+   "likes": 105,
+   "reposts": 20,
+   "textZh": "Strive 以 $3M 购入 48 $BTC，平均成本为每枚比特币 $62,257，使总持仓达到 ₿43,452。\n\n$ASST $SATA $SATS https://t.co/oJTrePzCqR"
   },
   {
    "id": "2127025511838949538",
@@ -574,20 +588,6 @@
    "likes": 203,
    "reposts": 24,
    "textZh": "我上了 @MoneyLevelsShow，讨论美国债务危机、什么可能迫使美联储采取行动、Strive 的比特币策略、量子风险，以及为何机构对比特币的采用仍处于更早阶段，并且进展比多数投资者以为的更积极。\n\n时间戳\n0:00 - 我在 CalPERS 的背景\n1:47 - 我为何开始担忧债务危机\n4:05 - 美国国债的需求是否充足？\n6:49 - 什么可能迫使美联储介入？\n8:16 - 什么会触发新一轮政策回应？\n11:13 - 美联储是否在为政策失误做铺垫？\n13:07 - 在如此高的债务水平下，健全货币政策能否奏效？\n16:04 - AI 可能如何影响政府财政\n19:27 - AI 是否又是一场互联网泡沫？\n23:24 - Strive 的比特币储备模式如何运作\n25:49 - Strive 为何使用优先股\n29:17 - Strive 如何为其优先股股息筹资\n31:42 - 量子计算是否对比特币构成威胁？\n35:10 - AI、黑客攻击与比特币安全\n40:12 - 比特币采用的现状\n41:37 - 为何机构采用可能仍处于早期\n45:25 - 代币化、黄金与资本市场的未来\n\n$ASST $SATA $SATS https://t.co/LU8yW9WQwq"
-  },
-  {
-   "id": "2125031471249498608",
-   "name": "Matt Cole",
-   "zh": "Cole",
-   "username": "ColeMacro",
-   "accountId": "ColeMacro",
-   "text": "Strive is guided by what we believe will maximize long-term value for $ASST shareholders. Our approach reflects factors specific to us, including the size of our balance sheet and the deep liquidity in our securities. That has allowed us to keep our amplification ratio high, pay fair market yields on our preferreds to support it, and minimize common equity issuance when we believe our shares are undervalued.\n\nI joined @TylerCompiler at @BTCtreasuries to discuss the thinking behind that approach and much more. If you own $ASST, $SATA, or $SATS, I think you’ll find this conversation valuable. https://t.co/rdiBKqOkkr",
-   "createdAt": "2026-11-24T00:59:18.000Z",
-   "url": "https://x.com/ColeMacro/status/2125031471249498608",
-   "kind": "quote",
-   "likes": 500,
-   "reposts": 52,
-   "textZh": "Strive 以我们认为能最大化 $ASST 股东长期价值的原则为指引。我们的做法反映了自身的具体情况，包括资产负债表的规模，以及我们证券所具有的充裕流动性。这使我们能够把放大比率保持在高位，按公允市场水平支付优先股收益以支持这一杠杆，并在我们认为普通股被低估时尽量减少普通股发行。\n\n我与 @TylerCompiler 一起做客 @BTCtreasuries，讨论了这一思路背后的考虑以及更多内容。如果你持有 $ASST、$SATA 或 $SATS，我想你会觉得这次交流很有价值。 https://t.co/rdiBKqOkkr"
   },
   {
    "id": "2126896463716446668",
