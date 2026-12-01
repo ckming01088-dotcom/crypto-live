@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-01T08:12:25.255+08:00",
+ "asOf": "2026-12-01T09:07:06.481+08:00",
  "source": "X 公开帖快照（含中文译文）",
  "accounts": [
   {
@@ -95,8 +95,8 @@
    "createdAt": "2026-11-30T23:13:05.000Z",
    "url": "https://x.com/elonmusk/status/2127541454490730841",
    "kind": "quote",
-   "likes": 11477,
-   "reposts": 840,
+   "likes": 19631,
+   "reposts": 1314,
    "textZh": "太燃了 😂 https://t.co/MNsLt7qLXG"
   },
   {
@@ -109,8 +109,8 @@
    "createdAt": "2026-11-30T16:56:00.000Z",
    "url": "https://x.com/elonmusk/status/2127446558535028880",
    "kind": "quote",
-   "likes": 55187,
-   "reposts": 4602,
+   "likes": 59266,
+   "reposts": 4996,
    "textZh": "确实如此，有人向我们提出使用强制征收权，但我们拒绝使用，也没有向房主施压逼他们出售 https://t.co/GncDqPWzGL"
   },
   {
@@ -123,8 +123,8 @@
    "createdAt": "2026-11-30T16:51:42.000Z",
    "url": "https://x.com/elonmusk/status/2127445477880979782",
    "kind": "quote",
-   "likes": 53453,
-   "reposts": 13451,
+   "likes": 57037,
+   "reposts": 14386,
    "textZh": "USAID 把你们的 $2.5B 送给了塔利班 https://t.co/cpjm2xXOg1"
   },
   {
@@ -137,8 +137,8 @@
    "createdAt": "2026-11-30T15:43:37.000Z",
    "url": "https://x.com/elonmusk/status/2127428344585114036",
    "kind": "quote",
-   "likes": 7664,
-   "reposts": 1068,
+   "likes": 7991,
+   "reposts": 1125,
    "textZh": "Starlink 能拯救生命 https://t.co/T0MzPUVTTP"
   },
   {
@@ -151,8 +151,8 @@
    "createdAt": "2026-11-30T15:40:04.000Z",
    "url": "https://x.com/elonmusk/status/2127427450988892245",
    "kind": "quote",
-   "likes": 78171,
-   "reposts": 12662,
+   "likes": 82993,
+   "reposts": 13462,
    "textZh": "USAID 在非洲造成了巨大伤害 https://t.co/QfkfUmmtEL"
   },
   {
@@ -165,8 +165,8 @@
    "createdAt": "2026-11-30T06:52:26.000Z",
    "url": "https://x.com/elonmusk/status/2127294666638839825",
    "kind": "quote",
-   "likes": 4927,
-   "reposts": 613,
+   "likes": 5006,
+   "reposts": 632,
    "textZh": "雇佣 Grok @Bot https://t.co/pDzogos3Uj"
   },
   {
@@ -179,9 +179,23 @@
    "createdAt": "2026-11-30T04:58:49.000Z",
    "url": "https://x.com/elonmusk/status/2127266074580426900",
    "kind": "quote",
-   "likes": 41340,
-   "reposts": 2276,
+   "likes": 42335,
+   "reposts": 2340,
    "textZh": "太经典了 😂 https://t.co/nrjawSlfjl"
+  },
+  {
+   "id": "2127556840234119292",
+   "name": "CZ 🔶 BNB",
+   "zh": "赵长鹏",
+   "username": "cz_binance",
+   "accountId": "cz_binance",
+   "text": "TLDR\n\nA method of protecting data with complex encryption... unsolvable by quantum computers. \n\nmaking cryptographic security harder to attack.\n\nThe results do not have practical, real-world consequences for today’s security systems. https://t.co/ZA1PQe5kXC",
+   "createdAt": "2026-12-01T00:14:13.000Z",
+   "url": "https://x.com/cz_binance/status/2127556840234119292",
+   "kind": "quote",
+   "likes": 718,
+   "reposts": 64,
+   "textZh": "太长不看\n\n一种用复杂加密保护数据的方法……量子计算机也无法破解。\n\n让密码学安全更难被攻击。\n\n这些结果对当今的安全系统没有实际的、现实世界的影响。 https://t.co/ZA1PQe5kXC"
   },
   {
    "id": "2126998688317034870",
@@ -193,8 +207,8 @@
    "createdAt": "2026-11-29T11:16:19.000Z",
    "url": "https://x.com/cz_binance/status/2126998688317034870",
    "kind": "quote",
-   "likes": 1409,
-   "reposts": 68,
+   "likes": 1414,
+   "reposts": 69,
    "textZh": "这是给演讲者用的音箱。连我都有一个。🤣 https://t.co/301sBUDhfx"
   },
   {
@@ -207,7 +221,7 @@
    "createdAt": "2026-11-28T06:43:47.000Z",
    "url": "https://x.com/cz_binance/status/2126567714625880064",
    "kind": "quote",
-   "likes": 1933,
+   "likes": 1935,
    "reposts": 223,
    "textZh": "受影响的 iOS 版本（18.4–18.7）用户，将在我们生态中大多数能够检测操作系统的应用和网站上看到这条警告弹窗，包括 @TrustWallet、@CoinMarketCap、@PancakeFi、@BnbChain、@BinanceWallet...\n\n我鼓励所有其他加密应用也这样做。每一点努力都有帮助！ https://t.co/5KCcuS93Hq https://t.co/G34jJZNW1C"
   },
@@ -221,7 +235,7 @@
    "createdAt": "2026-11-28T06:20:45.000Z",
    "url": "https://x.com/cz_binance/status/2126561915925414299",
    "kind": "quote",
-   "likes": 821,
+   "likes": 822,
    "reposts": 114,
    "textZh": "今天将与 @ellazhang516 在 EASY Residency Season 5 Demo Day 进行炉边谈话，曼谷时间下午 2:45。欢迎观看直播 👇 https://t.co/VOfe0xBqsf"
   },
@@ -268,20 +282,6 @@
    "textZh": "谁在曼谷？"
   },
   {
-   "id": "2126142072491245817",
-   "name": "CZ 🔶 BNB",
-   "zh": "赵长鹏",
-   "username": "cz_binance",
-   "accountId": "cz_binance",
-   "text": "Happy Thanksgiving! 🦃",
-   "createdAt": "2026-11-27T02:32:26.000Z",
-   "url": "https://x.com/cz_binance/status/2126142072491245817",
-   "kind": "original",
-   "likes": 5627,
-   "reposts": 285,
-   "textZh": "感恩节快乐！🦃"
-  },
-  {
    "id": "2117719664008851609",
    "name": "Donald J. Trump",
    "zh": "特朗普",
@@ -305,7 +305,7 @@
    "createdAt": "2026-11-30T09:47:09.000Z",
    "url": "https://x.com/justinsuntron/status/2127338634923970696",
    "kind": "quote",
-   "likes": 206,
+   "likes": 212,
    "reposts": 22,
    "textZh": "曼谷的这一周太棒了。感谢所有促成这一切的人。🇹🇭 https://t.co/E8vZq2W1DV"
   },
@@ -319,7 +319,7 @@
    "createdAt": "2026-11-30T07:39:29.000Z",
    "url": "https://x.com/justinsuntron/status/2127306507369021840",
    "kind": "quote",
-   "likes": 200,
+   "likes": 203,
    "reposts": 14,
    "textZh": "小 TRX 来了 https://t.co/Etwjjv9t0L"
   },
@@ -333,7 +333,7 @@
    "createdAt": "2026-11-29T14:04:26.000Z",
    "url": "https://x.com/justinsuntron/status/2127040994642477444",
    "kind": "original",
-   "likes": 532,
+   "likes": 533,
    "reposts": 46,
    "textZh": "很高兴今天在 #BinanceBlockchainWeek 主舞台颁发 Blockchain 100 大奖。\n\n祝贺 Longform 奖和 Rising Star 奖得主！🏆 https://t.co/h8eb8ix9tC"
   },
@@ -347,7 +347,7 @@
    "createdAt": "2026-11-29T12:47:35.000Z",
    "url": "https://x.com/justinsuntron/status/2127021655314870521",
    "kind": "quote",
-   "likes": 480,
+   "likes": 481,
    "reposts": 36,
    "textZh": "还在路上 https://t.co/4ptR16zX4f"
   },
@@ -361,7 +361,7 @@
    "createdAt": "2026-11-29T09:35:54.000Z",
    "url": "https://x.com/justinsuntron/status/2126973417312366745",
    "kind": "original",
-   "likes": 274,
+   "likes": 275,
    "reposts": 37,
    "textZh": "我与 @TrustWallet 的 Felix 以及 @AltcoinDaily 在 #BinanceBlockchainWeek 的闭幕炉边谈话中的一个瞬间。 https://t.co/I0XvEH5ara"
   },
@@ -375,7 +375,7 @@
    "createdAt": "2026-11-29T02:30:01.000Z",
    "url": "https://x.com/justinsuntron/status/2126866238387155292",
    "kind": "quote",
-   "likes": 212,
+   "likes": 213,
    "reposts": 29,
    "textZh": "曼谷第一天很顺利。今天主舞台见。🇹🇭 https://t.co/nqmfNu9Oy7"
   },
@@ -403,8 +403,8 @@
    "createdAt": "2026-11-30T13:03:20.000Z",
    "url": "https://x.com/saylor/status/2127388006688669732",
    "kind": "original",
-   "likes": 11303,
-   "reposts": 1120,
+   "likes": 11428,
+   "reposts": 1134,
    "textZh": "Strategy 已购入 1,195 $BTC，并回购了 $227M 的 $STRC。截至 11/29/26，我们持有 852,500 BTC 以及 $4.5B 的美元资产。$MSTR https://t.co/Pf8oftYezi"
   },
   {
@@ -417,8 +417,8 @@
    "createdAt": "2026-11-29T13:31:40.000Z",
    "url": "https://x.com/saylor/status/2127032751249392051",
    "kind": "original",
-   "likes": 12880,
-   "reposts": 1047,
+   "likes": 12912,
+   "reposts": 1049,
    "textZh": "这些点都能对上。 https://t.co/45uTF8ure6"
   },
   {
@@ -431,7 +431,7 @@
    "createdAt": "2026-11-28T17:29:41.000Z",
    "url": "https://x.com/saylor/status/2126730262054883547",
    "kind": "original",
-   "likes": 4320,
+   "likes": 4323,
    "reposts": 406,
    "textZh": "挣脱束缚 https://t.co/4PAjlJNwTH"
   },
@@ -445,8 +445,8 @@
    "createdAt": "2026-11-27T14:43:25.000Z",
    "url": "https://x.com/saylor/status/2126326029728063994",
    "kind": "original",
-   "likes": 4643,
-   "reposts": 381,
+   "likes": 4644,
+   "reposts": 380,
    "textZh": "11 月 25 日，作为美元信贷三个月基准的 13 周美国国债（IRX）报价贴现率为 4.16%。Stretch（$STRC）的有效收益率为 12.24%。我们的目标是让 Stretch 成为建立在比特币之上的数字信贷的三个月基准。"
   },
   {
@@ -459,7 +459,7 @@
    "createdAt": "2026-11-26T17:43:30.000Z",
    "url": "https://x.com/saylor/status/2126008963850518995",
    "kind": "original",
-   "likes": 3546,
+   "likes": 3548,
    "reposts": 451,
    "textZh": "修好货币，修好世界 https://t.co/oDMci9tM6D"
   },
@@ -487,8 +487,8 @@
    "createdAt": "2026-11-25T14:53:08.000Z",
    "url": "https://x.com/saylor/status/2125603699204497670",
    "kind": "original",
-   "likes": 2620,
-   "reposts": 279,
+   "likes": 2621,
+   "reposts": 278,
    "textZh": "Stretch（$STRC）过去一年回报率为 13.24%，在本次对比中胜过全部七只固定收益 ETF。最接近的是短期国债，回报率为 3.67%。所有回报均包含分红。 https://t.co/5aLFmek8ah"
   },
   {
@@ -501,7 +501,7 @@
    "createdAt": "2026-11-30T17:58:38.000Z",
    "url": "https://x.com/ColeMacro/status/2127462320414826573",
    "kind": "quote",
-   "likes": 294,
+   "likes": 307,
    "reposts": 32,
    "textZh": "如果你是比特币多头，那么今天能提高净 BPS 的做法，往往在长期会降低净 BPS，反之亦然。净 BPS 是一项有用的指标，但不是成功经营一家公司的可行主要视角。\n\n从纯数学的角度看我们的普通股，我今天宁愿卖掉比特币并回购 $ASST，而不是反过来做。这将在比特币极其便宜的当下提高我们的放大比率和总 BPS，并且如果比特币多头逻辑成立，能为普通股投资者在长期赢得更优的净 BPS。\n\n话虽如此，我们是一家有业务的运营公司，对这项业务进行投资往往是审慎的决定。而且务必认清这一点：在当前水平增发普通股来筹集现金或购买比特币，是对我们数字信贷及更广泛比特币业务长期成功的一项投资。\n\n企业投资可能值得，也可能不值得，可能过度，也可能不足，取决于管理团队的执行，但它们本质上总是稀释性的。投资不足会实质性损害业务，过度投资则可能切断融资并损害普通股投资者。\n\n我们的做法是透明地承认投资通常具有稀释性，并利用所有可用数据来最大化这些投资的 ROI，始终以比特币作为门槛收益率。 https://t.co/ZI5fA6NjkL"
   },
@@ -515,7 +515,7 @@
    "createdAt": "2026-11-30T13:02:08.000Z",
    "url": "https://x.com/ColeMacro/status/2127387704283599107",
    "kind": "original",
-   "likes": 1621,
+   "likes": 1637,
    "reposts": 185,
    "textZh": "Strive 以 $3M 购入 48 $BTC，平均成本为每枚比特币 $62,257，使总持仓达到 ₿43,452。\n\n$ASST $SATA $SATS https://t.co/oJTrePzCqR"
   },
@@ -529,7 +529,7 @@
    "createdAt": "2026-11-29T13:02:54.000Z",
    "url": "https://x.com/ColeMacro/status/2127025511838949538",
    "kind": "original",
-   "likes": 1340,
+   "likes": 1341,
    "reposts": 122,
    "textZh": "比特币最终必然会走向无穷吗？ https://t.co/5kZCSfo2u8"
   },
@@ -599,8 +599,8 @@
    "createdAt": "2026-11-30T23:43:01.000Z",
    "url": "https://x.com/TheMarketMemo/status/2127548987217719481",
    "kind": "quote",
-   "likes": 36,
-   "reposts": 3,
+   "likes": 79,
+   "reposts": 6,
    "textZh": "2018 年 9 月到 12 月的下跌行情，诱因是川普第一次发动关税战，川普 TACO 后行情恢复上涨；2025 年 2 月到 3 月的下跌行情，诱因也是川普发动关税战，同样以川普 TACO 结束、恢复上涨；2026 年 2 月到 3 月也有明确的事件驱动：美伊战争，最后还是川普 TACO，市场报复性上涨。\n\n而这一次 2026 年 10 月到 11 月的下跌行情，可以说没有明确的事件触发，而是市场自发的下跌。黄仁勋事件也是在 $NVDA 已经形成了短期下跌趋势之后才发生的事情。因此这一次下跌和上两次下跌最大的不同，就在于它是市场合力的结果，而不是外力影响。\n\n尽管我主观认为这次和上几次不同，但我依然会依据市场迹象做出我的动作：在出现多头有利的迹象时做多。 https://t.co/kev5SYSPzg https://t.co/R8KzdK4VzC"
   },
   {
@@ -613,8 +613,8 @@
    "createdAt": "2026-11-30T17:03:10.000Z",
    "url": "https://x.com/TheMarketMemo/status/2127448364648448045",
    "kind": "original",
-   "likes": 169,
-   "reposts": 5,
+   "likes": 186,
+   "reposts": 7,
    "textZh": "美元指数再创新高，不寒而栗‼️ https://t.co/NFNo7tp0nh"
   },
   {
@@ -627,7 +627,7 @@
    "createdAt": "2026-11-29T04:30:07.000Z",
    "url": "https://x.com/TheMarketMemo/status/2126896463716446668",
    "kind": "original",
-   "likes": 463,
+   "likes": 467,
    "reposts": 27,
    "textZh": "本周末的开放式问答中有不少读者认为美股市场见底了，抄底的意愿很强。\n\n从趋势交易的角度看，下降趋势要转为上升趋势，须经过几个步骤：\n1）价格站上短期移动平均线，\n2）短期移动平均线拐头向上运行，\n3）中期移动平均线进行多头交叉\n⋯⋯趋势就是这样一步一步走出来的。 \n\n所以，我们不需要判断绝对的底部，放弃抄底的想法，而是跟随趋势，走一步做一步即可。"
   },
@@ -641,7 +641,7 @@
    "createdAt": "2026-11-28T07:39:12.000Z",
    "url": "https://x.com/TheMarketMemo/status/2126581658447212816",
    "kind": "original",
-   "likes": 98,
+   "likes": 99,
    "reposts": 3,
    "textZh": "周末开放式问答：你在投资/交易中遇到的问题，我将尽力回复。"
   },
@@ -655,7 +655,7 @@
    "createdAt": "2026-11-28T03:00:02.000Z",
    "url": "https://x.com/TheMarketMemo/status/2126511406073983014",
    "kind": "original",
-   "likes": 439,
+   "likes": 440,
    "reposts": 49,
    "textZh": "首先我想表达一个观点：相信一个故事，或者说「用信仰做投资」，本质上是一种懒惰。 https://t.co/Uo8rcsTMdo"
   },
