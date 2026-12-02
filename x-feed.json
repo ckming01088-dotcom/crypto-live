@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-02T11:08:18.900+08:00",
+ "asOf": "2026-12-02T12:06:39.638+08:00",
  "source": "X 公开帖快照（含中文译文）",
  "accounts": [
   {
@@ -86,6 +86,20 @@
  ],
  "posts": [
   {
+   "id": "2127974776421716386",
+   "name": "Elon Musk",
+   "zh": "马斯克",
+   "username": "elonmusk",
+   "accountId": "elonmusk",
+   "text": "Can you dig it? https://t.co/GRhBoTH7Up",
+   "createdAt": "2026-12-02T03:54:57.000Z",
+   "url": "https://x.com/elonmusk/status/2127974776421716386",
+   "kind": "quote",
+   "likes": 1157,
+   "reposts": 135,
+   "textZh": "能挖吗？ https://t.co/GRhBoTH7Up"
+  },
+  {
    "id": "2127951277493760460",
    "name": "Elon Musk",
    "zh": "马斯克",
@@ -168,20 +182,6 @@
    "likes": 19673,
    "reposts": 1817,
    "textZh": "与太空相比，地球非常渺小 https://t.co/0IhY37GWCH"
-  },
-  {
-   "id": "2127767663716040768",
-   "name": "Elon Musk",
-   "zh": "马斯克",
-   "username": "elonmusk",
-   "accountId": "elonmusk",
-   "text": "Performance is significantly higher than a standard Vera Rubin rack.\n\nHow much higher? \n\nYou’ll see. https://t.co/vujsI1OLk8",
-   "createdAt": "2026-12-01T14:11:57.000Z",
-   "url": "https://x.com/elonmusk/status/2127767663716040768",
-   "kind": "quote",
-   "likes": 29210,
-   "reposts": 2896,
-   "textZh": "性能显著高于标准的 Vera Rubin 机柜。\n\n高多少？\n\n你们很快就会看到。 https://t.co/vujsI1OLk8"
   },
   {
    "id": "2127767893966221777",
