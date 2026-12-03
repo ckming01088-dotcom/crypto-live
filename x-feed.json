@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-03T15:02:32.396+08:00",
+ "asOf": "2026-12-03T16:10:40.746+08:00",
  "source": "X 公开帖快照（含中文译文）",
  "accounts": [
   {
@@ -86,6 +86,20 @@
  ],
  "posts": [
   {
+   "id": "2128390246526259502",
+   "name": "Elon Musk",
+   "zh": "马斯克",
+   "username": "elonmusk",
+   "accountId": "elonmusk",
+   "text": "Welcome to the singularity https://t.co/c5hQLBpUQy",
+   "createdAt": "2026-12-03T07:25:53.000Z",
+   "url": "https://x.com/elonmusk/status/2128390246526259502",
+   "kind": "quote",
+   "likes": 2636,
+   "reposts": 355,
+   "textZh": "欢迎来到奇点 https://t.co/c5hQLBpUQy"
+  },
+  {
    "id": "2128383114523123984",
    "name": "Elon Musk",
    "zh": "马斯克",
@@ -95,8 +109,8 @@
    "createdAt": "2026-12-03T06:57:32.000Z",
    "url": "https://x.com/elonmusk/status/2128383114523123984",
    "kind": "quote",
-   "likes": 374,
-   "reposts": 56,
+   "likes": 2309,
+   "reposts": 295,
    "textZh": "Starlink 帮助在哈萨克斯坦救援人员 https://t.co/RudLfU22QR"
   },
   {
@@ -109,8 +123,8 @@
    "createdAt": "2026-12-03T06:52:24.000Z",
    "url": "https://x.com/elonmusk/status/2128381821033279951",
    "kind": "quote",
-   "likes": 338,
-   "reposts": 61,
+   "likes": 809,
+   "reposts": 125,
    "textZh": "Neuralink 的故事 https://t.co/iDxEwiLG73"
   },
   {
@@ -123,8 +137,8 @@
    "createdAt": "2026-12-03T06:34:47.000Z",
    "url": "https://x.com/elonmusk/status/2128377390011191429",
    "kind": "quote",
-   "likes": 3009,
-   "reposts": 376,
+   "likes": 7897,
+   "reposts": 872,
    "textZh": "首例 Neuralink Blindsight 植入即将推出 https://t.co/njXkjHkqKw"
   },
   {
@@ -137,8 +151,8 @@
    "createdAt": "2026-12-03T06:17:42.000Z",
    "url": "https://x.com/elonmusk/status/2128373091260633307",
    "kind": "quote",
-   "likes": 13586,
-   "reposts": 2285,
+   "likes": 22667,
+   "reposts": 3510,
    "textZh": "你的 btc 是安全的（暂时）😂 https://t.co/ETBQtDf8ee"
   },
   {
@@ -151,8 +165,8 @@
    "createdAt": "2026-12-03T06:14:26.000Z",
    "url": "https://x.com/elonmusk/status/2128372269663519108",
    "kind": "quote",
-   "likes": 1496,
-   "reposts": 167,
+   "likes": 1958,
+   "reposts": 203,
    "textZh": "酷 https://t.co/0ulLFckOix"
   },
   {
@@ -165,23 +179,9 @@
    "createdAt": "2026-12-03T06:01:59.000Z",
    "url": "https://x.com/elonmusk/status/2128369136443236620",
    "kind": "quote",
-   "likes": 2199,
-   "reposts": 232,
+   "likes": 2856,
+   "reposts": 294,
    "textZh": "酷 https://t.co/RiitYer7Br"
-  },
-  {
-   "id": "2128366864401326190",
-   "name": "Elon Musk",
-   "zh": "马斯克",
-   "username": "elonmusk",
-   "accountId": "elonmusk",
-   "text": "Made with Grok Imagine https://t.co/POzhAUaRfZ",
-   "createdAt": "2026-12-03T05:52:58.000Z",
-   "url": "https://x.com/elonmusk/status/2128366864401326190",
-   "kind": "quote",
-   "likes": 1524,
-   "reposts": 206,
-   "textZh": "用 Grok Imagine 制作 https://t.co/POzhAUaRfZ"
   },
   {
    "id": "2128377532533870726",
@@ -193,8 +193,8 @@
    "createdAt": "2026-12-03T06:35:21.000Z",
    "url": "https://x.com/cz_binance/status/2128377532533870726",
    "kind": "original",
-   "likes": 690,
-   "reposts": 45,
+   "likes": 1493,
+   "reposts": 90,
    "textZh": "几分钟后将在阿布扎比的 Proof of Talk 上台发言。"
   },
   {
@@ -207,8 +207,8 @@
    "createdAt": "2026-12-02T18:01:36.000Z",
    "url": "https://x.com/cz_binance/status/2128187842937626816",
    "kind": "quote",
-   "likes": 490,
-   "reposts": 28,
+   "likes": 513,
+   "reposts": 31,
    "textZh": "👀 https://t.co/XoGV5aG2qh"
   },
   {
@@ -221,7 +221,7 @@
    "createdAt": "2026-12-02T07:54:00.000Z",
    "url": "https://x.com/cz_binance/status/2128034938364817918",
    "kind": "quote",
-   "likes": 684,
+   "likes": 692,
    "reposts": 60,
    "textZh": "👀 https://t.co/zN79JEsOo4"
   },
@@ -235,7 +235,7 @@
    "createdAt": "2026-12-01T14:12:52.000Z",
    "url": "https://x.com/cz_binance/status/2127767893966221777",
    "kind": "quote",
-   "likes": 2229,
+   "likes": 2238,
    "reposts": 125,
    "textZh": "过去一年，Nina 是 BNB Chain 的中坚力量。我们不只是祝她好运，如果她决定创办新公司，YZiLabs 期待投资她未来的创业项目。🤝 https://t.co/nUzm7SWnQj"
   },
@@ -249,8 +249,8 @@
    "createdAt": "2026-12-01T13:19:28.000Z",
    "url": "https://x.com/cz_binance/status/2127754453306757608",
    "kind": "original",
-   "likes": 2133,
-   "reposts": 159,
+   "likes": 2139,
+   "reposts": 160,
    "textZh": "“叙事拼接”最终会变成“毫无证据的抹黑，甚至更糟，变成虚假信息。”"
   },
   {
@@ -263,7 +263,7 @@
    "createdAt": "2026-12-01T00:14:13.000Z",
    "url": "https://x.com/cz_binance/status/2127556840234119292",
    "kind": "quote",
-   "likes": 3609,
+   "likes": 3610,
    "reposts": 313,
    "textZh": "太长不看\n\n一种用复杂加密保护数据的方法……量子计算机也无法破解。\n\n让密码学安全更难被攻击。\n\n这些结果对当今的安全系统没有实际的、现实世界的影响。 https://t.co/ZA1PQe5kXC"
   },
@@ -296,6 +296,20 @@
    "textZh": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement…"
   },
   {
+   "id": "2128387210903011642",
+   "name": "H.E. Justin Sun 👨‍🚀 🌞",
+   "zh": "孙宇晨",
+   "username": "justinsuntron",
+   "accountId": "justinsuntron",
+   "text": "TRON × @USDT0_to https://t.co/sn1dsGNxY3",
+   "createdAt": "2026-12-03T07:13:49.000Z",
+   "url": "https://x.com/justinsuntron/status/2128387210903011642",
+   "kind": "quote",
+   "likes": 37,
+   "reposts": 7,
+   "textZh": "TRON × @USDT0_to https://t.co/sn1dsGNxY3"
+  },
+  {
    "id": "2128137938450206850",
    "name": "H.E. Justin Sun 👨‍🚀 🌞",
    "zh": "孙宇晨",
@@ -305,7 +319,7 @@
    "createdAt": "2026-12-02T14:43:18.000Z",
    "url": "https://x.com/justinsuntron/status/2128137938450206850",
    "kind": "quote",
-   "likes": 169,
+   "likes": 172,
    "reposts": 15,
    "textZh": "火币 HTX 重新出发！炒美股来火币！ https://t.co/eJcEmA74pM"
   },
@@ -319,8 +333,8 @@
    "createdAt": "2026-12-02T12:30:24.000Z",
    "url": "https://x.com/justinsuntron/status/2128104495976706461",
    "kind": "quote",
-   "likes": 536,
-   "reposts": 28,
+   "likes": 547,
+   "reposts": 29,
    "textZh": "这六年来，这笔捐赠对我们来说，不亚于一场如履薄冰、战战兢兢的考试。其实每一天都是一场考试，也是对我们的监督。因为我们知道，这份价值的波动，标志着公众对我们行业的认可程度。\n\n我们也希望把这份答卷交到巴菲特先生手中。如今六年之约已到，我相信我们交上的，是一份倾注全部心力、也令人满意的答卷。未来，我们仍将以同样的努力，来报答我们的社区、投资人，以及全世界所有关注我们项目的人。"
   },
   {
@@ -333,7 +347,7 @@
    "createdAt": "2026-12-02T12:26:34.000Z",
    "url": "https://x.com/justinsuntron/status/2128103528271163621",
    "kind": "quote",
-   "likes": 168,
+   "likes": 172,
    "reposts": 15,
    "textZh": "年底又到了回顾一年进展的时候，JST 会发展的越来越好！ https://t.co/dxsGCfyhmy"
   },
@@ -347,8 +361,8 @@
    "createdAt": "2026-12-02T00:46:54.000Z",
    "url": "https://x.com/justinsuntron/status/2127927451519180838",
    "kind": "original",
-   "likes": 9340,
-   "reposts": 423,
+   "likes": 9387,
+   "reposts": 425,
    "textZh": "惊悉沃伦·巴菲特先生逝世，深感悲痛。谨向他的家人，以及全世界曾受他教诲与榜样激励的人们，致以最深切的哀思。\n\n2019年，我通过慈善拍卖支持格莱德基金会，有幸赢得与巴菲特先生共进一餐的机会；2020年1月，我们在奥马哈同席。我是带着向一位伟大投资者求教的问题去的，带回来的，却是对一个人的记忆：善良、耐心、清晰，而且幽默。会面曾一度推迟，他宽厚以待；真正相见时，他又把时间给得毫不吝惜。而时间，恰恰是他最懂得其价值的东西。\n\n那一晚，他谈长期主义，谈只做能让自己安然入眠的决定；他谈宏观投资，美联储如同重力，是影响投资周期的最重要因素；他谈家庭与传承，找到一位适合自己的伴侣，是一生中最重要的事。后来我才慢慢明白，他讲的从来不只是投资：复利不只属于资本，也属于善意、信誉与时间。\n\n世人称他\"股神\"，那一晚我见到的，却是一位把常识活成了智慧的长者。先生已去，他的理念不会退场。我将永远感念他的智慧与善意，秉持这些教诲，在投资的路上继续走下去。"
   },
   {
@@ -361,8 +375,8 @@
    "createdAt": "2026-12-02T00:46:01.000Z",
    "url": "https://x.com/justinsuntron/status/2127927232727552082",
    "kind": "original",
-   "likes": 1204,
-   "reposts": 85,
+   "likes": 1209,
+   "reposts": 86,
    "textZh": "我深感悲痛地获悉沃伦·巴菲特先生逝世。谨向他的家人，以及全世界曾向他学习、被他的榜样所激励的人们，致以最深切的哀思。\n\n2019年，我有幸通过资助格莱德基金会（Glide Foundation）的慈善拍卖，赢得了与巴菲特先生共进一餐的机会。2020年1月，我们在奥马哈同席晚餐。我是带着向一位伟大投资者求教的问题去的；离开时带走的，却是对一个人的记忆：他善良、耐心、目光清澈，而且风趣。会面曾因我的缘故推迟，他却报以全然的宽厚。真正见面时，他毫不吝惜地付出自己的时间。没有人比他更懂得时间的价值。\n\n那一晚，他谈到长期思维，也谈到只做能让自己安然入眠的决定。他把利率比作资产价格的重力，是每一轮投资周期背后最根本的力量。他还谈到家庭与传承，说找到适合自己的伴侣是一生中最重要的事。后来我才明白，他讲的从来不只是投资。重力教人谦逊；复利教人耐心。而且会复利增长的不只是资本。善意会，信誉亦然。\n\n世人称他为“奥马哈先知”。我那晚见到的那个人，比这个称号更朴实，也更罕见：他长久地按常识生活，以至于常识已成智慧。巴菲特先生已去，他的理念还在。我将永远感念他的慷慨，并在投资的路上一直带着他所教给我的东西前行。"
   },
   {
@@ -375,23 +389,9 @@
    "createdAt": "2026-12-01T12:00:00.000Z",
    "url": "https://x.com/justinsuntron/status/2127734456354255094",
    "kind": "quote",
-   "likes": 181,
+   "likes": 182,
    "reposts": 17,
    "textZh": "感谢 @utahtwc 和 @BitkubOfficial。很高兴你们来到曼谷。🇹🇭 https://t.co/nTEaD9jvuB"
-  },
-  {
-   "id": "2127723748552052883",
-   "name": "H.E. Justin Sun 👨‍🚀 🌞",
-   "zh": "孙宇晨",
-   "username": "justinsuntron",
-   "accountId": "justinsuntron",
-   "text": "快进到甲午海战 https://t.co/XWdzvpau5g",
-   "createdAt": "2026-12-01T11:17:27.000Z",
-   "url": "https://x.com/justinsuntron/status/2127723748552052883",
-   "kind": "quote",
-   "likes": 502,
-   "reposts": 25,
-   "textZh": "快进到甲午海战 https://t.co/XWdzvpau5g"
   },
   {
    "id": "2128261744024060334",
@@ -403,8 +403,8 @@
    "createdAt": "2026-12-02T22:55:15.000Z",
    "url": "https://x.com/saylor/status/2128261744024060334",
    "kind": "original",
-   "likes": 1895,
-   "reposts": 155,
+   "likes": 2064,
+   "reposts": 169,
    "textZh": "₿熊不会开车。 https://t.co/eQumoRfmcN"
   },
   {
@@ -417,8 +417,8 @@
    "createdAt": "2026-12-02T18:23:25.000Z",
    "url": "https://x.com/saylor/status/2128193333956870296",
    "kind": "original",
-   "likes": 1801,
-   "reposts": 158,
+   "likes": 1820,
+   "reposts": 160,
    "textZh": "Stretch 在与这些收益型 ETF 的对比中七战全胜。$STRC 过去一年的回报率为 14.4%，领先最接近的基金 $SGOV 近 11 个百分点。 https://t.co/DWFAyq7ZQd"
   },
   {
@@ -431,8 +431,8 @@
    "createdAt": "2026-12-02T15:42:42.000Z",
    "url": "https://x.com/saylor/status/2128152886727397534",
    "kind": "original",
-   "likes": 3179,
-   "reposts": 251,
+   "likes": 3212,
+   "reposts": 253,
    "textZh": "苹果胜过了 Stretch。其余的“七巨头”则没有。我们的数字信贷 $STRC 过去一年回报率为 14.4%。 https://t.co/6q3gZbbHvC"
   },
   {
@@ -445,8 +445,8 @@
    "createdAt": "2026-12-02T13:38:51.000Z",
    "url": "https://x.com/saylor/status/2128121720297107513",
    "kind": "original",
-   "likes": 3577,
-   "reposts": 293,
+   "likes": 3617,
+   "reposts": 296,
    "textZh": "在比特币下跌 30.6% 的这一年，Stretch（$STRC）含股息回报率为 14.4%。这使我们的数字信贷领先比特币 45 个百分点。 https://t.co/2AnVPetFQW"
   },
   {
@@ -459,8 +459,8 @@
    "createdAt": "2026-12-01T23:54:39.000Z",
    "url": "https://x.com/saylor/status/2127914305488289959",
    "kind": "original",
-   "likes": 30150,
-   "reposts": 2340,
+   "likes": 30242,
+   "reposts": 2342,
    "textZh": "沃伦·巴菲特向世界展示了耐心与长远思考所能成就的事业。他的榜样将激励后世几代人。愿他安息。"
   },
   {
@@ -473,8 +473,8 @@
    "createdAt": "2026-12-01T18:21:43.000Z",
    "url": "https://x.com/saylor/status/2127830519635472468",
    "kind": "original",
-   "likes": 12612,
-   "reposts": 1008,
+   "likes": 12694,
+   "reposts": 1016,
    "textZh": "截至 2026 年 11 月，Strategy 增持了 180,000 枚 BTC，同期矿工产出约 150,000 枚。到 2140 年，大约只剩 880,000 枚 BTC 待开采。对 Digital Credit 的需求，可能足以资助买下这么多比特币，甚至更多。"
   },
   {
@@ -487,8 +487,8 @@
    "createdAt": "2026-11-30T13:03:20.000Z",
    "url": "https://x.com/saylor/status/2127388006688669732",
    "kind": "original",
-   "likes": 13330,
-   "reposts": 1321,
+   "likes": 13333,
+   "reposts": 1320,
    "textZh": "Strategy 已购入 1,195 $BTC，并回购了 $227M 的 $STRC。截至 11/29/26，我们持有 852,500 BTC 以及 $4.5B 的美元资产。$MSTR https://t.co/Pf8oftYezi"
   },
   {
@@ -501,8 +501,8 @@
    "createdAt": "2026-12-03T03:30:12.000Z",
    "url": "https://x.com/ColeMacro/status/2128330937113166324",
    "kind": "original",
-   "likes": 197,
-   "reposts": 20,
+   "likes": 220,
+   "reposts": 21,
    "textZh": "“给公司亏钱，我会表示理解。给公司的声誉造成一丝损害，我会毫不留情。”\n- 沃伦·巴菲特\n\n这是企业长期成功的一项重要标准，也是我们整个行业必须毫不妥协地坚持的标准。"
   },
   {
@@ -599,8 +599,8 @@
    "createdAt": "2026-12-03T05:21:00.000Z",
    "url": "https://x.com/TheMarketMemo/status/2128358819483029651",
    "kind": "original",
-   "likes": 285,
-   "reposts": 2,
+   "likes": 380,
+   "reposts": 4,
    "textZh": "十年前的今天，我举家搬迁至加拿大。 https://t.co/eJF7VRgbxg"
   },
   {
@@ -613,8 +613,8 @@
    "createdAt": "2026-12-03T03:30:01.000Z",
    "url": "https://x.com/TheMarketMemo/status/2128330892653334797",
    "kind": "original",
-   "likes": 157,
-   "reposts": 10,
+   "likes": 168,
+   "reposts": 11,
    "textZh": "我们散户、普通投资者相对于华尔街的机构来说，我们没有信息上的优势，也没有专业团队和技术上的优势。在这种市场博弈状况中，我们的胜算在哪里？ https://t.co/Xlr6iFYbT0"
   },
   {
@@ -641,7 +641,7 @@
    "createdAt": "2026-12-01T23:25:50.000Z",
    "url": "https://x.com/TheMarketMemo/status/2127907053088002267",
    "kind": "original",
-   "likes": 1516,
+   "likes": 1518,
    "reposts": 150,
    "textZh": "沃伦·巴菲特逝世，享年 96 岁。\n\n巴菲特对我影响最深的一句话：「要获得非凡的成就，并不需要做非凡的事情。你需要的是纪律和一致性」。\n\nRIP. https://t.co/v1BC9ABter"
   },
@@ -655,7 +655,7 @@
    "createdAt": "2026-12-01T17:31:38.000Z",
    "url": "https://x.com/TheMarketMemo/status/2127817913159787003",
    "kind": "original",
-   "likes": 345,
+   "likes": 346,
    "reposts": 26,
    "textZh": "现在回头看，图形上包含的信息，对我们普通投资者来说太重要了。重点是，学会看图并不困难。 https://t.co/hsEQLsjwnI"
   },
@@ -669,7 +669,7 @@
    "createdAt": "2026-12-01T03:00:05.000Z",
    "url": "https://x.com/TheMarketMemo/status/2127598580097765540",
    "kind": "original",
-   "likes": 183,
+   "likes": 184,
    "reposts": 10,
    "textZh": "近几年，全球主要的交易所都推出了追踪标普 500 指数或是纳斯达克 100 指数的本地挂牌基金和 ETF，其中有一些 ETF 提供美元报价和本国货币报价两个版本。这为我们海外华人投资美股提供了极大的方便。\n\n究竟应该投资哪个版本更好呢？\n是否要考虑本国货币和美元的汇率差呢？ https://t.co/hpTvJT6ONi"
   },
@@ -697,7 +697,7 @@
    "createdAt": "2026-12-03T02:42:49.000Z",
    "url": "https://x.com/Jackyi_ld/status/2128319010471350782",
    "kind": "original",
-   "likes": 30,
+   "likes": 31,
    "reposts": 0,
    "textZh": "AI编剧都没那么厉害，9年前得罪发币集团，被写那篇黑稿的时刻，我已经知道这种运作套路了。这么多年专注在投资和交易，虽然有过巨大回撤，但是从未有过亏损。不过得承认人过于顺利的时刻，容易骄傲和固执，这是未来必须总结的经验教训。我们现在一半精力，资金和人才集中在ai领域，尤其是算力，芯片，数据和应用这4个方向，除了不赞成孙正义这种杠杆模式，其他尽一切能力ALL IN AI，何况泡沫退去的时刻才是真正的机会，牛市高峰都是套牢机会，熊市底部才是投资机会。"
   },
@@ -725,7 +725,7 @@
    "createdAt": "2026-12-02T10:51:25.000Z",
    "url": "https://x.com/Jackyi_ld/status/2128079585434870233",
    "kind": "quote",
-   "likes": 87,
+   "likes": 90,
    "reposts": 9,
    "textZh": "比特币比想象的还要弱，原本我们预计会跟随美股反弹一小波，而我们对于美股反弹完后继续回调，即使不一定有金融危机，也存在重大风险。盲猜一下，比特币极限底部3-4万多，下一轮牛市我们看比特币顶部价格17万-25万区间，那么存在巨大的抄底机会。此时此刻继续执行现金策略。合作伙伴GCSA和香港大学联合开发推出SecVibe Code 如何识别隐藏风险、验证威胁并给出修复建议。 https://t.co/qxrsC8Cqvg"
   },
@@ -739,7 +739,7 @@
    "createdAt": "2026-12-02T02:32:00.000Z",
    "url": "https://x.com/Jackyi_ld/status/2127953903090303053",
    "kind": "original",
-   "likes": 124,
+   "likes": 125,
    "reposts": 10,
    "textZh": "投资时间越久，越能理解巴菲特的智慧。慢慢变富是一种能力，投资的首要原则是不要亏钱，人生就像滚雪球，理解复利的力量。别人恐惧时贪婪，别人贪婪时恐惧，做一个善良的人，选择正直的人同行。巴菲特就是一个把常识当作原则和做到极致的人，真正的智慧不是在于会说多少大道理，而是知行合一，言行合一，我想这是未来投资之路修炼的地方。股神一路走好🙏"
   },
