@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-03T20:13:05.809+08:00",
+ "asOf": "2026-12-03T21:05:02.955+08:00",
  "source": "X 公开帖快照（含中文译文）",
  "accounts": [
   {
@@ -492,18 +492,18 @@
    "textZh": "Strategy 已购入 1,195 $BTC，并回购了 $227M 的 $STRC。截至 11/29/26，我们持有 852,500 BTC 以及 $4.5B 的美元资产。$MSTR https://t.co/Pf8oftYezi"
   },
   {
-   "id": "2128332596979675415",
+   "id": "2128474535263670304",
    "name": "Matt Cole",
    "zh": "Cole",
    "username": "ColeMacro",
    "accountId": "ColeMacro",
-   "text": "RT @MorgenRochard: You have a detailed multisig setup, labeled backups, and an elaborate inheritance protocol.\n\nYour spouse has no idea wha…",
-   "createdAt": "2026-12-03T03:36:48.000Z",
-   "url": "https://x.com/ColeMacro/status/2128332596979675415",
+   "text": "RT @IIICapital: What a world! In a worst-case scenario where ECDSA somehow breaks, we should prioritize two things immediately:\n\n1. Move al…",
+   "createdAt": "2026-12-03T13:00:49.000Z",
+   "url": "https://x.com/ColeMacro/status/2128474535263670304",
    "kind": "repost",
    "likes": 0,
-   "reposts": 2,
-   "textZh": "RT @MorgenRochard: 你有一套详尽的多签设置、标记好的备份，还有一套精心设计的继承协议。\n\n你的配偶却完全不知道……"
+   "reposts": 17,
+   "textZh": "RT @IIICapital: 这世界可真是！万一出现 ECDSA 被攻破的最坏情况，我们应该立即优先做两件事：\n\n1. 把所…"
   },
   {
    "id": "2128330937113166324",
