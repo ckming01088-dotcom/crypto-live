@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04T11:01:52.306+08:00",
+ "asOf": "2026-12-04T12:09:50.271+08:00",
  "source": "X 公开帖快照（含中文译文）",
  "accounts": [
   {
@@ -86,6 +86,34 @@
  ],
  "posts": [
   {
+   "id": "2128700101208293507",
+   "name": "Elon Musk",
+   "zh": "马斯克",
+   "username": "elonmusk",
+   "accountId": "elonmusk",
+   "text": "Starlink helps schools https://t.co/3zJ5hnBKnE",
+   "createdAt": "2026-12-04T03:57:08.000Z",
+   "url": "https://x.com/elonmusk/status/2128700101208293507",
+   "kind": "quote",
+   "likes": 975,
+   "reposts": 111,
+   "textZh": "Starlink 帮助学校 https://t.co/3zJ5hnBKnE"
+  },
+  {
+   "id": "2128692595752665252",
+   "name": "Elon Musk",
+   "zh": "马斯克",
+   "username": "elonmusk",
+   "accountId": "elonmusk",
+   "text": "FSD 🪄 🐈 https://t.co/WqwrRUH98m",
+   "createdAt": "2026-12-04T03:27:18.000Z",
+   "url": "https://x.com/elonmusk/status/2128692595752665252",
+   "kind": "quote",
+   "likes": 2865,
+   "reposts": 339,
+   "textZh": "FSD 🪄 🐈 https://t.co/WqwrRUH98m"
+  },
+  {
    "id": "2128638151044530206",
    "name": "Elon Musk",
    "zh": "马斯克",
@@ -154,34 +182,6 @@
    "likes": 30238,
    "reposts": 3185,
    "textZh": "欢迎来到奇点 https://t.co/c5hQLBpUQy"
-  },
-  {
-   "id": "2128383114523123984",
-   "name": "Elon Musk",
-   "zh": "马斯克",
-   "username": "elonmusk",
-   "accountId": "elonmusk",
-   "text": "Starlink helps rescue people in Kazakhstan https://t.co/RudLfU22QR",
-   "createdAt": "2026-12-03T06:57:32.000Z",
-   "url": "https://x.com/elonmusk/status/2128383114523123984",
-   "kind": "quote",
-   "likes": 10391,
-   "reposts": 1230,
-   "textZh": "Starlink 帮助在哈萨克斯坦救援人员 https://t.co/RudLfU22QR"
-  },
-  {
-   "id": "2128381821033279951",
-   "name": "Elon Musk",
-   "zh": "马斯克",
-   "username": "elonmusk",
-   "accountId": "elonmusk",
-   "text": "Neuralink story https://t.co/iDxEwiLG73",
-   "createdAt": "2026-12-03T06:52:24.000Z",
-   "url": "https://x.com/elonmusk/status/2128381821033279951",
-   "kind": "quote",
-   "likes": 2624,
-   "reposts": 445,
-   "textZh": "Neuralink 的故事 https://t.co/iDxEwiLG73"
   },
   {
    "id": "2128565603883737582",
