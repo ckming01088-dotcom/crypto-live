@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-04T18:05:25.569+08:00",
+  "asOf": "2026-12-04T19:13:13.046+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,34 @@
   ],
   "posts": [
     {
+      "id": "2128798065846817220",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Just ask Grok https://t.co/DlJS9FCxAZ",
+      "createdAt": "2026-12-04T10:26:24.000Z",
+      "url": "https://x.com/elonmusk/status/2128798065846817220",
+      "kind": "quote",
+      "likes": 1957,
+      "reposts": 244,
+      "textZh": "直接问 Grok https://t.co/DlJS9FCxAZ"
+    },
+    {
+      "id": "2128796425622552680",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency https://t.co/iVfL4bqWMB",
+      "createdAt": "2026-12-04T10:19:53.000Z",
+      "url": "https://x.com/elonmusk/status/2128796425622552680",
+      "kind": "original",
+      "likes": 10083,
+      "reposts": 1805,
+      "textZh": "关于因 AI/SI 而增加的密码学安全漏洞，你的银行账户或加密货币并不存在即时风险 https://t.co/iVfL4bqWMB"
+    },
+    {
       "id": "2128749101663854695",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -95,8 +123,8 @@
       "createdAt": "2026-12-04T07:11:50.000Z",
       "url": "https://x.com/elonmusk/status/2128749101663854695",
       "kind": "quote",
-      "likes": 7863,
-      "reposts": 495,
+      "likes": 10048,
+      "reposts": 599,
       "textZh": "太燃了 😂 https://t.co/FYT8JcGpos"
     },
     {
@@ -109,8 +137,8 @@
       "createdAt": "2026-12-04T07:01:57.000Z",
       "url": "https://x.com/elonmusk/status/2128746614563258680",
       "kind": "quote",
-      "likes": 6600,
-      "reposts": 775,
+      "likes": 8021,
+      "reposts": 913,
       "textZh": "十年后再提醒我 https://t.co/NQtGFmXC8c"
     },
     {
@@ -154,34 +182,6 @@
       "likes": 6266,
       "reposts": 755,
       "textZh": "FSD 🪄 🐈 https://t.co/WqwrRUH98m"
-    },
-    {
-      "id": "2128638151044530206",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "❤️ https://t.co/kJWez8QokY",
-      "createdAt": "2026-12-03T23:50:58.000Z",
-      "url": "https://x.com/elonmusk/status/2128638151044530206",
-      "kind": "quote",
-      "likes": 9117,
-      "reposts": 977,
-      "textZh": "❤️ https://t.co/kJWez8QokY"
-    },
-    {
-      "id": "2128622506563055705",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Welcome to the Singularity https://t.co/IshvYiMRZP",
-      "createdAt": "2026-12-03T22:48:48.000Z",
-      "url": "https://x.com/elonmusk/status/2128622506563055705",
-      "kind": "quote",
-      "likes": 36745,
-      "reposts": 4362,
-      "textZh": "欢迎来到奇点 https://t.co/IshvYiMRZP"
     },
     {
       "id": "2128565603883737582",
