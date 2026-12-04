@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04T15:11:32.821+08:00",
+ "asOf": "2026-12-04T16:10:41.325+08:00",
  "source": "X 公开帖快照（含中文译文）",
  "accounts": [
   {
@@ -86,6 +86,20 @@
  ],
  "posts": [
   {
+   "id": "2128749101663854695",
+   "name": "Elon Musk",
+   "zh": "马斯克",
+   "username": "elonmusk",
+   "accountId": "elonmusk",
+   "text": "Banger 😂 https://t.co/FYT8JcGpos",
+   "createdAt": "2026-12-04T07:11:50.000Z",
+   "url": "https://x.com/elonmusk/status/2128749101663854695",
+   "kind": "quote",
+   "likes": 3710,
+   "reposts": 305,
+   "textZh": "太燃了 😂 https://t.co/FYT8JcGpos"
+  },
+  {
    "id": "2128746614563258680",
    "name": "Elon Musk",
    "zh": "马斯克",
@@ -168,20 +182,6 @@
    "likes": 33907,
    "reposts": 4035,
    "textZh": "欢迎来到奇点 https://t.co/IshvYiMRZP"
-  },
-  {
-   "id": "2128597342056014012",
-   "name": "Elon Musk",
-   "zh": "马斯克",
-   "username": "elonmusk",
-   "accountId": "elonmusk",
-   "text": "Tesla shareholder meeting underway! https://t.co/VGtunh4quC",
-   "createdAt": "2026-12-03T21:08:48.000Z",
-   "url": "https://x.com/elonmusk/status/2128597342056014012",
-   "kind": "quote",
-   "likes": 12253,
-   "reposts": 1157,
-   "textZh": "特斯拉股东大会正在进行！ https://t.co/VGtunh4quC"
   },
   {
    "id": "2128565603883737582",
