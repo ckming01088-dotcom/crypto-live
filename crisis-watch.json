@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-04T08:14:00+08:00",
+  "asOf": "2026-12-04T21:08:00+08:00",
   "disclaimer": "1 至 10 级观察读数，10 为最高。由公开市场与宏观序列加权得出，不是买卖建议，也不确认金融危机已经发生。",
   "level": 4,
   "levelMax": 10,
-  "scoreRaw": 3.8106,
+  "scoreRaw": 3.8681,
   "formula": "各分项先按给定折点线性插值得到 0–10 分（超出两端的先外推再裁剪到 0–10；股指/科技回撤在 0% 时为 1 分；10 年实际利率为负时为 1 分；美元指数为 0.4×水平分 + 0.6×近 3 个月/60 个交易日涨跌分；联邦基金与实际利率为 0.5×政策分 + 0.5×10 年实际利率分，政策分为 0.5×当前有效利率分 + 0.5×12 个月变动分；科技与 AI 回撤为 0.6×最大回撤分 + 0.4×相对标普宽度分；收益率曲线若近 12 个月最低值低于 -0.30 且最新值已回到 0 以上，则记 7 分，否则按最新利差插值）。总分为现存分项按权重加权平均，缺项剔除并重标定权重；level = clamp(round(scoreRaw), 1, 10)。",
   "weights": {
     "hyoas": 0.18,
@@ -20,30 +20,30 @@
     {
       "id": "dxy",
       "name": "美元指数",
-      "value": 105.05,
+      "value": 105.19,
       "unit": "点",
-      "asOf": "2026-12-03",
-      "score": 7.32,
+      "asOf": "2026-12-04",
+      "score": 7.28,
       "weight": 0.1,
       "sourceName": "Yahoo Finance DX-Y.NYB ICE 美元指数，近 3 个月按 60 个交易日涨跌",
       "sourceUrl": "https://finance.yahoo.com/quote/DX-Y.NYB",
-      "valueText": "105.05",
-      "sub": "60 个交易日 +6.4%",
-      "change60d": 6.36,
-      "change60dFrom": "2026-09-09"
+      "valueText": "105.19",
+      "sub": "60 个交易日 +6.2%",
+      "change60d": 6.16,
+      "change60dFrom": "2026-09-10"
     },
     {
       "id": "fed_real",
       "name": "联邦基金与实际利率",
       "value": 3.89,
       "unit": "%",
-      "asOf": "2026-12-02",
-      "score": 6.0,
+      "asOf": "2026-12-03",
+      "score": 6.17,
       "weight": 0.08,
-      "sourceName": "纽约联储有效联邦基金利率（EFFR）；FRED 10 年国债实际利率（DFII10）",
+      "sourceName": "纽约联储有效联邦基金利率（EFFR）；美国财政部 10 年期 TIPS 实际收益率",
       "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/effr",
       "valueText": "3.89%",
-      "sub": "10 年实际利率 2.78%",
+      "sub": "10 年实际利率 2.95%",
       "parts": [
         {
           "id": "fed_effr",
@@ -60,12 +60,12 @@
         {
           "id": "real10y",
           "name": "10年实际利率",
-          "value": 2.78,
+          "value": 2.95,
           "unit": "%",
-          "valueText": "2.78%",
-          "asOf": "2026-11-30",
-          "sourceName": "FRED 10 年国债实际利率（DFII10）",
-          "sourceUrl": "https://fred.stlouisfed.org/series/DFII10"
+          "valueText": "2.95%",
+          "asOf": "2026-12-03",
+          "sourceName": "美国财政部 10 年期 TIPS 实际收益率",
+          "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026"
         }
       ]
     },
@@ -96,26 +96,26 @@
     {
       "id": "vix",
       "name": "波动率 VIX",
-      "value": 18.46,
+      "value": 19.91,
       "unit": "点",
-      "asOf": "2026-12-03",
-      "score": 3.61,
+      "asOf": "2026-12-04",
+      "score": 3.98,
       "weight": 0.14,
       "sourceName": "Yahoo Finance ^VIX",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EVIX",
-      "valueText": "18.46"
+      "valueText": "19.91"
     },
     {
       "id": "curve",
       "name": "收益率曲线",
-      "value": 0.19,
+      "value": 0.22,
       "unit": "百分点",
-      "asOf": "2026-11-30",
-      "score": 3.53,
+      "asOf": "2026-12-03",
+      "score": 3.45,
       "weight": 0.04,
-      "sourceName": "FRED 10 年减 2 年国债利差（T10Y2Y）",
-      "sourceUrl": "https://fred.stlouisfed.org/series/T10Y2Y",
-      "valueText": "0.19 百分点",
+      "sourceName": "美国财政部每日国债收益率曲线（10 年减 2 年）",
+      "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "valueText": "0.22 百分点",
       "sub": "近 12 个月最低 0.19",
       "min12m": 0.19,
       "min12mDate": "2026-11-30"
