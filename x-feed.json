@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04T12:09:50.271+08:00",
+ "asOf": "2026-12-04T13:11:35.476+08:00",
  "source": "X 公开帖快照（含中文译文）",
  "accounts": [
   {
@@ -86,6 +86,20 @@
  ],
  "posts": [
   {
+   "id": "2128704400285671667",
+   "name": "Elon Musk",
+   "zh": "马斯克",
+   "username": "elonmusk",
+   "accountId": "elonmusk",
+   "text": "Cyberdiner https://t.co/6UUtgj36Rc",
+   "createdAt": "2026-12-04T04:14:13.000Z",
+   "url": "https://x.com/elonmusk/status/2128704400285671667",
+   "kind": "quote",
+   "likes": 3486,
+   "reposts": 355,
+   "textZh": "Cyberdiner https://t.co/6UUtgj36Rc"
+  },
+  {
    "id": "2128700101208293507",
    "name": "Elon Musk",
    "zh": "马斯克",
@@ -95,8 +109,8 @@
    "createdAt": "2026-12-04T03:57:08.000Z",
    "url": "https://x.com/elonmusk/status/2128700101208293507",
    "kind": "quote",
-   "likes": 975,
-   "reposts": 111,
+   "likes": 2260,
+   "reposts": 299,
    "textZh": "Starlink 帮助学校 https://t.co/3zJ5hnBKnE"
   },
   {
@@ -109,8 +123,8 @@
    "createdAt": "2026-12-04T03:27:18.000Z",
    "url": "https://x.com/elonmusk/status/2128692595752665252",
    "kind": "quote",
-   "likes": 2865,
-   "reposts": 339,
+   "likes": 4084,
+   "reposts": 489,
    "textZh": "FSD 🪄 🐈 https://t.co/WqwrRUH98m"
   },
   {
@@ -123,8 +137,8 @@
    "createdAt": "2026-12-03T23:50:58.000Z",
    "url": "https://x.com/elonmusk/status/2128638151044530206",
    "kind": "quote",
-   "likes": 1352,
-   "reposts": 171,
+   "likes": 6640,
+   "reposts": 727,
    "textZh": "❤️ https://t.co/kJWez8QokY"
   },
   {
@@ -137,8 +151,8 @@
    "createdAt": "2026-12-03T22:48:48.000Z",
    "url": "https://x.com/elonmusk/status/2128622506563055705",
    "kind": "quote",
-   "likes": 11184,
-   "reposts": 1431,
+   "likes": 30114,
+   "reposts": 3575,
    "textZh": "欢迎来到奇点 https://t.co/IshvYiMRZP"
   },
   {
@@ -151,8 +165,8 @@
    "createdAt": "2026-12-03T21:08:48.000Z",
    "url": "https://x.com/elonmusk/status/2128597342056014012",
    "kind": "quote",
-   "likes": 8508,
-   "reposts": 827,
+   "likes": 11741,
+   "reposts": 1110,
    "textZh": "特斯拉股东大会正在进行！ https://t.co/VGtunh4quC"
   },
   {
@@ -165,23 +179,9 @@
    "createdAt": "2026-12-03T17:51:04.000Z",
    "url": "https://x.com/elonmusk/status/2128547579759591611",
    "kind": "quote",
-   "likes": 29043,
-   "reposts": 4864,
+   "likes": 37175,
+   "reposts": 6453,
    "textZh": "传统媒体最大的谎言，首先在于选择谈论什么！\n\n选择叙事是宣传的主要工具。它在技术上并不是谎言，正因为如此才特别有效。 https://t.co/qNFisBgmY8"
-  },
-  {
-   "id": "2128390246526259502",
-   "name": "Elon Musk",
-   "zh": "马斯克",
-   "username": "elonmusk",
-   "accountId": "elonmusk",
-   "text": "Welcome to the singularity https://t.co/c5hQLBpUQy",
-   "createdAt": "2026-12-03T07:25:53.000Z",
-   "url": "https://x.com/elonmusk/status/2128390246526259502",
-   "kind": "quote",
-   "likes": 30238,
-   "reposts": 3185,
-   "textZh": "欢迎来到奇点 https://t.co/c5hQLBpUQy"
   },
   {
    "id": "2128565603883737582",
