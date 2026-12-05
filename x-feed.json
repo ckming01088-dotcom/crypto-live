@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-05T08:08:58.033+08:00",
+  "asOf": "2026-12-05T09:11:57.298+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -95,8 +95,8 @@
       "createdAt": "2026-12-04T21:03:16.000Z",
       "url": "https://x.com/elonmusk/status/2128958339111641387",
       "kind": "quote",
-      "likes": 5523,
-      "reposts": 539,
+      "likes": 6357,
+      "reposts": 627,
       "textZh": "不错的评估 https://t.co/vXRYRggk0U"
     },
     {
@@ -179,8 +179,8 @@
       "createdAt": "2026-12-04T07:11:50.000Z",
       "url": "https://x.com/elonmusk/status/2128749101663854695",
       "kind": "quote",
-      "likes": 31851,
-      "reposts": 1598,
+      "likes": 32749,
+      "reposts": 1634,
       "textZh": "太燃了 😂 https://t.co/FYT8JcGpos"
     },
     {
@@ -403,8 +403,8 @@
       "createdAt": "2026-12-04T13:38:39.000Z",
       "url": "https://x.com/saylor/status/2128846447642812588",
       "kind": "original",
-      "likes": 18157,
-      "reposts": 1522,
+      "likes": 3328,
+      "reposts": 334,
       "textZh": "比特币的量子飞跃将强化网络并巩固其稀缺性。我预计比特币将淘汰易受攻击的签名、保护合法所有者的花费能力，并让丢失的币永久退出流通。"
     },
     {
@@ -492,6 +492,20 @@
       "textZh": "苹果胜过了 Stretch。其余的“七巨头”则没有。我们的数字信贷 $STRC 过去一年回报率为 14.4%。 https://t.co/6q3gZbbHvC"
     },
     {
+      "id": "2129004305776779554",
+      "name": "Matt Cole",
+      "zh": "Cole",
+      "username": "ColeMacro",
+      "accountId": "ColeMacro",
+      "text": "Strive is an asset manager, the 4th largest public company holding Bitcoin, and will not support any freeze of Bitcoins. \n\nNumerous other large Bitcoin companies are signaling the same.\n\nConsensus around a change to freeze coins will not happen.\n\nThat is bullish for Bitcoin. https://t.co/umHsuCIlLH",
+      "createdAt": "2026-12-05T00:05:56.000Z",
+      "url": "https://x.com/ColeMacro/status/2129004305776779554",
+      "kind": "quote",
+      "likes": 436,
+      "reposts": 34,
+      "textZh": "Strive 是一家资产管理公司，也是持有比特币的第四大上市公司，不会支持任何冻结比特币的做法。\n\n其他许多大型比特币公司也在释放同样的信号。\n\n围绕冻结币的共识变更不会发生。\n\n这对比特币是利好。 https://t.co/umHsuCIlLH"
+    },
+    {
       "id": "2128979342764179793",
       "name": "Matt Cole",
       "zh": "Cole",
@@ -574,20 +588,6 @@
       "likes": 1006,
       "reposts": 83,
       "textZh": "这是一篇关于比特币量子风险及后续工作的重要阅读。\n\n我们的长期看多逻辑一如既往地坚实。 https://t.co/Wp3IsHeAYl"
-    },
-    {
-      "id": "2128330937113166324",
-      "name": "Matt Cole",
-      "zh": "Cole",
-      "username": "ColeMacro",
-      "accountId": "ColeMacro",
-      "text": "“Lose money for the firm, and I will be understanding. Lose a shred of reputation for the firm, and I will be ruthless.” \n- Warren Buffett\n\nAn important standard for long-term success in business, and one our entire industry must demand without compromise.",
-      "createdAt": "2026-12-03T03:30:12.000Z",
-      "url": "https://x.com/ColeMacro/status/2128330937113166324",
-      "kind": "original",
-      "likes": 388,
-      "reposts": 36,
-      "textZh": "“给公司亏钱，我会表示理解。给公司的声誉造成一丝损害，我会毫不留情。”\n- 沃伦·巴菲特\n\n这是企业长期成功的一项重要标准，也是我们整个行业必须毫不妥协地坚持的标准。"
     },
     {
       "id": "2128920808047489486",
