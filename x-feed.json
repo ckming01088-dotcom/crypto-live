@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-05T14:10:29.148+08:00",
+  "asOf": "2026-12-05T15:02:29.600+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,20 @@
   ],
   "posts": [
     {
+      "id": "2129106064746356990",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Good critique https://t.co/OQGTU9mo5J",
+      "createdAt": "2026-12-05T06:50:17.000Z",
+      "url": "https://x.com/elonmusk/status/2129106064746356990",
+      "kind": "original",
+      "likes": 603,
+      "reposts": 92,
+      "textZh": "不错的批评 https://t.co/OQGTU9mo5J"
+    },
+    {
       "id": "2129054886444621999",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -168,20 +182,6 @@
       "likes": 13000,
       "reposts": 1434,
       "textZh": "𝕏 的使用量不断创下历史新高！ https://t.co/BiZGoW2HYV"
-    },
-    {
-      "id": "2128798065846817220",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Just ask Grok https://t.co/DlJS9FCxAZ",
-      "createdAt": "2026-12-04T10:26:24.000Z",
-      "url": "https://x.com/elonmusk/status/2128798065846817220",
-      "kind": "quote",
-      "likes": 6788,
-      "reposts": 855,
-      "textZh": "直接问 Grok https://t.co/DlJS9FCxAZ"
     },
     {
       "id": "2129057705004531804",
