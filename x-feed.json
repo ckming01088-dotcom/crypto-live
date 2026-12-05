@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-05T17:02:51.621+08:00",
+  "asOf": "2026-12-05T19:04:11.726+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -296,6 +296,34 @@
       "textZh": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement…"
     },
     {
+      "id": "2129168879343837570",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "November on TRON. 🔻 https://t.co/2AAE8Mhc9g",
+      "createdAt": "2026-12-05T10:59:53.000Z",
+      "url": "https://x.com/justinsuntron/status/2129168879343837570",
+      "kind": "quote",
+      "likes": 9,
+      "reposts": 1,
+      "textZh": "TRON 的十一月。🔻 https://t.co/2AAE8Mhc9g"
+    },
+    {
+      "id": "2129155841433698608",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "TRON is building a new world with small step! https://t.co/p9tPivI8fk",
+      "createdAt": "2026-12-05T10:08:05.000Z",
+      "url": "https://x.com/justinsuntron/status/2129155841433698608",
+      "kind": "quote",
+      "likes": 89,
+      "reposts": 10,
+      "textZh": "TRON 正在以一小步建设一个新世界！ https://t.co/p9tPivI8fk"
+    },
+    {
       "id": "2129055170843885774",
       "name": "H.E. Justin Sun 👨‍🚀 🌞",
       "zh": "孙宇晨",
@@ -364,34 +392,6 @@
       "likes": 175,
       "reposts": 25,
       "textZh": "4.18 亿个账户。🔻 https://t.co/eUGyKZi4Nt"
-    },
-    {
-      "id": "2128512080626020601",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "AI can already play Diablo! https://t.co/ggmEidswoB",
-      "createdAt": "2026-12-03T15:30:00.000Z",
-      "url": "https://x.com/justinsuntron/status/2128512080626020601",
-      "kind": "quote",
-      "likes": 138,
-      "reposts": 18,
-      "textZh": "AI 已经能玩《暗黑破坏神》了！ https://t.co/ggmEidswoB"
-    },
-    {
-      "id": "2128488062288343446",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "市场对 AI 在密码学领域的最新进展反应过度了。\n\nAI 是一款出色的研究工具，但它并非让水变油的魔法。\n\n现有密码学工具箱足以确保未来三年内加密基础设施的安全。三年之后，加密行业也将负责任地应对：它将成为最快采用新密码学、完成系统升级的技术社区之一，速度远超绝大多数金融机构和银行。\n\n与此同时，AI 在密码学领域的研究成果也应以负责任的方式披露：明确说明哪些算法会受影响、影响的时间线与程度，并像对待软件漏洞那样及时发布新版本，让用户能够及时更新升级。",
-      "createdAt": "2026-12-03T13:54:34.000Z",
-      "url": "https://x.com/justinsuntron/status/2128488062288343446",
-      "kind": "original",
-      "likes": 3125,
-      "reposts": 300,
-      "textZh": "市场对 AI 在密码学领域的最新进展反应过度了。\n\nAI 是一款出色的研究工具，但它并非让水变油的魔法。\n\n现有密码学工具箱足以确保未来三年内加密基础设施的安全。三年之后，加密行业也将负责任地应对：它将成为最快采用新密码学、完成系统升级的技术社区之一，速度远超绝大多数金融机构和银行。\n\n与此同时，AI 在密码学领域的研究成果也应以负责任的方式披露：明确说明哪些算法会受影响、影响的时间线与程度，并像对待软件漏洞那样及时发布新版本，让用户能够及时更新升级。"
     },
     {
       "id": "2128846447642812588",
