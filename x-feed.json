@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-05T16:03:12.947+08:00",
+  "asOf": "2026-12-05T17:02:51.621+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,20 @@
   ],
   "posts": [
     {
+      "id": "2129133414452216240",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "𝕏 https://t.co/EaxGctN6xa",
+      "createdAt": "2026-12-05T08:38:58.000Z",
+      "url": "https://x.com/elonmusk/status/2129133414452216240",
+      "kind": "quote",
+      "likes": 1052,
+      "reposts": 168,
+      "textZh": "𝕏 https://t.co/EaxGctN6xa"
+    },
+    {
       "id": "2129109851917648135",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -168,20 +182,6 @@
       "likes": 22999,
       "reposts": 1767,
       "textZh": "如果你想触达地球上最聪明、最重要的决策者，就在 𝕏 上投放广告或推广你的帖子！ https://t.co/BiZGoW2HYV"
-    },
-    {
-      "id": "2128947003908382800",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Cool https://t.co/QCnpCYDbXV",
-      "createdAt": "2026-12-04T20:18:14.000Z",
-      "url": "https://x.com/elonmusk/status/2128947003908382800",
-      "kind": "quote",
-      "likes": 3979,
-      "reposts": 456,
-      "textZh": "酷 https://t.co/QCnpCYDbXV"
     },
     {
       "id": "2129057705004531804",
@@ -590,6 +590,20 @@
       "textZh": "一场及时、高信息量的对话即将在一小时后开始，由 @adam3us 和 @IIICapital 讨论量子、AI 和比特币。\n\n欢迎收看！ https://t.co/DPOhZTtzYH"
     },
     {
+      "id": "2129131198320640199",
+      "name": "LEI",
+      "zh": "市场备忘",
+      "username": "TheMarketMemo",
+      "accountId": "TheMarketMemo",
+      "text": "你認為比特幣 $BTC 何時再創歷史新高？",
+      "createdAt": "2026-12-05T08:30:09.000Z",
+      "url": "https://x.com/TheMarketMemo/status/2129131198320640199",
+      "kind": "original",
+      "likes": 13,
+      "reposts": 0,
+      "textZh": "你认为比特币 $BTC 何时再创历史新高？"
+    },
+    {
       "id": "2129115240650707264",
       "name": "LEI",
       "zh": "市场备忘",
@@ -672,20 +686,6 @@
       "likes": 129,
       "reposts": 7,
       "textZh": "关于 AI 目前有两种声音：\n\n第一种：AI 芯片、储存供不应求，2027 年 AI 总投资额可能是 2026 年的 2.5 倍。\n\n另外一种声音：钱从哪里来？融资利率越来越高，债务违约风险越来越大。\n\n很显然，目前市场更相信第二类叙事。"
-    },
-    {
-      "id": "2128517839141355561",
-      "name": "LEI",
-      "zh": "市场备忘",
-      "username": "TheMarketMemo",
-      "accountId": "TheMarketMemo",
-      "text": "BTC 當前價下方較大的籌碼密集區（市場公允價格）在 30000 左右 https://t.co/XyhrqR2jX7",
-      "createdAt": "2026-12-03T15:52:53.000Z",
-      "url": "https://x.com/TheMarketMemo/status/2128517839141355561",
-      "kind": "quote",
-      "likes": 180,
-      "reposts": 8,
-      "textZh": "BTC 当前价下方较大的筹码密集区（市场公允价格）在 30000 左右 https://t.co/XyhrqR2jX7"
     },
     {
       "id": "2128492532644647233",
