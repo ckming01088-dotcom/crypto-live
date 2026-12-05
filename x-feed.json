@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-05T11:04:50.538+08:00",
+  "asOf": "2026-12-05T12:02:48.278+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,20 @@
   ],
   "posts": [
     {
+      "id": "2129054886444621999",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Testing Starship deorbit burn https://t.co/kKKfwhRXDs",
+      "createdAt": "2026-12-05T03:26:55.000Z",
+      "url": "https://x.com/elonmusk/status/2129054886444621999",
+      "kind": "original",
+      "likes": 5032,
+      "reposts": 433,
+      "textZh": "正在测试星舰离轨燃烧 https://t.co/kKKfwhRXDs"
+    },
+    {
       "id": "2129028018085810201",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -170,18 +184,18 @@
       "textZh": "直接问 Grok https://t.co/DlJS9FCxAZ"
     },
     {
-      "id": "2128796425622552680",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency https://t.co/iVfL4bqWMB",
-      "createdAt": "2026-12-04T10:19:53.000Z",
-      "url": "https://x.com/elonmusk/status/2128796425622552680",
-      "kind": "original",
-      "likes": 36481,
-      "reposts": 5729,
-      "textZh": "关于因 AI/SI 而增加的密码学安全漏洞，你的银行账户或加密货币并不存在即时风险 https://t.co/iVfL4bqWMB"
+      "id": "2129057705004531804",
+      "name": "CZ 🔶 BNB",
+      "zh": "赵长鹏",
+      "username": "cz_binance",
+      "accountId": "cz_binance",
+      "text": "💯 bitcoin will stay.\n\nAt the next ATH, people will say, oh that guy is so lucky to have gotten into crypto early. Well, it's not just that they got in early; it's that they held, at TIMES like these. https://t.co/z0eD74TliM",
+      "createdAt": "2026-12-05T03:38:07.000Z",
+      "url": "https://x.com/cz_binance/status/2129057705004531804",
+      "kind": "quote",
+      "likes": 3575,
+      "reposts": 497,
+      "textZh": "💯 比特币会留下。\n\n到下一次历史新高时，人们会说，哦那个人运气真好，这么早就进入加密了。其实不只是他们进得早，而是他们在像现在这样的时刻仍选择持有。 https://t.co/z0eD74TliM"
     },
     {
       "id": "2128928964500426936",
@@ -268,20 +282,6 @@
       "textZh": "🤷‍♂️ https://t.co/FvoZEkULYa"
     },
     {
-      "id": "2128407055631564991",
-      "name": "CZ 🔶 BNB",
-      "zh": "赵长鹏",
-      "username": "cz_binance",
-      "accountId": "cz_binance",
-      "text": "😂 https://t.co/CGWYt41J4i",
-      "createdAt": "2026-12-03T08:32:40.000Z",
-      "url": "https://x.com/cz_binance/status/2128407055631564991",
-      "kind": "quote",
-      "likes": 12251,
-      "reposts": 800,
-      "textZh": "😂 https://t.co/CGWYt41J4i"
-    },
-    {
       "id": "2117719664008851609",
       "name": "Donald J. Trump",
       "zh": "特朗普",
@@ -294,6 +294,20 @@
       "likes": 0,
       "reposts": 2826,
       "textZh": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement…"
+    },
+    {
+      "id": "2129055170843885774",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "As the world's first cryptocurrency team to put quantum-resistant signatures on a testnet, TRON attaches great importance to the post-quantum cryptography upgrade. We expect to deliver a complete and secure post-quantum solution in Q1 next year for the entire TRON community, which will become one of the world's most secure settlement networks.",
+      "createdAt": "2026-12-05T03:28:03.000Z",
+      "url": "https://x.com/justinsuntron/status/2129055170843885774",
+      "kind": "original",
+      "likes": 240,
+      "reposts": 20,
+      "textZh": "作为全球首个将抗量子签名部署到测试网的加密货币团队，TRON 高度重视后量子密码学升级。我们预计明年第一季度为整个 TRON 社区交付一套完整且安全的后量子方案，使其成为全球最安全的结算网络之一。"
     },
     {
       "id": "2128866340719272279",
@@ -378,20 +392,6 @@
       "likes": 3125,
       "reposts": 300,
       "textZh": "市场对 AI 在密码学领域的最新进展反应过度了。\n\nAI 是一款出色的研究工具，但它并非让水变油的魔法。\n\n现有密码学工具箱足以确保未来三年内加密基础设施的安全。三年之后，加密行业也将负责任地应对：它将成为最快采用新密码学、完成系统升级的技术社区之一，速度远超绝大多数金融机构和银行。\n\n与此同时，AI 在密码学领域的研究成果也应以负责任的方式披露：明确说明哪些算法会受影响、影响的时间线与程度，并像对待软件漏洞那样及时发布新版本，让用户能够及时更新升级。"
-    },
-    {
-      "id": "2128485465502498887",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "The market has overreacted to recent AI advances in cryptography. \n\nAI is an excellent research tool, but it is not magic that can turn water into oil. \n\nExisting cryptographic tools are sufficient to keep everything secure for the next three years. Beyond that, crypto will act responsibly: it will be among the technical communities that can most quickly adopt new cryptography and upgrade their systems, far faster than the vast majority of financial institutions and banks. \n\nAt the same time, AI research findings in cryptography should be disclosed responsibly. That means being clear about which algorithms will be affected, on what timeline, and to what extent, and, as with software vulnerabilities, releasing new versions promptly so that users can update in time.",
-      "createdAt": "2026-12-03T13:44:14.000Z",
-      "url": "https://x.com/justinsuntron/status/2128485465502498887",
-      "kind": "original",
-      "likes": 2939,
-      "reposts": 339,
-      "textZh": "市场对 AI 在密码学领域的最新进展反应过度了。\n\nAI 是一款出色的研究工具，但它并非能把水变成油的魔法。\n\n现有的密码学工具足以在未来三年内保证一切安全。在那之后，加密行业也将负责任地应对：它会是能够最快采用新密码学并完成系统升级的技术社区之一，速度远超绝大多数金融机构和银行。\n\n与此同时，AI 在密码学领域的研究成果也应以负责任的方式披露。也就是说，要明确说明哪些算法会受影响、影响的时间线和程度，并像对待软件漏洞那样及时发布新版本，让用户能够及时更新。"
     },
     {
       "id": "2128846447642812588",
@@ -590,6 +590,20 @@
       "textZh": "我听从了 James 的建议，放慢节奏，然后意识到自己持有的比特币还是不够。\n\n谢谢您。 https://t.co/vrajYgqTdx"
     },
     {
+      "id": "2129055665444511812",
+      "name": "LEI",
+      "zh": "市场备忘",
+      "username": "TheMarketMemo",
+      "accountId": "TheMarketMemo",
+      "text": "回顧過去30多年的走勢，A 股大約有九成的時間處於下跌或漫長陰跌多狀態，只有一成的時間會出現急漲急跌的「A 型走勢」。反觀美國股市，過去 30 年內，即便經歷了 2000 年互聯網泡沫和 2008 年的金融危機，但總體上說，下跌週期都相對短暫，絕大多數時間維持斜線向上的長期趨勢。 https://t.co/qLsbdegmhE",
+      "createdAt": "2026-12-05T03:30:01.000Z",
+      "url": "https://x.com/TheMarketMemo/status/2129055665444511812",
+      "kind": "original",
+      "likes": 54,
+      "reposts": 5,
+      "textZh": "回顾过去30多年的走势，A 股大约有九成的时间处于下跌或漫长阴跌多状态，只有一成的时间会出现急涨急跌的「A 型走势」。反观美国股市，过去 30 年内，即便经历了 2000 年互联网泡沫和 2008 年的金融危机，但总体上说，下跌周期都相对短暂，绝大多数时间维持斜线向上的长期趋势。 https://t.co/qLsbdegmhE"
+    },
+    {
       "id": "2129027741534355616",
       "name": "LEI",
       "zh": "市场备忘",
@@ -672,20 +686,6 @@
       "likes": 847,
       "reposts": 10,
       "textZh": "十年前的今天，我举家搬迁至加拿大。 https://t.co/eJF7VRgbxg"
-    },
-    {
-      "id": "2128330892653334797",
-      "name": "LEI",
-      "zh": "市场备忘",
-      "username": "TheMarketMemo",
-      "accountId": "TheMarketMemo",
-      "text": "我們散戶、普通投資者相對於華爾街的機構來說，我們沒有資訊上的優勢，也沒有專業團隊和技術上的優勢。在這種市場博弈狀況中，我們的勝算在哪裡？ https://t.co/Xlr6iFYbT0",
-      "createdAt": "2026-12-03T03:30:01.000Z",
-      "url": "https://x.com/TheMarketMemo/status/2128330892653334797",
-      "kind": "original",
-      "likes": 261,
-      "reposts": 13,
-      "textZh": "我们散户、普通投资者相对于华尔街的机构来说，我们没有信息上的优势，也没有专业团队和技术上的优势。在这种市场博弈状况中，我们的胜算在哪里？ https://t.co/Xlr6iFYbT0"
     },
     {
       "id": "2128492532644647233",
