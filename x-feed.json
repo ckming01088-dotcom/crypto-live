@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-04T19:13:13.046+08:00",
+  "asOf": "2026-12-05T08:08:58.033+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,62 @@
   ],
   "posts": [
     {
+      "id": "2128958339111641387",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Good assessment https://t.co/vXRYRggk0U",
+      "createdAt": "2026-12-04T21:03:16.000Z",
+      "url": "https://x.com/elonmusk/status/2128958339111641387",
+      "kind": "quote",
+      "likes": 5523,
+      "reposts": 539,
+      "textZh": "不错的评估 https://t.co/vXRYRggk0U"
+    },
+    {
+      "id": "2128957196318753191",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "If you want to reach the smartest and most important decision-makers on Earth, advertise or promote your post on 𝕏! https://t.co/BiZGoW2HYV",
+      "createdAt": "2026-12-04T20:58:44.000Z",
+      "url": "https://x.com/elonmusk/status/2128957196318753191",
+      "kind": "quote",
+      "likes": 22999,
+      "reposts": 1767,
+      "textZh": "如果你想触达地球上最聪明、最重要的决策者，就在 𝕏 上投放广告或推广你的帖子！ https://t.co/BiZGoW2HYV"
+    },
+    {
+      "id": "2128947003908382800",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Cool https://t.co/QCnpCYDbXV",
+      "createdAt": "2026-12-04T20:18:14.000Z",
+      "url": "https://x.com/elonmusk/status/2128947003908382800",
+      "kind": "quote",
+      "likes": 3979,
+      "reposts": 456,
+      "textZh": "酷 https://t.co/QCnpCYDbXV"
+    },
+    {
+      "id": "2128930081397510319",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "𝕏 keeps reaching new all-time highs of usage! https://t.co/BiZGoW2HYV",
+      "createdAt": "2026-12-04T19:10:59.000Z",
+      "url": "https://x.com/elonmusk/status/2128930081397510319",
+      "kind": "quote",
+      "likes": 13000,
+      "reposts": 1434,
+      "textZh": "𝕏 的使用量不断创下历史新高！ https://t.co/BiZGoW2HYV"
+    },
+    {
       "id": "2128798065846817220",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -95,8 +151,8 @@
       "createdAt": "2026-12-04T10:26:24.000Z",
       "url": "https://x.com/elonmusk/status/2128798065846817220",
       "kind": "quote",
-      "likes": 1957,
-      "reposts": 244,
+      "likes": 6788,
+      "reposts": 855,
       "textZh": "直接问 Grok https://t.co/DlJS9FCxAZ"
     },
     {
@@ -109,8 +165,8 @@
       "createdAt": "2026-12-04T10:19:53.000Z",
       "url": "https://x.com/elonmusk/status/2128796425622552680",
       "kind": "original",
-      "likes": 10083,
-      "reposts": 1805,
+      "likes": 36481,
+      "reposts": 5729,
       "textZh": "关于因 AI/SI 而增加的密码学安全漏洞，你的银行账户或加密货币并不存在即时风险 https://t.co/iVfL4bqWMB"
     },
     {
@@ -123,65 +179,37 @@
       "createdAt": "2026-12-04T07:11:50.000Z",
       "url": "https://x.com/elonmusk/status/2128749101663854695",
       "kind": "quote",
-      "likes": 10048,
-      "reposts": 599,
+      "likes": 31851,
+      "reposts": 1598,
       "textZh": "太燃了 😂 https://t.co/FYT8JcGpos"
     },
     {
-      "id": "2128746614563258680",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Remind me in 10 years https://t.co/NQtGFmXC8c",
-      "createdAt": "2026-12-04T07:01:57.000Z",
-      "url": "https://x.com/elonmusk/status/2128746614563258680",
+      "id": "2128928964500426936",
+      "name": "CZ 🔶 BNB",
+      "zh": "赵长鹏",
+      "username": "cz_binance",
+      "accountId": "cz_binance",
+      "text": "A crisis is an opportunity. https://t.co/QA2En1eSGx",
+      "createdAt": "2026-12-04T19:06:33.000Z",
+      "url": "https://x.com/cz_binance/status/2128928964500426936",
       "kind": "quote",
-      "likes": 8021,
-      "reposts": 913,
-      "textZh": "十年后再提醒我 https://t.co/NQtGFmXC8c"
+      "likes": 7627,
+      "reposts": 682,
+      "textZh": "危机即是机遇。 https://t.co/QA2En1eSGx"
     },
     {
-      "id": "2128704400285671667",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Cyberdiner https://t.co/6UUtgj36Rc",
-      "createdAt": "2026-12-04T04:14:13.000Z",
-      "url": "https://x.com/elonmusk/status/2128704400285671667",
+      "id": "2128862376795787587",
+      "name": "CZ 🔶 BNB",
+      "zh": "赵长鹏",
+      "username": "cz_binance",
+      "accountId": "cz_binance",
+      "text": "Notice the distinction between cryptography and cryptocurrency. 🙏 https://t.co/9xlUqLkbxq",
+      "createdAt": "2026-12-04T14:41:57.000Z",
+      "url": "https://x.com/cz_binance/status/2128862376795787587",
       "kind": "quote",
-      "likes": 11489,
-      "reposts": 1205,
-      "textZh": "Cyberdiner https://t.co/6UUtgj36Rc"
-    },
-    {
-      "id": "2128700101208293507",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Starlink helps schools https://t.co/3zJ5hnBKnE",
-      "createdAt": "2026-12-04T03:57:08.000Z",
-      "url": "https://x.com/elonmusk/status/2128700101208293507",
-      "kind": "quote",
-      "likes": 3873,
-      "reposts": 518,
-      "textZh": "Starlink 帮助学校 https://t.co/3zJ5hnBKnE"
-    },
-    {
-      "id": "2128692595752665252",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "FSD 🪄 🐈 https://t.co/WqwrRUH98m",
-      "createdAt": "2026-12-04T03:27:18.000Z",
-      "url": "https://x.com/elonmusk/status/2128692595752665252",
-      "kind": "quote",
-      "likes": 6266,
-      "reposts": 755,
-      "textZh": "FSD 🪄 🐈 https://t.co/WqwrRUH98m"
+      "likes": 3186,
+      "reposts": 320,
+      "textZh": "请注意密码学（cryptography）与加密货币（cryptocurrency）的区别。🙏 https://t.co/9xlUqLkbxq"
     },
     {
       "id": "2128565603883737582",
@@ -193,8 +221,8 @@
       "createdAt": "2026-12-03T19:02:41.000Z",
       "url": "https://x.com/cz_binance/status/2128565603883737582",
       "kind": "quote",
-      "likes": 7234,
-      "reposts": 1013,
+      "likes": 8377,
+      "reposts": 1197,
       "textZh": "刚意识到，很多人可能被我们这个行业在这里的名称（crypto）搞混了。这个名字也许让人以为我们的行业会首先或唯一受到影响。这有点不幸。\n\nNSA/CISA 发布的是密码学（cryptography）公告，而不是“crypto（加密货币）”公告。\n\n密码学（加密/解密方法）到处都在使用。没有它，互联网就无法存在。你的银行余额不会显示。你的 AI 智能体无法工作。你的电脑密码登录也无法工作。\n\n当然，加密货币（crypto currency）顾名思义，也需要加密/解密。但它通常使用更强的加密方法。随着数学的进步，加密货币也会受到影响，但那是在上述所有其他东西之后。\n\n这并不降低实施升级的紧迫性。所以，继续干活吧。"
     },
     {
@@ -207,8 +235,8 @@
       "createdAt": "2026-12-03T14:48:27.000Z",
       "url": "https://x.com/cz_binance/status/2128501623978885555",
       "kind": "quote",
-      "likes": 2058,
-      "reposts": 187,
+      "likes": 2293,
+      "reposts": 210,
       "textZh": "继续建设！ https://t.co/EDE4okkR5P"
     },
     {
@@ -221,8 +249,8 @@
       "createdAt": "2026-12-03T14:40:29.000Z",
       "url": "https://x.com/cz_binance/status/2128499619986657387",
       "kind": "quote",
-      "likes": 14099,
-      "reposts": 1858,
+      "likes": 15343,
+      "reposts": 2002,
       "textZh": "没必要恐慌——需要的是行动，而且是大量的行动。是时候让恐慌（FUD）平息下来了！\n\nAI 会以指数级更快的速度解决数学问题，但各行业（AI、加密、互联网）将共同应对这些问题，并升级遗留系统。\n\n比特币/加密使用的加密强度远高于互联网（银行、政府、医疗等）。大多数加密系统也相对更新，并且更“开源”，这使它们比传统系统稍容易升级。尽管如此，这仍是一项海量的工作。\n\n加密是去中心化的，历史上一直缺乏协调，但鉴于威胁迫在眼前，是时候放下争论、一起执行了。\n\n@BNBChain 已为后量子安全准备了数月，目标是在 4-8 周内迁移到 PQC，生态系统中的大多数项目也会以相近的速度推进。\n\n我也会投入所需的时间，帮助其他项目，无论是比特币还是别的。\n\n十年之内，我们回望人类五千年的数学发展，可能会发现那只是我们所能理解的全部数学中很小的一部分。这会让密码学更安全，而不是更不安全。只是这些升级会“很头疼”。\n\n好消息是，在完成所有这些工作的过程中和之后，加密会成为赢家，因为我预计加密行业能比传统金融（TradFi）更快完成升级。\n\n开始干活吧。"
     },
     {
@@ -235,8 +263,8 @@
       "createdAt": "2026-12-03T08:37:59.000Z",
       "url": "https://x.com/cz_binance/status/2128408394482778123",
       "kind": "quote",
-      "likes": 3157,
-      "reposts": 260,
+      "likes": 3206,
+      "reposts": 264,
       "textZh": "🤷‍♂️ https://t.co/FvoZEkULYa"
     },
     {
@@ -249,37 +277,9 @@
       "createdAt": "2026-12-03T08:32:40.000Z",
       "url": "https://x.com/cz_binance/status/2128407055631564991",
       "kind": "quote",
-      "likes": 11939,
-      "reposts": 784,
+      "likes": 12251,
+      "reposts": 800,
       "textZh": "😂 https://t.co/CGWYt41J4i"
-    },
-    {
-      "id": "2128406739276157235",
-      "name": "CZ 🔶 BNB",
-      "zh": "赵长鹏",
-      "username": "cz_binance",
-      "accountId": "cz_binance",
-      "text": "well said https://t.co/vH2ksq1FsK",
-      "createdAt": "2026-12-03T08:31:25.000Z",
-      "url": "https://x.com/cz_binance/status/2128406739276157235",
-      "kind": "quote",
-      "likes": 9958,
-      "reposts": 466,
-      "textZh": "说得好 https://t.co/vH2ksq1FsK"
-    },
-    {
-      "id": "2128377532533870726",
-      "name": "CZ 🔶 BNB",
-      "zh": "赵长鹏",
-      "username": "cz_binance",
-      "accountId": "cz_binance",
-      "text": "Going on stage at Proof of Talk in Abu Dhabi in a few min.",
-      "createdAt": "2026-12-03T06:35:21.000Z",
-      "url": "https://x.com/cz_binance/status/2128377532533870726",
-      "kind": "original",
-      "likes": 3672,
-      "reposts": 154,
-      "textZh": "几分钟后将在阿布扎比的 Proof of Talk 上台发言。"
     },
     {
       "id": "2117719664008851609",
@@ -292,8 +292,22 @@
       "url": "https://x.com/realDonaldTrump/status/2117719664008851609",
       "kind": "repost",
       "likes": 0,
-      "reposts": 2827,
+      "reposts": 2826,
       "textZh": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement…"
+    },
+    {
+      "id": "2128866340719272279",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "这个世界上不存在牛逼但是坏的人。牛逼的人就是好人，菜逼就是坏逼。菜就是坏，菜才是坏。\n\n以前我搞管理搞考核还要看动机，到底是故意搞坏的，还是本来就是菜？都 AI 时代了，菜本身就是坏，一棍子打死没有任何问题。没听说过卸载豆包还要给理由的。\n\n看结果说话。 https://t.co/jfLlDEAR9F",
+      "createdAt": "2026-12-04T14:57:42.000Z",
+      "url": "https://x.com/justinsuntron/status/2128866340719272279",
+      "kind": "quote",
+      "likes": 1982,
+      "reposts": 114,
+      "textZh": "这个世界上不存在牛逼但是坏的人。牛逼的人就是好人，菜逼就是坏逼。菜就是坏，菜才是坏。\n\n以前我搞管理搞考核还要看动机，到底是故意搞坏的，还是本来就是菜？都 AI 时代了，菜本身就是坏，一棍子打死没有任何问题。没听说过卸载豆包还要给理由的。\n\n看结果说话。 https://t.co/jfLlDEAR9F"
     },
     {
       "id": "2128791435227070499",
@@ -305,8 +319,8 @@
       "createdAt": "2026-12-04T10:00:03.000Z",
       "url": "https://x.com/justinsuntron/status/2128791435227070499",
       "kind": "quote",
-      "likes": 12,
-      "reposts": 0,
+      "likes": 77,
+      "reposts": 9,
       "textZh": "GPT 6.2 已上线 @BAI_AGI https://t.co/Tn9xe7kpnQ"
     },
     {
@@ -319,8 +333,8 @@
       "createdAt": "2026-12-04T08:15:00.000Z",
       "url": "https://x.com/justinsuntron/status/2128764996171501886",
       "kind": "quote",
-      "likes": 39,
-      "reposts": 5,
+      "likes": 62,
+      "reposts": 14,
       "textZh": "一篇论文并不是一次 Lean 检验。 #JustinSunPrize https://t.co/EDrUEsQepO"
     },
     {
@@ -333,8 +347,8 @@
       "createdAt": "2026-12-04T06:12:47.000Z",
       "url": "https://x.com/justinsuntron/status/2128734239315423381",
       "kind": "quote",
-      "likes": 106,
-      "reposts": 8,
+      "likes": 175,
+      "reposts": 25,
       "textZh": "4.18 亿个账户。🔻 https://t.co/eUGyKZi4Nt"
     },
     {
@@ -347,8 +361,8 @@
       "createdAt": "2026-12-03T15:30:00.000Z",
       "url": "https://x.com/justinsuntron/status/2128512080626020601",
       "kind": "quote",
-      "likes": 121,
-      "reposts": 12,
+      "likes": 138,
+      "reposts": 18,
       "textZh": "AI 已经能玩《暗黑破坏神》了！ https://t.co/ggmEidswoB"
     },
     {
@@ -361,8 +375,8 @@
       "createdAt": "2026-12-03T13:54:34.000Z",
       "url": "https://x.com/justinsuntron/status/2128488062288343446",
       "kind": "original",
-      "likes": 2937,
-      "reposts": 277,
+      "likes": 3125,
+      "reposts": 300,
       "textZh": "市场对 AI 在密码学领域的最新进展反应过度了。\n\nAI 是一款出色的研究工具，但它并非让水变油的魔法。\n\n现有密码学工具箱足以确保未来三年内加密基础设施的安全。三年之后，加密行业也将负责任地应对：它将成为最快采用新密码学、完成系统升级的技术社区之一，速度远超绝大多数金融机构和银行。\n\n与此同时，AI 在密码学领域的研究成果也应以负责任的方式披露：明确说明哪些算法会受影响、影响的时间线与程度，并像对待软件漏洞那样及时发布新版本，让用户能够及时更新升级。"
     },
     {
@@ -375,23 +389,23 @@
       "createdAt": "2026-12-03T13:44:14.000Z",
       "url": "https://x.com/justinsuntron/status/2128485465502498887",
       "kind": "original",
-      "likes": 2873,
-      "reposts": 328,
+      "likes": 2939,
+      "reposts": 339,
       "textZh": "市场对 AI 在密码学领域的最新进展反应过度了。\n\nAI 是一款出色的研究工具，但它并非能把水变成油的魔法。\n\n现有的密码学工具足以在未来三年内保证一切安全。在那之后，加密行业也将负责任地应对：它会是能够最快采用新密码学并完成系统升级的技术社区之一，速度远超绝大多数金融机构和银行。\n\n与此同时，AI 在密码学领域的研究成果也应以负责任的方式披露。也就是说，要明确说明哪些算法会受影响、影响的时间线和程度，并像对待软件漏洞那样及时发布新版本，让用户能够及时更新。"
     },
     {
-      "id": "2128459243363946660",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "Six years of this donation. https://t.co/CTCRs16iwj",
-      "createdAt": "2026-12-03T12:00:03.000Z",
-      "url": "https://x.com/justinsuntron/status/2128459243363946660",
-      "kind": "quote",
-      "likes": 334,
-      "reposts": 24,
-      "textZh": "这笔捐赠已满六年。 https://t.co/CTCRs16iwj"
+      "id": "2128846447642812588",
+      "name": "Michael Saylor",
+      "zh": "Saylor",
+      "username": "saylor",
+      "accountId": "saylor",
+      "text": "Bitcoin’s quantum leap will harden the network and reinforce its scarcity. I expect Bitcoin to phase out vulnerable signatures, protect legitimate owners’ ability to spend, and keep lost coins permanently out of circulation.",
+      "createdAt": "2026-12-04T13:38:39.000Z",
+      "url": "https://x.com/saylor/status/2128846447642812588",
+      "kind": "original",
+      "likes": 18157,
+      "reposts": 1522,
+      "textZh": "比特币的量子飞跃将强化网络并巩固其稀缺性。我预计比特币将淘汰易受攻击的签名、保护合法所有者的花费能力，并让丢失的币永久退出流通。"
     },
     {
       "id": "2128597000304144707",
@@ -403,8 +417,8 @@
       "createdAt": "2026-12-03T21:07:26.000Z",
       "url": "https://x.com/saylor/status/2128597000304144707",
       "kind": "original",
-      "likes": 7172,
-      "reposts": 1045,
+      "likes": 8669,
+      "reposts": 1282,
       "textZh": "请读 NSA 的原文，而不是新闻标题。Bill Miller IV 今天下午在 Power Lunch 上为比特币的安全性做了辩护。 https://t.co/abwBjoE0FT"
     },
     {
@@ -417,8 +431,8 @@
       "createdAt": "2026-12-03T19:08:17.000Z",
       "url": "https://x.com/saylor/status/2128567013689938353",
       "kind": "quote",
-      "likes": 10741,
-      "reposts": 770,
+      "likes": 12229,
+      "reposts": 865,
       "textZh": "做好准备，而不是恐慌。 https://t.co/vfMbq6V0uh"
     },
     {
@@ -431,8 +445,8 @@
       "createdAt": "2026-12-03T14:30:00.000Z",
       "url": "https://x.com/saylor/status/2128496979781058717",
       "kind": "original",
-      "likes": 39819,
-      "reposts": 4047,
+      "likes": 42808,
+      "reposts": 4328,
       "textZh": "比特币可以升级其密码学，开发者已经在为后量子时代做准备。目前尚未有针对比特币密码学的、可实际操作的 AI 或量子攻击被公开演示。我预计比特币将与数字世界的其余部分保持同步。"
     },
     {
@@ -445,8 +459,8 @@
       "createdAt": "2026-12-02T22:55:15.000Z",
       "url": "https://x.com/saylor/status/2128261744024060334",
       "kind": "original",
-      "likes": 4252,
-      "reposts": 327,
+      "likes": 4373,
+      "reposts": 335,
       "textZh": "₿熊不会开车。 https://t.co/eQumoRfmcN"
     },
     {
@@ -459,8 +473,8 @@
       "createdAt": "2026-12-02T18:23:25.000Z",
       "url": "https://x.com/saylor/status/2128193333956870296",
       "kind": "original",
-      "likes": 2153,
-      "reposts": 184,
+      "likes": 2190,
+      "reposts": 182,
       "textZh": "Stretch 在与这些收益型 ETF 的对比中七战全胜。$STRC 过去一年的回报率为 14.4%，领先最接近的基金 $SGOV 近 11 个百分点。 https://t.co/DWFAyq7ZQd"
     },
     {
@@ -473,23 +487,37 @@
       "createdAt": "2026-12-02T15:42:42.000Z",
       "url": "https://x.com/saylor/status/2128152886727397534",
       "kind": "original",
-      "likes": 3627,
-      "reposts": 285,
+      "likes": 3662,
+      "reposts": 288,
       "textZh": "苹果胜过了 Stretch。其余的“七巨头”则没有。我们的数字信贷 $STRC 过去一年回报率为 14.4%。 https://t.co/6q3gZbbHvC"
     },
     {
-      "id": "2128121720297107513",
-      "name": "Michael Saylor",
-      "zh": "Saylor",
-      "username": "saylor",
-      "accountId": "saylor",
-      "text": "In a year when Bitcoin fell 30.6%, Stretch ($STRC) returned 14.4% including dividends. That put our Digital Credit 45 percentage points ahead of Bitcoin. https://t.co/2AnVPetFQW",
-      "createdAt": "2026-12-02T13:38:51.000Z",
-      "url": "https://x.com/saylor/status/2128121720297107513",
+      "id": "2128979342764179793",
+      "name": "Matt Cole",
+      "zh": "Cole",
+      "username": "ColeMacro",
+      "accountId": "ColeMacro",
+      "text": "Our article lays out a first-principles framework explaining why the Bitcoin network should not freeze dormant coins, even after a grace period, or rate-limit spending from any wallet, including those attributed to Satoshi. https://t.co/2qVgSlPyHU",
+      "createdAt": "2026-12-04T22:26:44.000Z",
+      "url": "https://x.com/ColeMacro/status/2128979342764179793",
       "kind": "original",
-      "likes": 4018,
-      "reposts": 333,
-      "textZh": "在比特币下跌 30.6% 的这一年，Stretch（$STRC）含股息回报率为 14.4%。这使我们的数字信贷领先比特币 45 个百分点。 https://t.co/2AnVPetFQW"
+      "likes": 321,
+      "reposts": 40,
+      "textZh": "我们的文章提出了一套第一性原理框架，说明为什么比特币网络不应冻结休眠币——即使在宽限期之后也不应——也不应对任何钱包的花费设限，包括那些被认为属于中本聪的钱包。 https://t.co/2qVgSlPyHU"
+    },
+    {
+      "id": "2128941507847893429",
+      "name": "Matt Cole",
+      "zh": "Cole",
+      "username": "ColeMacro",
+      "accountId": "ColeMacro",
+      "text": "Amplification ratio at 95%, feeling more bullish than I have in quite a while, and live in 5 minutes! https://t.co/s9bVjfR13d",
+      "createdAt": "2026-12-04T19:56:23.000Z",
+      "url": "https://x.com/ColeMacro/status/2128941507847893429",
+      "kind": "quote",
+      "likes": 315,
+      "reposts": 28,
+      "textZh": "放大比率达到 95%，比好久以来都更看好，5 分钟后直播！ https://t.co/s9bVjfR13d"
     },
     {
       "id": "2128684511483572658",
@@ -501,8 +529,8 @@
       "createdAt": "2026-12-04T02:55:11.000Z",
       "url": "https://x.com/ColeMacro/status/2128684511483572658",
       "kind": "quote",
-      "likes": 251,
-      "reposts": 9,
+      "likes": 361,
+      "reposts": 11,
       "textZh": "不。 https://t.co/NlnAvFcf0w"
     },
     {
@@ -515,8 +543,8 @@
       "createdAt": "2026-12-03T20:05:55.000Z",
       "url": "https://x.com/ColeMacro/status/2128581517115060251",
       "kind": "quote",
-      "likes": 437,
-      "reposts": 33,
+      "likes": 474,
+      "reposts": 38,
       "textZh": "一场及时、高信息量的对话即将在一小时后开始，由 @adam3us 和 @IIICapital 讨论量子、AI 和比特币。\n\n欢迎收看！ https://t.co/DPOhZTtzYH"
     },
     {
@@ -529,8 +557,8 @@
       "createdAt": "2026-12-03T14:07:03.000Z",
       "url": "https://x.com/ColeMacro/status/2128491206716064117",
       "kind": "quote",
-      "likes": 862,
-      "reposts": 41,
+      "likes": 886,
+      "reposts": 44,
       "textZh": "我听从了 James 的建议，放慢节奏，然后意识到自己持有的比特币还是不够。\n\n谢谢您。 https://t.co/vrajYgqTdx"
     },
     {
@@ -543,8 +571,8 @@
       "createdAt": "2026-12-03T13:10:49.000Z",
       "url": "https://x.com/ColeMacro/status/2128477055637733465",
       "kind": "quote",
-      "likes": 991,
-      "reposts": 82,
+      "likes": 1006,
+      "reposts": 83,
       "textZh": "这是一篇关于比特币量子风险及后续工作的重要阅读。\n\n我们的长期看多逻辑一如既往地坚实。 https://t.co/Wp3IsHeAYl"
     },
     {
@@ -557,37 +585,37 @@
       "createdAt": "2026-12-03T03:30:12.000Z",
       "url": "https://x.com/ColeMacro/status/2128330937113166324",
       "kind": "original",
-      "likes": 380,
+      "likes": 388,
       "reposts": 36,
       "textZh": "“给公司亏钱，我会表示理解。给公司的声誉造成一丝损害，我会毫不留情。”\n- 沃伦·巴菲特\n\n这是企业长期成功的一项重要标准，也是我们整个行业必须毫不妥协地坚持的标准。"
     },
     {
-      "id": "2127906657971962334",
-      "name": "Matt Cole",
-      "zh": "Cole",
-      "username": "ColeMacro",
-      "accountId": "ColeMacro",
-      "text": "We will never forget the legacy of Warren Buffett.\n\nMay he rest in peace. https://t.co/6HyRW8ARk5",
-      "createdAt": "2026-12-01T23:24:16.000Z",
-      "url": "https://x.com/ColeMacro/status/2127906657971962334",
-      "kind": "quote",
-      "likes": 355,
-      "reposts": 24,
-      "textZh": "我们永远不会忘记沃伦·巴菲特留下的遗产。\n\n愿他安息。 https://t.co/6HyRW8ARk5"
+      "id": "2128920808047489486",
+      "name": "LEI",
+      "zh": "市场备忘",
+      "username": "TheMarketMemo",
+      "accountId": "TheMarketMemo",
+      "text": "怎樣看圖？以 $SOXX 為例。\n\n1. 找到上一個歷史最高價（此最高價之後有一波明顯的下跌趨勢）作為圖面的起點，以此定位圖面的觀察範圍。圖面範圍內應該呈現出一個巨大的 N 字形或 M 字形。\n2. 在當前價下方較大籌碼峰位置找到兩條水平線：一條畫在籌碼峰的起點，一條畫在籌碼峰的最高點——由此可知股價下方的支撐力範圍。\n3. 如上述第2條：在當前價上方尋找較大籌碼峰，並畫出兩條水平線，由此可知股價上方的阻力範圍。\n\n假若股價總是能夠在支撐力範圍內阻止下跌、引發反彈，並能夠向上突破最大阻力位，將阻力轉化為支撐，這就是牛市特徵——支撐有效；反之，股價總是跌破最大支撐位，反彈無法突破（甚至無法到達）最大阻力位，這就是熊市特徵——阻力有效。\n\n目前 SOXX 是完全空頭排列：兩條 20 天移動平均線（灰色）< 兩條 60 天移動平均線（紅色）< 兩條 120 天移動平均線（藍色），表明股價運行的最小阻力方向是：向下。我使用同一參數的 MA 和 EMA 兩種均線，相互驗證趨勢的可靠性。\n\n圖面上的籌碼指標是 VRVP（View Range Volume Profile），綠色籌碼範圍表達圖面中 70% 的籌碼分佈，灰色籌碼表達的則是剩餘 30% 的籌碼分佈。由圖可知， SOXX 當前圖面時間跨度中，至少 40% 的籌碼被套牢。\n\n此 TradingView 指標免費分享，請見評論區⬇️",
+      "createdAt": "2026-12-04T18:34:08.000Z",
+      "url": "https://x.com/TheMarketMemo/status/2128920808047489486",
+      "kind": "original",
+      "likes": 257,
+      "reposts": 27,
+      "textZh": "怎样看图？以 $SOXX 为例。\n\n1. 找到上一个历史最高价（此最高价之后有一波明显的下跌趋势）作为图面的起点，以此定位图面的观察范围。图面范围内应该呈现出一个巨大的 N 字形或 M 字形。\n2. 在当前价下方较大筹码峰位置找到两条水平线：一条画在筹码峰的起点，一条画在筹码峰的最高点——由此可知股价下方的支撑力范围。\n3. 如上述第2条：在当前价上方寻找较大筹码峰，并画出两条水平线，由此可知股价上方的阻力范围。\n\n假若股价总是能够在支撑力范围内阻止下跌、引发反弹，并能够向上突破最大阻力位，将阻力转化为支撑，这就是牛市特征——支撑有效；反之，股价总是跌破最大支撑位，反弹无法突破（甚至无法到达）最大阻力位，这就是熊市特征——阻力有效。\n\n目前 SOXX 是完全空头排列：两条 20 天移动平均线（灰色）< 两条 60 天移动平均线（红色）< 两条 120 天移动平均线（蓝色），表明股价运行的最小阻力方向是：向下。我使用同一参数的 MA 和 EMA 两种均线，相互验证趋势的可靠性。\n\n图面上的筹码指标是 VRVP（View Range Volume Profile），绿色筹码范围表达图面中 70% 的筹码分布，灰色筹码表达的则是剩余 30% 的筹码分布。由图可知， SOXX 当前图面时间跨度中，至少 40% 的筹码被套牢。\n\n此 TradingView 指标免费分享，请见评论区⬇️"
     },
     {
-      "id": "2127843674461811118",
-      "name": "Matt Cole",
-      "zh": "Cole",
-      "username": "ColeMacro",
-      "accountId": "ColeMacro",
-      "text": "The @saturn_credit guys brought some great questions. We went deep on Strive’s unique capital structure.\n\nWe also covered the long-term dollar bear market thesis for Bitcoin, the future of digital credit, and more.\n\n$ASST $SATA $SATS https://t.co/aFt1EXG9BL",
-      "createdAt": "2026-12-01T19:14:00.000Z",
-      "url": "https://x.com/ColeMacro/status/2127843674461811118",
-      "kind": "quote",
-      "likes": 190,
-      "reposts": 27,
-      "textZh": "@saturn_credit 的伙伴们提出了一些很好的问题。我们深入讨论了 Strive 独特的资本结构。\n\n我们还谈到了比特币的长期美元熊市论点、数字信贷的未来，以及更多内容。\n\n$ASST $SATA $SATS https://t.co/aFt1EXG9BL"
+      "id": "2128894223038775347",
+      "name": "LEI",
+      "zh": "市场备忘",
+      "username": "TheMarketMemo",
+      "accountId": "TheMarketMemo",
+      "text": "關於 AI 目前有兩種聲音：\n\n第一種：AI 晶片、儲存供不應求，2027 年 AI 總投資額可能是 2026 年的 2.5 倍。\n\n另外一種聲音：錢從哪裡來？融資利率越來越高，債務違約風險越來越大。\n\n很顯然，目前市場更相信第二類敘事。",
+      "createdAt": "2026-12-04T16:48:30.000Z",
+      "url": "https://x.com/TheMarketMemo/status/2128894223038775347",
+      "kind": "original",
+      "likes": 129,
+      "reposts": 7,
+      "textZh": "关于 AI 目前有两种声音：\n\n第一种：AI 芯片、储存供不应求，2027 年 AI 总投资额可能是 2026 年的 2.5 倍。\n\n另外一种声音：钱从哪里来？融资利率越来越高，债务违约风险越来越大。\n\n很显然，目前市场更相信第二类叙事。"
     },
     {
       "id": "2128517839141355561",
@@ -599,7 +627,7 @@
       "createdAt": "2026-12-03T15:52:53.000Z",
       "url": "https://x.com/TheMarketMemo/status/2128517839141355561",
       "kind": "quote",
-      "likes": 161,
+      "likes": 180,
       "reposts": 8,
       "textZh": "BTC 当前价下方较大的筹码密集区（市场公允价格）在 30000 左右 https://t.co/XyhrqR2jX7"
     },
@@ -613,7 +641,7 @@
       "createdAt": "2026-12-03T15:01:49.000Z",
       "url": "https://x.com/TheMarketMemo/status/2128504987680665749",
       "kind": "quote",
-      "likes": 178,
+      "likes": 193,
       "reposts": 5,
       "textZh": "我不懂黎曼猜想，也不懂量子加密技术，懂得看图就够了。做不到先知先觉，至少要做到后知后觉。 https://t.co/aln2mx8CBJ"
     },
@@ -627,7 +655,7 @@
       "createdAt": "2026-12-03T05:21:00.000Z",
       "url": "https://x.com/TheMarketMemo/status/2128358819483029651",
       "kind": "original",
-      "likes": 834,
+      "likes": 847,
       "reposts": 10,
       "textZh": "十年前的今天，我举家搬迁至加拿大。 https://t.co/eJF7VRgbxg"
     },
@@ -641,7 +669,7 @@
       "createdAt": "2026-12-03T03:30:01.000Z",
       "url": "https://x.com/TheMarketMemo/status/2128330892653334797",
       "kind": "original",
-      "likes": 251,
+      "likes": 261,
       "reposts": 13,
       "textZh": "我们散户、普通投资者相对于华尔街的机构来说，我们没有信息上的优势，也没有专业团队和技术上的优势。在这种市场博弈状况中，我们的胜算在哪里？ https://t.co/Xlr6iFYbT0"
     },
@@ -660,34 +688,6 @@
       "textZh": "孙子兵法中有一段话，堪称经典：「古之所谓善战者，胜于易胜者也。故善战者之胜也，无智名，无勇功。故其战胜不忒，不忒者，其所措必胜，胜已败者也。故善战者，立于不败之地，而不失敌之败也。是故胜兵先胜而后求战，败兵先战而后求胜。」\n\n@Grok 这段话放在投资交易中如何理解？ https://t.co/hwpEusEXL3"
     },
     {
-      "id": "2127907053088002267",
-      "name": "LEI",
-      "zh": "市场备忘",
-      "username": "TheMarketMemo",
-      "accountId": "TheMarketMemo",
-      "text": "沃倫·巴菲特逝世，享年 96 歲。\n\n巴菲特對我影響最深的一句話：「要獲得非凡的成就，並不需要做非凡的事情。你需要的是紀律和一致性」。\n\nRIP. https://t.co/v1BC9ABter",
-      "createdAt": "2026-12-01T23:25:50.000Z",
-      "url": "https://x.com/TheMarketMemo/status/2127907053088002267",
-      "kind": "original",
-      "likes": 1531,
-      "reposts": 149,
-      "textZh": "沃伦·巴菲特逝世，享年 96 岁。\n\n巴菲特对我影响最深的一句话：「要获得非凡的成就，并不需要做非凡的事情。你需要的是纪律和一致性」。\n\nRIP. https://t.co/v1BC9ABter"
-    },
-    {
-      "id": "2127817913159787003",
-      "name": "LEI",
-      "zh": "市场备忘",
-      "username": "TheMarketMemo",
-      "accountId": "TheMarketMemo",
-      "text": "現在回頭看，圖形上包含的資訊，對我們普通投資者來說太重要了。重點是，學會看圖並不困難。 https://t.co/hsEQLsjwnI",
-      "createdAt": "2026-12-01T17:31:38.000Z",
-      "url": "https://x.com/TheMarketMemo/status/2127817913159787003",
-      "kind": "original",
-      "likes": 352,
-      "reposts": 26,
-      "textZh": "现在回头看，图形上包含的信息，对我们普通投资者来说太重要了。重点是，学会看图并不困难。 https://t.co/hsEQLsjwnI"
-    },
-    {
       "id": "2128492532644647233",
       "name": "JackYi",
       "zh": "JackYi",
@@ -697,7 +697,7 @@
       "createdAt": "2026-12-03T14:12:19.000Z",
       "url": "https://x.com/Jackyi_ld/status/2128492532644647233",
       "kind": "original",
-      "likes": 86,
+      "likes": 87,
       "reposts": 2,
       "textZh": "显然比特币现在是安全的，但是也为行业敲响了警钟，必须团结尽快找到解决方案，以应对AI不可预测的进化恐惧。就像我们最近反复说的，现在处于金融风险和流动性危机宏观环境下，保持现金策略，尝试跌多做反弹也要及时止盈止损，一周前说我们当下的逃点都可能是未来的高点。今天的fud只是加速了这个下跌速度，下跌趋势中你只需要一次最终抄底。我们依旧需要等美股回调到位，泡沫和杠杆清理完成才会迎来真正的底部和宽松放水。"
     },
@@ -711,7 +711,7 @@
       "createdAt": "2026-12-03T02:42:49.000Z",
       "url": "https://x.com/Jackyi_ld/status/2128319010471350782",
       "kind": "original",
-      "likes": 55,
+      "likes": 56,
       "reposts": 0,
       "textZh": "AI编剧都没那么厉害，9年前得罪发币集团，被写那篇黑稿的时刻，我已经知道这种运作套路了。这么多年专注在投资和交易，虽然有过巨大回撤，但是从未有过亏损。不过得承认人过于顺利的时刻，容易骄傲和固执，这是未来必须总结的经验教训。我们现在一半精力，资金和人才集中在ai领域，尤其是算力，芯片，数据和应用这4个方向，除了不赞成孙正义这种杠杆模式，其他尽一切能力ALL IN AI，何况泡沫退去的时刻才是真正的机会，牛市高峰都是套牢机会，熊市底部才是投资机会。"
     },
@@ -767,7 +767,7 @@
       "createdAt": "2026-12-01T04:57:53.000Z",
       "url": "https://x.com/Jackyi_ld/status/2127628229439893753",
       "kind": "original",
-      "likes": 138,
+      "likes": 137,
       "reposts": 6,
       "textZh": "每当熊市，就有各种fud加密声音，首先承认加密过去几年是失望的，预期中的加密重构金融并没有发生，其次加密项目大部分Rug结尾。最后是AI带来的冲击，无论是投资机会还是技术进步速度和实用性。这些因素逐渐让加密失去了吸引力，现在的行业像极了2019年。但是，比特币还是那个对冲印钞机和私有财产手段，并没有什么变化，只是现在宏观环境处于加息周期，除了AI大牛市，金融处于流动性紧缩，我们依旧相信未来会迎来降息放水，加密新一轮牛市还是有不错的回报机会。牛市顶部才谈fud和逃离，熊市悲观论并不高明。但是配置AI投资确实是每个投资人的必修项。"
     },
