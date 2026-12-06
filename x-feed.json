@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-06T18:10:48.294+08:00",
+  "asOf": "2026-12-06T21:10:02.052+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -492,6 +492,20 @@
       "textZh": "Stretch 在与这些收益型 ETF 的对比中七战全胜。$STRC 过去一年的回报率为 14.4%，领先最接近的基金 $SGOV 近 11 个百分点。 https://t.co/DWFAyq7ZQd"
     },
     {
+      "id": "2129562194320982444",
+      "name": "Matt Cole",
+      "zh": "Cole",
+      "username": "ColeMacro",
+      "accountId": "ColeMacro",
+      "text": "Did some shopping over the weekend. https://t.co/uKJyPOoy06",
+      "createdAt": "2026-12-06T13:02:47.000Z",
+      "url": "https://x.com/ColeMacro/status/2129562194320982444",
+      "kind": "original",
+      "likes": 140,
+      "reposts": 18,
+      "textZh": "周末买了点东西。 https://t.co/uKJyPOoy06"
+    },
+    {
       "id": "2129368952560406647",
       "name": "Matt Cole",
       "zh": "Cole",
@@ -574,20 +588,6 @@
       "likes": 436,
       "reposts": 34,
       "textZh": "Strive 是一家资产管理公司，也是持有比特币的第四大上市公司，不会支持任何冻结比特币的做法。\n\n其他许多大型比特币公司也在释放同样的信号。\n\n围绕冻结币的共识变更不会发生。\n\n这对比特币是利好。 https://t.co/umHsuCIlLH"
-    },
-    {
-      "id": "2128979342764179793",
-      "name": "Matt Cole",
-      "zh": "Cole",
-      "username": "ColeMacro",
-      "accountId": "ColeMacro",
-      "text": "Our article lays out a first-principles framework explaining why the Bitcoin network should not freeze dormant coins, even after a grace period, or rate-limit spending from any wallet, including those attributed to Satoshi. https://t.co/2qVgSlPyHU",
-      "createdAt": "2026-12-04T22:26:44.000Z",
-      "url": "https://x.com/ColeMacro/status/2128979342764179793",
-      "kind": "original",
-      "likes": 321,
-      "reposts": 40,
-      "textZh": "我们的文章提出了一套第一性原理框架，说明为什么比特币网络不应冻结休眠币——即使在宽限期之后也不应——也不应对任何钱包的花费设限，包括那些被认为属于中本聪的钱包。 https://t.co/2qVgSlPyHU"
     },
     {
       "id": "2129440342550466829",
