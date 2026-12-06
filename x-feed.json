@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-06T13:09:45.668+08:00",
+  "asOf": "2026-12-06T14:06:56.530+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -123,8 +123,8 @@
       "createdAt": "2026-12-05T18:23:07.000Z",
       "url": "https://x.com/elonmusk/status/2129280423226380508",
       "kind": "original",
-      "likes": 39588,
-      "reposts": 3430,
+      "likes": 40914,
+      "reposts": 3548,
       "textZh": "昨晚参观了 SpaceX 的 Colossus 1 和 2，今天早上又看了我们的 Duke 发电厂和 Colossus 2。看起来非常壮观！\n \n非常感谢 SpaceX 团队和承包商，他们正在创造世界纪录，以惊人的速度把海量算力部署上线！！❤️❤️🦾🦾\n\n也感谢田纳西州、密西西比州，尤其是孟菲斯和南黑文给予的支持。\n\n我们会确保这些超级计算机集群成为你们社区长期的重要资产。这样做既是正确的，也是我们配得上你们支持的唯一方式。"
     },
     {
@@ -182,6 +182,20 @@
       "likes": 1052,
       "reposts": 168,
       "textZh": "𝕏 https://t.co/EaxGctN6xa"
+    },
+    {
+      "id": "2129448956698698089",
+      "name": "CZ 🔶 BNB",
+      "zh": "赵长鹏",
+      "username": "cz_binance",
+      "accountId": "cz_binance",
+      "text": "👇 https://t.co/6fshB8VHKf",
+      "createdAt": "2026-12-06T05:32:49.000Z",
+      "url": "https://x.com/cz_binance/status/2129448956698698089",
+      "kind": "quote",
+      "likes": 851,
+      "reposts": 128,
+      "textZh": "👇 https://t.co/6fshB8VHKf"
     },
     {
       "id": "2129434542775975943",
@@ -266,20 +280,6 @@
       "likes": 7627,
       "reposts": 682,
       "textZh": "危机即是机遇。 https://t.co/QA2En1eSGx"
-    },
-    {
-      "id": "2128862376795787587",
-      "name": "CZ 🔶 BNB",
-      "zh": "赵长鹏",
-      "username": "cz_binance",
-      "accountId": "cz_binance",
-      "text": "Notice the distinction between cryptography and cryptocurrency. 🙏 https://t.co/9xlUqLkbxq",
-      "createdAt": "2026-12-04T14:41:57.000Z",
-      "url": "https://x.com/cz_binance/status/2128862376795787587",
-      "kind": "quote",
-      "likes": 3186,
-      "reposts": 320,
-      "textZh": "请注意密码学（cryptography）与加密货币（cryptocurrency）的区别。🙏 https://t.co/9xlUqLkbxq"
     },
     {
       "id": "2117719664008851609",
