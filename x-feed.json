@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-06T14:06:56.530+08:00",
+  "asOf": "2026-12-06T15:05:29.666+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,34 @@
   ],
   "posts": [
     {
+      "id": "2129470673395523653",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Bullseye 🎯 https://t.co/7VlfFYPBxp",
+      "createdAt": "2026-12-06T06:59:06.000Z",
+      "url": "https://x.com/elonmusk/status/2129470673395523653",
+      "kind": "quote",
+      "likes": 501,
+      "reposts": 86,
+      "textZh": "正中靶心 🎯 https://t.co/7VlfFYPBxp"
+    },
+    {
+      "id": "2129469330492727695",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "True https://t.co/bjRVhRqQbY",
+      "createdAt": "2026-12-06T06:53:46.000Z",
+      "url": "https://x.com/elonmusk/status/2129469330492727695",
+      "kind": "quote",
+      "likes": 710,
+      "reposts": 122,
+      "textZh": "没错 https://t.co/bjRVhRqQbY"
+    },
+    {
       "id": "2129290161989042477",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -154,34 +182,6 @@
       "likes": 12786,
       "reposts": 1494,
       "textZh": "很棒的访谈 https://t.co/r56Nun9uM5"
-    },
-    {
-      "id": "2129235237691412976",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Correct, Bill Gates wants the USAID for himself https://t.co/Ez5DYYGw4g",
-      "createdAt": "2026-12-05T15:23:34.000Z",
-      "url": "https://x.com/elonmusk/status/2129235237691412976",
-      "kind": "quote",
-      "likes": 56557,
-      "reposts": 11513,
-      "textZh": "没错，比尔·盖茨想把 USAID 据为己有 https://t.co/Ez5DYYGw4g"
-    },
-    {
-      "id": "2129133414452216240",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "𝕏 https://t.co/EaxGctN6xa",
-      "createdAt": "2026-12-05T08:38:58.000Z",
-      "url": "https://x.com/elonmusk/status/2129133414452216240",
-      "kind": "quote",
-      "likes": 1052,
-      "reposts": 168,
-      "textZh": "𝕏 https://t.co/EaxGctN6xa"
     },
     {
       "id": "2129448956698698089",
