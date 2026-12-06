@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-06T09:05:42.352+08:00",
+  "asOf": "2026-12-06T10:04:26.743+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -123,8 +123,8 @@
       "createdAt": "2026-12-05T18:23:07.000Z",
       "url": "https://x.com/elonmusk/status/2129280423226380508",
       "kind": "original",
-      "likes": 29493,
-      "reposts": 2486,
+      "likes": 33832,
+      "reposts": 2925,
       "textZh": "昨晚参观了 SpaceX 的 Colossus 1 和 2，今天早上又看了我们的 Duke 发电厂和 Colossus 2。看起来非常壮观！\n \n非常感谢 SpaceX 团队和承包商，他们正在创造世界纪录，以惊人的速度把海量算力部署上线！！❤️❤️🦾🦾\n\n也感谢田纳西州、密西西比州，尤其是孟菲斯和南黑文给予的支持。\n\n我们会确保这些超级计算机集群成为你们社区长期的重要资产。这样做既是正确的，也是我们配得上你们支持的唯一方式。"
     },
     {
@@ -182,6 +182,20 @@
       "likes": 1052,
       "reposts": 168,
       "textZh": "𝕏 https://t.co/EaxGctN6xa"
+    },
+    {
+      "id": "2129387241827074356",
+      "name": "CZ 🔶 BNB",
+      "zh": "赵长鹏",
+      "username": "cz_binance",
+      "accountId": "cz_binance",
+      "text": "Good summary. \n\nI know I discussed option 2 on a podcast before, but I'm not married to it. For the record, All three options are fine with me personally. I will support whatever the community gravitates towards to.\n\nJust a minor point on option one: even when the technology becomes available, it's not zero-cost. It will be hugely expensive and they will have to do this address by address. Option-wise it's not as bad as it sounds. It's almost like mining: they have to spend the cost to get those addresses. I could be wrong. 🤷",
+      "createdAt": "2026-12-06T01:27:35.000Z",
+      "url": "https://x.com/cz_binance/status/2129387241827074356",
+      "kind": "quote",
+      "likes": 784,
+      "reposts": 68,
+      "textZh": "很好的总结。\n\n我知道自己以前在播客里谈过方案 2，但我并不执着于它。郑重说明，这三个方案我个人都觉得可以。社区倾向哪一个，我都会支持。\n\n关于方案一，只补充一小点：即便技术已经可用，也不是零成本。代价会非常高，而且必须一个地址一个地址地做。就方案本身而言，并没有听起来那么糟。这几乎就像挖矿：他们必须付出成本才能拿到那些地址。我也可能说错了。🤷"
     },
     {
       "id": "2129247405401104888",
@@ -266,20 +280,6 @@
       "likes": 2293,
       "reposts": 210,
       "textZh": "继续建设！ https://t.co/EDE4okkR5P"
-    },
-    {
-      "id": "2128499619986657387",
-      "name": "CZ 🔶 BNB",
-      "zh": "赵长鹏",
-      "username": "cz_binance",
-      "accountId": "cz_binance",
-      "text": "There is no need to panic - there is a need for action, massive amounts of it. Time to calm the FUD down!\n\nAI will solve math problems exponentially faster, but the industries (AI, crypto, internet) will work together to address the issues and upgrade legacy systems.\n\nBitcoin/crypto uses far stronger encryption than the internet (banking, gov, healthcare, etc). Most crypto systems are newer too (relatively speaking), and more \"open-source\", which make them slightly easier to upgrade than traditional systems. Regardless, it's a huge amount of work.\n\nCrypto is decentralized and has historically suffered from a lack of coordination, but given the imminent threat, it's time to put the debates aside, and execute together.\n\n@BNBChain has been preparing for post-quantum security for months and aims to move to PQC within 4-8 weeks, with most of the ecosystem projects also moving at similar speeds.\n\nI will spend as much time as needed to help on other projects too, bitcoin or others.\n\nWithin a decade, we may look back at the 5,000 years of math development by humans to be only a tiny portion of all the math we understand. This will make cryptography more secure, not less. It's just the upgrades will be \"a pain in the neck\".\n\nThe silver lining is, during/after all this work, crypto will emerge as the winner, as I expect the crypto industry will be able to upgrade faster than TradFi.\n\nLet's get to work.",
-      "createdAt": "2026-12-03T14:40:29.000Z",
-      "url": "https://x.com/cz_binance/status/2128499619986657387",
-      "kind": "quote",
-      "likes": 15343,
-      "reposts": 2002,
-      "textZh": "没必要恐慌——需要的是行动，而且是大量的行动。是时候让恐慌（FUD）平息下来了！\n\nAI 会以指数级更快的速度解决数学问题，但各行业（AI、加密、互联网）将共同应对这些问题，并升级遗留系统。\n\n比特币/加密使用的加密强度远高于互联网（银行、政府、医疗等）。大多数加密系统也相对更新，并且更“开源”，这使它们比传统系统稍容易升级。尽管如此，这仍是一项海量的工作。\n\n加密是去中心化的，历史上一直缺乏协调，但鉴于威胁迫在眼前，是时候放下争论、一起执行了。\n\n@BNBChain 已为后量子安全准备了数月，目标是在 4-8 周内迁移到 PQC，生态系统中的大多数项目也会以相近的速度推进。\n\n我也会投入所需的时间，帮助其他项目，无论是比特币还是别的。\n\n十年之内，我们回望人类五千年的数学发展，可能会发现那只是我们所能理解的全部数学中很小的一部分。这会让密码学更安全，而不是更不安全。只是这些升级会“很头疼”。\n\n好消息是，在完成所有这些工作的过程中和之后，加密会成为赢家，因为我预计加密行业能比传统金融（TradFi）更快完成升级。\n\n开始干活吧。"
     },
     {
       "id": "2117719664008851609",
@@ -590,6 +590,20 @@
       "textZh": "我们的文章提出了一套第一性原理框架，说明为什么比特币网络不应冻结休眠币——即使在宽限期之后也不应——也不应对任何钱包的花费设限，包括那些被认为属于中本聪的钱包。 https://t.co/2qVgSlPyHU"
     },
     {
+      "id": "2129391417890058665",
+      "name": "LEI",
+      "zh": "市场备忘",
+      "username": "TheMarketMemo",
+      "accountId": "TheMarketMemo",
+      "text": "從明天開始，美股市場將進入 23×5 全天交易，說說你的看法吧～",
+      "createdAt": "2026-12-06T01:44:10.000Z",
+      "url": "https://x.com/TheMarketMemo/status/2129391417890058665",
+      "kind": "original",
+      "likes": 15,
+      "reposts": 0,
+      "textZh": "从明天开始，美股市场将进入 23×5 全天交易，说说你的看法吧～"
+    },
+    {
       "id": "2129131198320640199",
       "name": "LEI",
       "zh": "市场备忘",
@@ -672,20 +686,6 @@
       "likes": 257,
       "reposts": 27,
       "textZh": "怎样看图？以 $SOXX 为例。\n\n1. 找到上一个历史最高价（此最高价之后有一波明显的下跌趋势）作为图面的起点，以此定位图面的观察范围。图面范围内应该呈现出一个巨大的 N 字形或 M 字形。\n2. 在当前价下方较大筹码峰位置找到两条水平线：一条画在筹码峰的起点，一条画在筹码峰的最高点——由此可知股价下方的支撑力范围。\n3. 如上述第2条：在当前价上方寻找较大筹码峰，并画出两条水平线，由此可知股价上方的阻力范围。\n\n假若股价总是能够在支撑力范围内阻止下跌、引发反弹，并能够向上突破最大阻力位，将阻力转化为支撑，这就是牛市特征——支撑有效；反之，股价总是跌破最大支撑位，反弹无法突破（甚至无法到达）最大阻力位，这就是熊市特征——阻力有效。\n\n目前 SOXX 是完全空头排列：两条 20 天移动平均线（灰色）< 两条 60 天移动平均线（红色）< 两条 120 天移动平均线（蓝色），表明股价运行的最小阻力方向是：向下。我使用同一参数的 MA 和 EMA 两种均线，相互验证趋势的可靠性。\n\n图面上的筹码指标是 VRVP（View Range Volume Profile），绿色筹码范围表达图面中 70% 的筹码分布，灰色筹码表达的则是剩余 30% 的筹码分布。由图可知， SOXX 当前图面时间跨度中，至少 40% 的筹码被套牢。\n\n此 TradingView 指标免费分享，请见评论区⬇️"
-    },
-    {
-      "id": "2128894223038775347",
-      "name": "LEI",
-      "zh": "市场备忘",
-      "username": "TheMarketMemo",
-      "accountId": "TheMarketMemo",
-      "text": "關於 AI 目前有兩種聲音：\n\n第一種：AI 晶片、儲存供不應求，2027 年 AI 總投資額可能是 2026 年的 2.5 倍。\n\n另外一種聲音：錢從哪裡來？融資利率越來越高，債務違約風險越來越大。\n\n很顯然，目前市場更相信第二類敘事。",
-      "createdAt": "2026-12-04T16:48:30.000Z",
-      "url": "https://x.com/TheMarketMemo/status/2128894223038775347",
-      "kind": "original",
-      "likes": 129,
-      "reposts": 7,
-      "textZh": "关于 AI 目前有两种声音：\n\n第一种：AI 芯片、储存供不应求，2027 年 AI 总投资额可能是 2026 年的 2.5 倍。\n\n另外一种声音：钱从哪里来？融资利率越来越高，债务违约风险越来越大。\n\n很显然，目前市场更相信第二类叙事。"
     },
     {
       "id": "2129245305447305670",
