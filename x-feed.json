@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-06T12:04:22.847+08:00",
+  "asOf": "2026-12-06T13:09:45.668+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -123,8 +123,8 @@
       "createdAt": "2026-12-05T18:23:07.000Z",
       "url": "https://x.com/elonmusk/status/2129280423226380508",
       "kind": "original",
-      "likes": 37766,
-      "reposts": 3258,
+      "likes": 39588,
+      "reposts": 3430,
       "textZh": "昨晚参观了 SpaceX 的 Colossus 1 和 2，今天早上又看了我们的 Duke 发电厂和 Colossus 2。看起来非常壮观！\n \n非常感谢 SpaceX 团队和承包商，他们正在创造世界纪录，以惊人的速度把海量算力部署上线！！❤️❤️🦾🦾\n\n也感谢田纳西州、密西西比州，尤其是孟菲斯和南黑文给予的支持。\n\n我们会确保这些超级计算机集群成为你们社区长期的重要资产。这样做既是正确的，也是我们配得上你们支持的唯一方式。"
     },
     {
@@ -182,6 +182,34 @@
       "likes": 1052,
       "reposts": 168,
       "textZh": "𝕏 https://t.co/EaxGctN6xa"
+    },
+    {
+      "id": "2129434542775975943",
+      "name": "CZ 🔶 BNB",
+      "zh": "赵长鹏",
+      "username": "cz_binance",
+      "accountId": "cz_binance",
+      "text": "When whale alerts go nuts... Just repost this👇 https://t.co/HamS5wLeEh",
+      "createdAt": "2026-12-06T04:35:32.000Z",
+      "url": "https://x.com/cz_binance/status/2129434542775975943",
+      "kind": "quote",
+      "likes": 669,
+      "reposts": 84,
+      "textZh": "当巨鲸预警开始狂响时……直接转发这条👇 https://t.co/HamS5wLeEh"
+    },
+    {
+      "id": "2129433162820506052",
+      "name": "CZ 🔶 BNB",
+      "zh": "赵长鹏",
+      "username": "cz_binance",
+      "accountId": "cz_binance",
+      "text": "When there is a problem, there is a solution. https://t.co/3Hq0AnNbXM",
+      "createdAt": "2026-12-06T04:30:03.000Z",
+      "url": "https://x.com/cz_binance/status/2129433162820506052",
+      "kind": "quote",
+      "likes": 1915,
+      "reposts": 263,
+      "textZh": "有问题，就有解决方案。 https://t.co/3Hq0AnNbXM"
     },
     {
       "id": "2129387241827074356",
@@ -252,34 +280,6 @@
       "likes": 3186,
       "reposts": 320,
       "textZh": "请注意密码学（cryptography）与加密货币（cryptocurrency）的区别。🙏 https://t.co/9xlUqLkbxq"
-    },
-    {
-      "id": "2128565603883737582",
-      "name": "CZ 🔶 BNB",
-      "zh": "赵长鹏",
-      "username": "cz_binance",
-      "accountId": "cz_binance",
-      "text": "Just realized that many people may be confused by the naming of our industry (crypto) here. And the name may have made people think our industry will be affected first/only. It's a bit unfortunate.\n\nNSA/CISA made a cryptography announcement, not a \"crypto (currency)\" one.\n\nCryptography (methods of encryption/decryption) is used all over the place. Without it, the internet cannot exist. Your bank balance won't show. Your AI agents won't work. Your computer's password login can't work. \n\nOf course, crypto currency, as the name suggests, also require encryption/decryption. But it generally uses much stronger encryption methods. Crypto (currencies) will get affected as math advances, but after all the other things above.\n\nThis does not decrease the urgency to implement the upgrades. So, back to work.",
-      "createdAt": "2026-12-03T19:02:41.000Z",
-      "url": "https://x.com/cz_binance/status/2128565603883737582",
-      "kind": "quote",
-      "likes": 8377,
-      "reposts": 1197,
-      "textZh": "刚意识到，很多人可能被我们这个行业在这里的名称（crypto）搞混了。这个名字也许让人以为我们的行业会首先或唯一受到影响。这有点不幸。\n\nNSA/CISA 发布的是密码学（cryptography）公告，而不是“crypto（加密货币）”公告。\n\n密码学（加密/解密方法）到处都在使用。没有它，互联网就无法存在。你的银行余额不会显示。你的 AI 智能体无法工作。你的电脑密码登录也无法工作。\n\n当然，加密货币（crypto currency）顾名思义，也需要加密/解密。但它通常使用更强的加密方法。随着数学的进步，加密货币也会受到影响，但那是在上述所有其他东西之后。\n\n这并不降低实施升级的紧迫性。所以，继续干活吧。"
-    },
-    {
-      "id": "2128501623978885555",
-      "name": "CZ 🔶 BNB",
-      "zh": "赵长鹏",
-      "username": "cz_binance",
-      "accountId": "cz_binance",
-      "text": "Keep building! https://t.co/EDE4okkR5P",
-      "createdAt": "2026-12-03T14:48:27.000Z",
-      "url": "https://x.com/cz_binance/status/2128501623978885555",
-      "kind": "quote",
-      "likes": 2293,
-      "reposts": 210,
-      "textZh": "继续建设！ https://t.co/EDE4okkR5P"
     },
     {
       "id": "2117719664008851609",
@@ -590,6 +590,20 @@
       "textZh": "我们的文章提出了一套第一性原理框架，说明为什么比特币网络不应冻结休眠币——即使在宽限期之后也不应——也不应对任何钱包的花费设限，包括那些被认为属于中本聪的钱包。 https://t.co/2qVgSlPyHU"
     },
     {
+      "id": "2129440342550466829",
+      "name": "LEI",
+      "zh": "市场备忘",
+      "username": "TheMarketMemo",
+      "accountId": "TheMarketMemo",
+      "text": "這位網友的評論非常犀利👇 https://t.co/7GCgwZq4lN",
+      "createdAt": "2026-12-06T04:58:35.000Z",
+      "url": "https://x.com/TheMarketMemo/status/2129440342550466829",
+      "kind": "original",
+      "likes": 34,
+      "reposts": 0,
+      "textZh": "这位网友的评论非常犀利👇 https://t.co/7GCgwZq4lN"
+    },
+    {
       "id": "2129391417890058665",
       "name": "LEI",
       "zh": "市场备忘",
@@ -672,20 +686,6 @@
       "likes": 16,
       "reposts": 0,
       "textZh": "周末开放式问答：你在投资/交易中遇到的问题，我将尽力回复。"
-    },
-    {
-      "id": "2128920808047489486",
-      "name": "LEI",
-      "zh": "市场备忘",
-      "username": "TheMarketMemo",
-      "accountId": "TheMarketMemo",
-      "text": "怎樣看圖？以 $SOXX 為例。\n\n1. 找到上一個歷史最高價（此最高價之後有一波明顯的下跌趨勢）作為圖面的起點，以此定位圖面的觀察範圍。圖面範圍內應該呈現出一個巨大的 N 字形或 M 字形。\n2. 在當前價下方較大籌碼峰位置找到兩條水平線：一條畫在籌碼峰的起點，一條畫在籌碼峰的最高點——由此可知股價下方的支撐力範圍。\n3. 如上述第2條：在當前價上方尋找較大籌碼峰，並畫出兩條水平線，由此可知股價上方的阻力範圍。\n\n假若股價總是能夠在支撐力範圍內阻止下跌、引發反彈，並能夠向上突破最大阻力位，將阻力轉化為支撐，這就是牛市特徵——支撐有效；反之，股價總是跌破最大支撐位，反彈無法突破（甚至無法到達）最大阻力位，這就是熊市特徵——阻力有效。\n\n目前 SOXX 是完全空頭排列：兩條 20 天移動平均線（灰色）< 兩條 60 天移動平均線（紅色）< 兩條 120 天移動平均線（藍色），表明股價運行的最小阻力方向是：向下。我使用同一參數的 MA 和 EMA 兩種均線，相互驗證趨勢的可靠性。\n\n圖面上的籌碼指標是 VRVP（View Range Volume Profile），綠色籌碼範圍表達圖面中 70% 的籌碼分佈，灰色籌碼表達的則是剩餘 30% 的籌碼分佈。由圖可知， SOXX 當前圖面時間跨度中，至少 40% 的籌碼被套牢。\n\n此 TradingView 指標免費分享，請見評論區⬇️",
-      "createdAt": "2026-12-04T18:34:08.000Z",
-      "url": "https://x.com/TheMarketMemo/status/2128920808047489486",
-      "kind": "original",
-      "likes": 257,
-      "reposts": 27,
-      "textZh": "怎样看图？以 $SOXX 为例。\n\n1. 找到上一个历史最高价（此最高价之后有一波明显的下跌趋势）作为图面的起点，以此定位图面的观察范围。图面范围内应该呈现出一个巨大的 N 字形或 M 字形。\n2. 在当前价下方较大筹码峰位置找到两条水平线：一条画在筹码峰的起点，一条画在筹码峰的最高点——由此可知股价下方的支撑力范围。\n3. 如上述第2条：在当前价上方寻找较大筹码峰，并画出两条水平线，由此可知股价上方的阻力范围。\n\n假若股价总是能够在支撑力范围内阻止下跌、引发反弹，并能够向上突破最大阻力位，将阻力转化为支撑，这就是牛市特征——支撑有效；反之，股价总是跌破最大支撑位，反弹无法突破（甚至无法到达）最大阻力位，这就是熊市特征——阻力有效。\n\n目前 SOXX 是完全空头排列：两条 20 天移动平均线（灰色）< 两条 60 天移动平均线（红色）< 两条 120 天移动平均线（蓝色），表明股价运行的最小阻力方向是：向下。我使用同一参数的 MA 和 EMA 两种均线，相互验证趋势的可靠性。\n\n图面上的筹码指标是 VRVP（View Range Volume Profile），绿色筹码范围表达图面中 70% 的筹码分布，灰色筹码表达的则是剩余 30% 的筹码分布。由图可知， SOXX 当前图面时间跨度中，至少 40% 的筹码被套牢。\n\n此 TradingView 指标免费分享，请见评论区⬇️"
     },
     {
       "id": "2129245305447305670",
