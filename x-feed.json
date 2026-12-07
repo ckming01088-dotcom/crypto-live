@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-07T10:02:53.041+08:00",
+  "asOf": "2026-12-07T11:10:26.536+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,20 @@
   ],
   "posts": [
     {
+      "id": "2129759271063789624",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Small, but important https://t.co/F6zK8SHror",
+      "createdAt": "2026-12-07T02:05:53.000Z",
+      "url": "https://x.com/elonmusk/status/2129759271063789624",
+      "kind": "quote",
+      "likes": 4241,
+      "reposts": 651,
+      "textZh": "虽然小，但很重要 https://t.co/F6zK8SHror"
+    },
+    {
       "id": "2129758091801460980",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -168,20 +182,6 @@
       "likes": 7518,
       "reposts": 1128,
       "textZh": "盖茨满口胡言 https://t.co/CBEO2uyCng"
-    },
-    {
-      "id": "2129718744012218491",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "This is why rental prices for large, coherent GPU clusters with excellent networking are so valuable!\n\nThe prices we are being offered are eye-wateringly high. Feels almost wrong. https://t.co/wTdv9OAfEp",
-      "createdAt": "2026-12-06T23:24:51.000Z",
-      "url": "https://x.com/elonmusk/status/2129718744012218491",
-      "kind": "quote",
-      "likes": 2978,
-      "reposts": 339,
-      "textZh": "这就是为什么具备出色网络的大型、连贯 GPU 集群租用价格如此值钱！\n\n我们接到的报价高得令人瞠目。几乎感觉不太对。 https://t.co/wTdv9OAfEp"
     },
     {
       "id": "2129476360980898209",
