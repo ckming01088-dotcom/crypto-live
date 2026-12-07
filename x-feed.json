@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-07T08:11:52.182+08:00",
+  "asOf": "2026-12-07T09:08:01.632+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,34 @@
   ],
   "posts": [
     {
+      "id": "2129738603026620554",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Yup https://t.co/MOPy8pcC0I",
+      "createdAt": "2026-12-07T00:43:46.000Z",
+      "url": "https://x.com/elonmusk/status/2129738603026620554",
+      "kind": "original",
+      "likes": 1571,
+      "reposts": 193,
+      "textZh": "是的 https://t.co/MOPy8pcC0I"
+    },
+    {
+      "id": "2129732693239984165",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Gates talks nonsense https://t.co/CBEO2uyCng",
+      "createdAt": "2026-12-07T00:20:17.000Z",
+      "url": "https://x.com/elonmusk/status/2129732693239984165",
+      "kind": "quote",
+      "likes": 7518,
+      "reposts": 1128,
+      "textZh": "盖茨满口胡言 https://t.co/CBEO2uyCng"
+    },
+    {
       "id": "2129718744012218491",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -154,34 +182,6 @@
       "likes": 3692,
       "reposts": 355,
       "textZh": "Grok Bot 可以在你回家的路上帮你预热烤箱 https://t.co/nvNmIqVrQ1"
-    },
-    {
-      "id": "2129657498298675302",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "💯 https://t.co/esqGtGtXdY",
-      "createdAt": "2026-12-06T19:21:29.000Z",
-      "url": "https://x.com/elonmusk/status/2129657498298675302",
-      "kind": "quote",
-      "likes": 29286,
-      "reposts": 4213,
-      "textZh": "💯 https://t.co/esqGtGtXdY"
-    },
-    {
-      "id": "2129656245493592539",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "💯 https://t.co/8YaFqPQBUo",
-      "createdAt": "2026-12-06T19:16:30.000Z",
-      "url": "https://x.com/elonmusk/status/2129656245493592539",
-      "kind": "quote",
-      "likes": 12617,
-      "reposts": 2526,
-      "textZh": "💯 https://t.co/8YaFqPQBUo"
     },
     {
       "id": "2129476360980898209",
