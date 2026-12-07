@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-07T15:02:54.208+08:00",
+  "asOf": "2026-12-07T16:10:44.495+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,62 @@
   ],
   "posts": [
     {
+      "id": "2129840845641932826",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "I hope so https://t.co/qerCcLuHV3",
+      "createdAt": "2026-12-07T07:30:02.000Z",
+      "url": "https://x.com/elonmusk/status/2129840845641932826",
+      "kind": "quote",
+      "likes": 1181,
+      "reposts": 155,
+      "textZh": "希望如此 https://t.co/qerCcLuHV3"
+    },
+    {
+      "id": "2129838721851679071",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "𝕏 is the only platform that matters for serious issues https://t.co/6JY8Cb4SSY",
+      "createdAt": "2026-12-07T07:21:36.000Z",
+      "url": "https://x.com/elonmusk/status/2129838721851679071",
+      "kind": "quote",
+      "likes": 2858,
+      "reposts": 419,
+      "textZh": "𝕏 是严肃议题唯一重要的平台 https://t.co/6JY8Cb4SSY"
+    },
+    {
+      "id": "2129837368693698896",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Ron Perlman is a mensch. Bravo! https://t.co/LcmJl6xmLj",
+      "createdAt": "2026-12-07T07:16:13.000Z",
+      "url": "https://x.com/elonmusk/status/2129837368693698896",
+      "kind": "quote",
+      "likes": 1756,
+      "reposts": 190,
+      "textZh": "Ron Perlman 是个正直的人。太棒了！ https://t.co/LcmJl6xmLj"
+    },
+    {
+      "id": "2129836102353662381",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Communism was not just breadlines, it was also ugly shoes that didn’t fit you 😩 https://t.co/CichbgOh3e",
+      "createdAt": "2026-12-07T07:11:11.000Z",
+      "url": "https://x.com/elonmusk/status/2129836102353662381",
+      "kind": "quote",
+      "likes": 2770,
+      "reposts": 385,
+      "textZh": "共产主义不仅是排队领面包，还有不合脚的难看鞋子 😩 https://t.co/CichbgOh3e"
+    },
+    {
       "id": "2129826412575990047",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -126,62 +182,6 @@
       "likes": 2694,
       "reposts": 311,
       "textZh": "是的 https://t.co/ilVQxfOCon"
-    },
-    {
-      "id": "2129759271063789624",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Small, but important https://t.co/F6zK8SHror",
-      "createdAt": "2026-12-07T02:05:53.000Z",
-      "url": "https://x.com/elonmusk/status/2129759271063789624",
-      "kind": "quote",
-      "likes": 4241,
-      "reposts": 651,
-      "textZh": "虽然小，但很重要 https://t.co/F6zK8SHror"
-    },
-    {
-      "id": "2129758091801460980",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Conversation with Tim Pool https://t.co/7O6XBd5O1a",
-      "createdAt": "2026-12-07T02:01:12.000Z",
-      "url": "https://x.com/elonmusk/status/2129758091801460980",
-      "kind": "quote",
-      "likes": 208,
-      "reposts": 48,
-      "textZh": "与 Tim Pool 的对话 https://t.co/7O6XBd5O1a"
-    },
-    {
-      "id": "2129756004309200926",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "The curious question is why does Gates, who is extremely wealthy and has a massive foundation, need all this taxpayer money? Something fishy about this. https://t.co/c8KRbtmEU5",
-      "createdAt": "2026-12-07T01:52:55.000Z",
-      "url": "https://x.com/elonmusk/status/2129756004309200926",
-      "kind": "quote",
-      "likes": 2688,
-      "reposts": 491,
-      "textZh": "令人好奇的是，盖茨已经非常富有，还拥有庞大的基金会，为什么还需要这么多纳税人的钱？这里面有些不对劲。 https://t.co/c8KRbtmEU5"
-    },
-    {
-      "id": "2129750307793949058",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "The circle of graft https://t.co/7sHAPEo2rW",
-      "createdAt": "2026-12-07T01:30:16.000Z",
-      "url": "https://x.com/elonmusk/status/2129750307793949058",
-      "kind": "quote",
-      "likes": 6038,
-      "reposts": 1127,
-      "textZh": "利益输送圈 https://t.co/7sHAPEo2rW"
     },
     {
       "id": "2129476360980898209",
@@ -296,6 +296,20 @@
       "textZh": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement…"
     },
     {
+      "id": "2129845408369369217",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "火币听劝，持续更新 https://t.co/OyJmdVxb02",
+      "createdAt": "2026-12-07T07:48:10.000Z",
+      "url": "https://x.com/justinsuntron/status/2129845408369369217",
+      "kind": "quote",
+      "likes": 29,
+      "reposts": 3,
+      "textZh": "火币听劝，持续更新 https://t.co/OyJmdVxb02"
+    },
+    {
       "id": "2129594694841819165",
       "name": "H.E. Justin Sun 👨‍🚀 🌞",
       "zh": "孙宇晨",
@@ -378,20 +392,6 @@
       "likes": 240,
       "reposts": 20,
       "textZh": "作为全球首个将抗量子签名部署到测试网的加密货币团队，TRON 高度重视后量子密码学升级。我们预计明年第一季度为整个 TRON 社区交付一套完整且安全的后量子方案，使其成为全球最安全的结算网络之一。"
-    },
-    {
-      "id": "2128866340719272279",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "这个世界上不存在牛逼但是坏的人。牛逼的人就是好人，菜逼就是坏逼。菜就是坏，菜才是坏。\n\n以前我搞管理搞考核还要看动机，到底是故意搞坏的，还是本来就是菜？都 AI 时代了，菜本身就是坏，一棍子打死没有任何问题。没听说过卸载豆包还要给理由的。\n\n看结果说话。 https://t.co/jfLlDEAR9F",
-      "createdAt": "2026-12-04T14:57:42.000Z",
-      "url": "https://x.com/justinsuntron/status/2128866340719272279",
-      "kind": "quote",
-      "likes": 1982,
-      "reposts": 114,
-      "textZh": "这个世界上不存在牛逼但是坏的人。牛逼的人就是好人，菜逼就是坏逼。菜就是坏，菜才是坏。\n\n以前我搞管理搞考核还要看动机，到底是故意搞坏的，还是本来就是菜？都 AI 时代了，菜本身就是坏，一棍子打死没有任何问题。没听说过卸载豆包还要给理由的。\n\n看结果说话。 https://t.co/jfLlDEAR9F"
     },
     {
       "id": "2129704073649631249",
