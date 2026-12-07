@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-07T13:03:24.187+08:00",
+  "asOf": "2026-12-07T15:02:54.208+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,20 @@
   ],
   "posts": [
     {
+      "id": "2129826412575990047",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Well done! https://t.co/4LMMARHpmy",
+      "createdAt": "2026-12-07T06:32:41.000Z",
+      "url": "https://x.com/elonmusk/status/2129826412575990047",
+      "kind": "quote",
+      "likes": 2431,
+      "reposts": 284,
+      "textZh": "干得好！ https://t.co/4LMMARHpmy"
+    },
+    {
       "id": "2129803072167924199",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -168,20 +182,6 @@
       "likes": 6038,
       "reposts": 1127,
       "textZh": "利益输送圈 https://t.co/7sHAPEo2rW"
-    },
-    {
-      "id": "2129747607430009111",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "PoE2 is one of the best games ever made https://t.co/pQBipmhAIy",
-      "createdAt": "2026-12-07T01:19:33.000Z",
-      "url": "https://x.com/elonmusk/status/2129747607430009111",
-      "kind": "quote",
-      "likes": 2769,
-      "reposts": 246,
-      "textZh": "PoE2 是有史以来最棒的游戏之一 https://t.co/pQBipmhAIy"
     },
     {
       "id": "2129476360980898209",
