@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-04T21:08:00+08:00",
+  "asOf": "2026-12-07T08:14:00+08:00",
   "disclaimer": "1 至 10 级观察读数，10 为最高。由公开市场与宏观序列加权得出，不是买卖建议，也不确认金融危机已经发生。",
   "level": 4,
   "levelMax": 10,
-  "scoreRaw": 3.8681,
+  "scoreRaw": 4.0191,
   "formula": "各分项先按给定折点线性插值得到 0–10 分（超出两端的先外推再裁剪到 0–10；股指/科技回撤在 0% 时为 1 分；10 年实际利率为负时为 1 分；美元指数为 0.4×水平分 + 0.6×近 3 个月/60 个交易日涨跌分；联邦基金与实际利率为 0.5×政策分 + 0.5×10 年实际利率分，政策分为 0.5×当前有效利率分 + 0.5×12 个月变动分；科技与 AI 回撤为 0.6×最大回撤分 + 0.4×相对标普宽度分；收益率曲线若近 12 个月最低值低于 -0.30 且最新值已回到 0 以上，则记 7 分，否则按最新利差插值）。总分为现存分项按权重加权平均，缺项剔除并重标定权重；level = clamp(round(scoreRaw), 1, 10)。",
   "weights": {
     "hyoas": 0.18,
@@ -20,17 +20,17 @@
     {
       "id": "dxy",
       "name": "美元指数",
-      "value": 105.19,
+      "value": 104.99,
       "unit": "点",
-      "asOf": "2026-12-04",
-      "score": 7.28,
+      "asOf": "2026-12-06",
+      "score": 7.17,
       "weight": 0.1,
       "sourceName": "Yahoo Finance DX-Y.NYB ICE 美元指数，近 3 个月按 60 个交易日涨跌",
       "sourceUrl": "https://finance.yahoo.com/quote/DX-Y.NYB",
-      "valueText": "105.19",
-      "sub": "60 个交易日 +6.2%",
-      "change60d": 6.16,
-      "change60dFrom": "2026-09-10"
+      "valueText": "104.99",
+      "sub": "60 个交易日 +5.9%",
+      "change60d": 5.92,
+      "change60dFrom": "2026-09-11"
     },
     {
       "id": "fed_real",
@@ -51,11 +51,11 @@
           "value": 3.89,
           "unit": "%",
           "valueText": "3.89%",
-          "asOf": "2026-12-02",
+          "asOf": "2026-12-03",
           "sourceName": "纽约联储有效联邦基金利率（EFFR）",
           "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/effr",
           "change12m": 0.0,
-          "change12mFrom": "2025-12-02"
+          "change12mFrom": "2025-12-03"
         },
         {
           "id": "real10y",
@@ -72,14 +72,14 @@
     {
       "id": "hyoas",
       "name": "高收益债利差",
-      "value": 360.0,
+      "value": 348.0,
       "unit": "基点",
-      "asOf": "2026-11-30",
-      "score": 2.2,
+      "asOf": "2026-12-03",
+      "score": 1.96,
       "weight": 0.18,
       "sourceName": "FRED ICE BofA 美国高收益债 OAS（BAMLH0A0HYM2）",
       "sourceUrl": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "valueText": "360.0 基点"
+      "valueText": "348.0 基点"
     },
     {
       "id": "nfci",
@@ -96,14 +96,14 @@
     {
       "id": "vix",
       "name": "波动率 VIX",
-      "value": 19.91,
+      "value": 21.67,
       "unit": "点",
       "asOf": "2026-12-04",
-      "score": 3.98,
+      "score": 4.67,
       "weight": 0.14,
       "sourceName": "Yahoo Finance ^VIX",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EVIX",
-      "valueText": "19.91"
+      "valueText": "21.67"
     },
     {
       "id": "curve",
@@ -123,41 +123,41 @@
     {
       "id": "sahm",
       "name": "萨姆规则",
-      "value": 0.0,
+      "value": -0.03,
       "unit": "百分点",
-      "asOf": "2026-10-01",
-      "score": 1.0,
+      "asOf": "2026-11-01",
+      "score": 0.7,
       "weight": 0.12,
       "sourceName": "FRED 实时萨姆规则指标（SAHMREALTIME）",
       "sourceUrl": "https://fred.stlouisfed.org/series/SAHMREALTIME",
-      "valueText": "0.00 百分点"
+      "valueText": "-0.03 百分点"
     },
     {
       "id": "equity_dd",
       "name": "股指回撤",
-      "value": 11.96,
+      "value": 14.24,
       "unit": "%",
-      "asOf": "2026-12-03",
-      "score": 4.78,
+      "asOf": "2026-12-04",
+      "score": 5.7,
       "weight": 0.12,
       "sourceName": "Yahoo Finance ^NDX 与对照指数的 52 周高点回撤，取较大者",
       "sourceUrl": "https://finance.yahoo.com/quote/%5ENDX",
-      "valueText": "12.0%",
-      "sub": "纳指100 12.0%，标普500 5.6%"
+      "valueText": "14.2%",
+      "sub": "纳指100 14.2%，标普500 7.0%"
     },
     {
       "id": "ai_tech",
       "name": "科技与AI回撤",
-      "value": 38.13,
+      "value": 42.96,
       "unit": "%",
-      "asOf": "2026-12-03",
-      "score": 7.9,
+      "asOf": "2026-12-04",
+      "score": 8.34,
       "weight": 0.08,
       "sourceName": "Yahoo NVDA / SMH / QQQ（或 ^NDX）52 周回撤取最大，并与标普500回撤相比",
       "sourceUrl": "https://finance.yahoo.com/quote/NVDA",
-      "valueText": "38.1%",
-      "sub": "NVDA；QQQ相对标普 +6.3 个百分点",
-      "breadth": 6.3,
+      "valueText": "43.0%",
+      "sub": "NVDA；QQQ相对标普 +7.2 个百分点",
+      "breadth": 7.24,
       "worstTicker": "NVDA"
     }
   ]
