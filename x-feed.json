@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-07T09:08:01.632+08:00",
+  "asOf": "2026-12-07T10:02:53.041+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,62 @@
   ],
   "posts": [
     {
+      "id": "2129758091801460980",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Conversation with Tim Pool https://t.co/7O6XBd5O1a",
+      "createdAt": "2026-12-07T02:01:12.000Z",
+      "url": "https://x.com/elonmusk/status/2129758091801460980",
+      "kind": "quote",
+      "likes": 208,
+      "reposts": 48,
+      "textZh": "与 Tim Pool 的对话 https://t.co/7O6XBd5O1a"
+    },
+    {
+      "id": "2129756004309200926",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "The curious question is why does Gates, who is extremely wealthy and has a massive foundation, need all this taxpayer money? Something fishy about this. https://t.co/c8KRbtmEU5",
+      "createdAt": "2026-12-07T01:52:55.000Z",
+      "url": "https://x.com/elonmusk/status/2129756004309200926",
+      "kind": "quote",
+      "likes": 2688,
+      "reposts": 491,
+      "textZh": "令人好奇的是，盖茨已经非常富有，还拥有庞大的基金会，为什么还需要这么多纳税人的钱？这里面有些不对劲。 https://t.co/c8KRbtmEU5"
+    },
+    {
+      "id": "2129750307793949058",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "The circle of graft https://t.co/7sHAPEo2rW",
+      "createdAt": "2026-12-07T01:30:16.000Z",
+      "url": "https://x.com/elonmusk/status/2129750307793949058",
+      "kind": "quote",
+      "likes": 6038,
+      "reposts": 1127,
+      "textZh": "利益输送圈 https://t.co/7sHAPEo2rW"
+    },
+    {
+      "id": "2129747607430009111",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "PoE2 is one of the best games ever made https://t.co/pQBipmhAIy",
+      "createdAt": "2026-12-07T01:19:33.000Z",
+      "url": "https://x.com/elonmusk/status/2129747607430009111",
+      "kind": "quote",
+      "likes": 2769,
+      "reposts": 246,
+      "textZh": "PoE2 是有史以来最棒的游戏之一 https://t.co/pQBipmhAIy"
+    },
+    {
       "id": "2129738603026620554",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -126,62 +182,6 @@
       "likes": 2978,
       "reposts": 339,
       "textZh": "这就是为什么具备出色网络的大型、连贯 GPU 集群租用价格如此值钱！\n\n我们接到的报价高得令人瞠目。几乎感觉不太对。 https://t.co/wTdv9OAfEp"
-    },
-    {
-      "id": "2129706654359036267",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Be sure to claim your child’s account!\n\nHoping to be able to distribute the first SpaceX shares within a week or so. \n\nThen another SpaceX share from me personally as soon as my lockup expires in June next year. https://t.co/2JjcdRngkE",
-      "createdAt": "2026-12-06T22:36:49.000Z",
-      "url": "https://x.com/elonmusk/status/2129706654359036267",
-      "kind": "quote",
-      "likes": 19675,
-      "reposts": 2908,
-      "textZh": "一定要认领你孩子的账户！\n\n希望大约一周内就能发放第一批 SpaceX 股份。\n\n等我明年 6 月锁定期到期后，我会再亲自赠送一份 SpaceX 股份。 https://t.co/2JjcdRngkE"
-    },
-    {
-      "id": "2129705065392832542",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Vindication https://t.co/qOul0Qebov",
-      "createdAt": "2026-12-06T22:30:30.000Z",
-      "url": "https://x.com/elonmusk/status/2129705065392832542",
-      "kind": "quote",
-      "likes": 7686,
-      "reposts": 1134,
-      "textZh": "得到了证明 https://t.co/qOul0Qebov"
-    },
-    {
-      "id": "2129704773683388520",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "275X is a big number https://t.co/9AgpxHgDor",
-      "createdAt": "2026-12-06T22:29:20.000Z",
-      "url": "https://x.com/elonmusk/status/2129704773683388520",
-      "kind": "quote",
-      "likes": 4453,
-      "reposts": 483,
-      "textZh": "275X 是个大数字 https://t.co/9AgpxHgDor"
-    },
-    {
-      "id": "2129691375545303187",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Grok Bot can preheat your oven for you while you’re on your way home https://t.co/nvNmIqVrQ1",
-      "createdAt": "2026-12-06T21:36:06.000Z",
-      "url": "https://x.com/elonmusk/status/2129691375545303187",
-      "kind": "quote",
-      "likes": 3692,
-      "reposts": 355,
-      "textZh": "Grok Bot 可以在你回家的路上帮你预热烤箱 https://t.co/nvNmIqVrQ1"
     },
     {
       "id": "2129476360980898209",
