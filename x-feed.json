@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-07T16:10:44.495+08:00",
+  "asOf": "2026-12-07T21:09:29.914+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -296,6 +296,20 @@
       "textZh": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement…"
     },
     {
+      "id": "2129924824588026153",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "TRON Academy with @ucblockchain and @JustinSunPrize. https://t.co/6rrxvDOIfa",
+      "createdAt": "2026-12-07T13:03:44.000Z",
+      "url": "https://x.com/justinsuntron/status/2129924824588026153",
+      "kind": "quote",
+      "likes": 10,
+      "reposts": 3,
+      "textZh": "TRON Academy 与 @ucblockchain 和 @JustinSunPrize 合作。 https://t.co/6rrxvDOIfa"
+    },
+    {
       "id": "2129845408369369217",
       "name": "H.E. Justin Sun 👨‍🚀 🌞",
       "zh": "孙宇晨",
@@ -380,18 +394,18 @@
       "textZh": "TRON 正在以一小步建设一个新世界！ https://t.co/p9tPivI8fk"
     },
     {
-      "id": "2129055170843885774",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "As the world's first cryptocurrency team to put quantum-resistant signatures on a testnet, TRON attaches great importance to the post-quantum cryptography upgrade. We expect to deliver a complete and secure post-quantum solution in Q1 next year for the entire TRON community, which will become one of the world's most secure settlement networks.",
-      "createdAt": "2026-12-05T03:28:03.000Z",
-      "url": "https://x.com/justinsuntron/status/2129055170843885774",
+      "id": "2129924626583023969",
+      "name": "Michael Saylor",
+      "zh": "Saylor",
+      "username": "saylor",
+      "accountId": "saylor",
+      "text": "Strategy has acquired 500 $BTC and repurchased $293M of $STRC. As of 12/6/26, we hold 853,000 BTC and $4.5B of USD Assets. $MSTR https://t.co/QdBY9jnIX8",
+      "createdAt": "2026-12-07T13:02:57.000Z",
+      "url": "https://x.com/saylor/status/2129924626583023969",
       "kind": "original",
-      "likes": 240,
-      "reposts": 20,
-      "textZh": "作为全球首个将抗量子签名部署到测试网的加密货币团队，TRON 高度重视后量子密码学升级。我们预计明年第一季度为整个 TRON 社区交付一套完整且安全的后量子方案，使其成为全球最安全的结算网络之一。"
+      "likes": 1043,
+      "reposts": 148,
+      "textZh": "Strategy 已购入 500 $BTC，并回购了 2.93 亿美元的 $STRC。截至 2026 年 12 月 6 日，我们持有 853,000 BTC 以及 45 亿美元的美元资产。 $MSTR https://t.co/QdBY9jnIX8"
     },
     {
       "id": "2129704073649631249",
@@ -478,18 +492,18 @@
       "textZh": "请读 NSA 的原文，而不是新闻标题。Bill Miller IV 今天下午在 Power Lunch 上为比特币的安全性做了辩护。 https://t.co/abwBjoE0FT"
     },
     {
-      "id": "2128567013689938353",
-      "name": "Michael Saylor",
-      "zh": "Saylor",
-      "username": "saylor",
-      "accountId": "saylor",
-      "text": "Prepared, not panicked. https://t.co/vfMbq6V0uh",
-      "createdAt": "2026-12-03T19:08:17.000Z",
-      "url": "https://x.com/saylor/status/2128567013689938353",
-      "kind": "quote",
-      "likes": 12229,
-      "reposts": 865,
-      "textZh": "做好准备，而不是恐慌。 https://t.co/vfMbq6V0uh"
+      "id": "2129924509121781887",
+      "name": "Matt Cole",
+      "zh": "Cole",
+      "username": "ColeMacro",
+      "accountId": "ColeMacro",
+      "text": "Strive purchased 758 $BTC for $34.6M at an average price of $45,650 per bitcoin. Once the weekend purchase settles later today, Strive will hold ₿44,210.\n\n$ASST $SATA $SATS https://t.co/RQpATVn4f0",
+      "createdAt": "2026-12-07T13:02:29.000Z",
+      "url": "https://x.com/ColeMacro/status/2129924509121781887",
+      "kind": "original",
+      "likes": 295,
+      "reposts": 56,
+      "textZh": "Strive 以平均每枚比特币 45,650 美元的价格，斥资 3,460 万美元购入 758 $BTC。待今日晚些时候周末买入结算完成后，Strive 将持有 ₿44,210。\n\n$ASST $SATA $SATS https://t.co/RQpATVn4f0"
     },
     {
       "id": "2129690811600376175",
@@ -574,20 +588,6 @@
       "likes": 36,
       "reposts": 3,
       "textZh": "比特币更广泛的社区，尤其是大型经济持有者，现在是否应该优先就沉睡币（包括中本聪的币）达成共识？"
-    },
-    {
-      "id": "2129246515755630702",
-      "name": "Matt Cole",
-      "zh": "Cole",
-      "username": "ColeMacro",
-      "accountId": "ColeMacro",
-      "text": "The only viable path to avoid an outcome like this is for Bitcoin’s large economic holders to build consensus now around a clear principle: Bitcoin will never freeze or ration coins based on dormancy, presumed ownership, or failure to migrate by a deadline.\n\nSmart, dedicated Bitcoiners have different views on how dormant coins, including those attributed to Satoshi, should be treated. I’d urge everyone to think deeply about the game theory. Without consensus on the principle outlined above, Bitcoin will face a multi-year debate that slows adoption and likely culminates in the largest contentious split in Bitcoin’s history.\n\nI firmly believe no freezing is also the best and winning path for Bitcoin, even if reaching consensus takes years. But even if you disagree on the merits, the game theory still holds.\n\nDevelopers are rightfully focused on post-quantum solutions, but those leave the dormant-coin question unresolved. Large economic holders need to work together and go on record to settle this sooner rather than later.",
-      "createdAt": "2026-12-05T16:08:23.000Z",
-      "url": "https://x.com/ColeMacro/status/2129246515755630702",
-      "kind": "quote",
-      "likes": 441,
-      "reposts": 36,
-      "textZh": "要避免出现这样的结果，唯一可行的办法，是让比特币的大型经济持有者现在就围绕一条明确原则达成共识：比特币永远不会因为币处于沉睡、被推定的归属，或未在截止日期前完成迁移，而冻结或配给这些币。\n\n聪明而认真的比特币持有者，对如何对待沉睡币（包括被视为中本聪的那些）有不同看法。我希望大家深入思考其中的博弈。如果不能就上述原则达成共识，比特币将面临一场持续多年的争论，拖慢采用，并很可能以比特币历史上最大规模的争议性分裂告终。\n\n我坚信，不冻结也是对比特币最好、且最终能胜出的道路，哪怕达成共识需要数年。但即便你在是非上不同意，博弈逻辑仍然成立。\n\n开发者把重点放在抗量子方案上是对的，但那些方案并未解决沉睡币问题。大型经济持有者需要合作，并公开表态，尽早把这件事定下来。"
     },
     {
       "id": "2129717358893879445",
