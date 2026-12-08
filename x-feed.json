@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-08T10:11:29.042+08:00",
+  "asOf": "2026-12-08T13:03:30.878+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,34 @@
   ],
   "posts": [
     {
+      "id": "2130164689174983033",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Interesting https://t.co/ClALtVpJLr",
+      "createdAt": "2026-12-08T04:56:53.000Z",
+      "url": "https://x.com/elonmusk/status/2130164689174983033",
+      "kind": "quote",
+      "likes": 447,
+      "reposts": 72,
+      "textZh": "有意思 https://t.co/ClALtVpJLr"
+    },
+    {
+      "id": "2130159198042481128",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Humanity is disappearing https://t.co/IgpPG8VTlr",
+      "createdAt": "2026-12-08T04:35:03.000Z",
+      "url": "https://x.com/elonmusk/status/2130159198042481128",
+      "kind": "quote",
+      "likes": 2084,
+      "reposts": 369,
+      "textZh": "人类正在消失 https://t.co/IgpPG8VTlr"
+    },
+    {
       "id": "2130110790514749931",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -154,34 +182,6 @@
       "likes": 8900,
       "reposts": 971,
       "textZh": "星舰下个月将首次从卡纳维拉尔角发射 https://t.co/5vJDsjNMJW"
-    },
-    {
-      "id": "2130025618704421222",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "The ECHR system has been abused to a catastrophic level. All countries should leave it. https://t.co/AI57Y3olOI",
-      "createdAt": "2026-12-07T19:44:16.000Z",
-      "url": "https://x.com/elonmusk/status/2130025618704421222",
-      "kind": "quote",
-      "likes": 9949,
-      "reposts": 1726,
-      "textZh": "ECHR 体系已被滥用到灾难性的程度。所有国家都应该退出它。 https://t.co/AI57Y3olOI"
-    },
-    {
-      "id": "2130025175446159395",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "We’re so BACK!! 🤣🤣 https://t.co/XlmLR5tmVH",
-      "createdAt": "2026-12-07T19:42:30.000Z",
-      "url": "https://x.com/elonmusk/status/2130025175446159395",
-      "kind": "quote",
-      "likes": 25855,
-      "reposts": 2622,
-      "textZh": "我们回来了！！🤣🤣 https://t.co/XlmLR5tmVH"
     },
     {
       "id": "2130000553518440833",
@@ -296,6 +296,34 @@
       "textZh": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement…"
     },
     {
+      "id": "2130163965552411092",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "TRON keep building. 🔻 https://t.co/zS3GMPL5K6",
+      "createdAt": "2026-12-08T04:54:00.000Z",
+      "url": "https://x.com/justinsuntron/status/2130163965552411092",
+      "kind": "quote",
+      "likes": 19,
+      "reposts": 0,
+      "textZh": "TRON 持续建设。🔻 https://t.co/zS3GMPL5K6"
+    },
+    {
+      "id": "2130158454014939477",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "DEX volume on TRON. 🔻 https://t.co/c2DtxtoxKf",
+      "createdAt": "2026-12-08T04:32:06.000Z",
+      "url": "https://x.com/justinsuntron/status/2130158454014939477",
+      "kind": "quote",
+      "likes": 36,
+      "reposts": 4,
+      "textZh": "TRON 上的 DEX 交易量。🔻 https://t.co/c2DtxtoxKf"
+    },
+    {
       "id": "2129965406362497033",
       "name": "H.E. Justin Sun 👨‍🚀 🌞",
       "zh": "孙宇晨",
@@ -364,34 +392,6 @@
       "likes": 90,
       "reposts": 13,
       "textZh": "TRON 上的 USDT，与 @Aave 和 @StaniKulechov 一起。🔻 https://t.co/LfvDdFr9IA"
-    },
-    {
-      "id": "2129202881912094804",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "Priority is separate. #JustinSunPrize https://t.co/dTZUj4MTET",
-      "createdAt": "2026-12-05T13:15:00.000Z",
-      "url": "https://x.com/justinsuntron/status/2129202881912094804",
-      "kind": "quote",
-      "likes": 64,
-      "reposts": 9,
-      "textZh": "优先级是分开的。#JustinSunPrize https://t.co/dTZUj4MTET"
-    },
-    {
-      "id": "2129168879343837570",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "November on TRON. 🔻 https://t.co/2AAE8Mhc9g",
-      "createdAt": "2026-12-05T10:59:53.000Z",
-      "url": "https://x.com/justinsuntron/status/2129168879343837570",
-      "kind": "quote",
-      "likes": 9,
-      "reposts": 1,
-      "textZh": "TRON 的十一月。🔻 https://t.co/2AAE8Mhc9g"
     },
     {
       "id": "2129924626583023969",
