@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-08T13:03:30.878+08:00",
+  "asOf": "2026-12-08T14:05:06.752+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,48 @@
   ],
   "posts": [
     {
+      "id": "2130180854974730433",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "They are hiding a crime scene https://t.co/HI9W9I6Fef",
+      "createdAt": "2026-12-08T06:01:07.000Z",
+      "url": "https://x.com/elonmusk/status/2130180854974730433",
+      "kind": "quote",
+      "likes": 579,
+      "reposts": 116,
+      "textZh": "他们在隐藏犯罪现场 https://t.co/HI9W9I6Fef"
+    },
+    {
+      "id": "2130178425235116345",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Exactly https://t.co/Klxf7k1qjA",
+      "createdAt": "2026-12-08T05:51:28.000Z",
+      "url": "https://x.com/elonmusk/status/2130178425235116345",
+      "kind": "quote",
+      "likes": 663,
+      "reposts": 106,
+      "textZh": "正是如此 https://t.co/Klxf7k1qjA"
+    },
+    {
+      "id": "2130168905188376904",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "People don’t understand just how sentient Teslas are becoming https://t.co/pzkaP1QFQa",
+      "createdAt": "2026-12-08T05:13:38.000Z",
+      "url": "https://x.com/elonmusk/status/2130168905188376904",
+      "kind": "quote",
+      "likes": 3944,
+      "reposts": 453,
+      "textZh": "人们并不理解特斯拉正在变得多么有意识 https://t.co/pzkaP1QFQa"
+    },
+    {
       "id": "2130164689174983033",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -142,46 +184,32 @@
       "textZh": "正确 https://t.co/lu7bovGgK0"
     },
     {
-      "id": "2130100945577230821",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Exactly https://t.co/FbclJRMxJz",
-      "createdAt": "2026-12-08T00:43:35.000Z",
-      "url": "https://x.com/elonmusk/status/2130100945577230821",
+      "id": "2130169835678281932",
+      "name": "CZ 🔶 BNB",
+      "zh": "赵长鹏",
+      "username": "cz_binance",
+      "accountId": "cz_binance",
+      "text": "(Some) Blockchains are going through constant streams of upgrades. https://t.co/aMZVzTf4bh",
+      "createdAt": "2026-12-08T05:17:20.000Z",
+      "url": "https://x.com/cz_binance/status/2130169835678281932",
       "kind": "quote",
-      "likes": 14761,
-      "reposts": 2513,
-      "textZh": "正是如此 https://t.co/FbclJRMxJz"
+      "likes": 538,
+      "reposts": 49,
+      "textZh": "（一些）区块链正在经历持续不断的升级。 https://t.co/aMZVzTf4bh"
     },
     {
-      "id": "2130100895849574465",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "They’re hiding shady activities https://t.co/NptZiN3hBq",
-      "createdAt": "2026-12-08T00:43:23.000Z",
-      "url": "https://x.com/elonmusk/status/2130100895849574465",
-      "kind": "quote",
-      "likes": 10814,
-      "reposts": 1955,
-      "textZh": "他们在隐瞒可疑的活动 https://t.co/NptZiN3hBq"
-    },
-    {
-      "id": "2130100684318290370",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Starship launches from Cape Canaveral for the first time next month https://t.co/5vJDsjNMJW",
-      "createdAt": "2026-12-08T00:42:33.000Z",
-      "url": "https://x.com/elonmusk/status/2130100684318290370",
-      "kind": "quote",
-      "likes": 8900,
-      "reposts": 971,
-      "textZh": "星舰下个月将首次从卡纳维拉尔角发射 https://t.co/5vJDsjNMJW"
+      "id": "2130168915754156081",
+      "name": "CZ 🔶 BNB",
+      "zh": "赵长鹏",
+      "username": "cz_binance",
+      "accountId": "cz_binance",
+      "text": "Liang Jie Cai should have made it home safely; I’m donating in his memory to support his wife, 11-year-old son and 75-year-old mother, who depended on him, and I hope those responsible for his death are held fully accountable.",
+      "createdAt": "2026-12-08T05:13:40.000Z",
+      "url": "https://x.com/cz_binance/status/2130168915754156081",
+      "kind": "original",
+      "likes": 4023,
+      "reposts": 253,
+      "textZh": "Liang Jie Cai 本应平安到家；我正以纪念他的名义捐款，支持依赖他的妻子、11 岁的儿子和 75 岁的母亲，并希望对他的死亡负有责任的人受到全面追究。"
     },
     {
       "id": "2130000553518440833",
@@ -254,34 +282,6 @@
       "textZh": "👇 https://t.co/6fshB8VHKf"
     },
     {
-      "id": "2129434542775975943",
-      "name": "CZ 🔶 BNB",
-      "zh": "赵长鹏",
-      "username": "cz_binance",
-      "accountId": "cz_binance",
-      "text": "When whale alerts go nuts... Just repost this👇 https://t.co/HamS5wLeEh",
-      "createdAt": "2026-12-06T04:35:32.000Z",
-      "url": "https://x.com/cz_binance/status/2129434542775975943",
-      "kind": "quote",
-      "likes": 669,
-      "reposts": 84,
-      "textZh": "当巨鲸预警开始狂响时……直接转发这条👇 https://t.co/HamS5wLeEh"
-    },
-    {
-      "id": "2129433162820506052",
-      "name": "CZ 🔶 BNB",
-      "zh": "赵长鹏",
-      "username": "cz_binance",
-      "accountId": "cz_binance",
-      "text": "When there is a problem, there is a solution. https://t.co/3Hq0AnNbXM",
-      "createdAt": "2026-12-06T04:30:03.000Z",
-      "url": "https://x.com/cz_binance/status/2129433162820506052",
-      "kind": "quote",
-      "likes": 1915,
-      "reposts": 263,
-      "textZh": "有问题，就有解决方案。 https://t.co/3Hq0AnNbXM"
-    },
-    {
       "id": "2117719664008851609",
       "name": "Donald J. Trump",
       "zh": "特朗普",
@@ -294,6 +294,20 @@
       "likes": 0,
       "reposts": 2826,
       "textZh": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement…"
+    },
+    {
+      "id": "2130176798516249051",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "MiniMax M4 on @BAI_AGI, with @MiniMax_AI. https://t.co/FyYKj120ap",
+      "createdAt": "2026-12-08T05:45:00.000Z",
+      "url": "https://x.com/justinsuntron/status/2130176798516249051",
+      "kind": "quote",
+      "likes": 14,
+      "reposts": 2,
+      "textZh": "MiniMax M4 在 @BAI_AGI 上，与 @MiniMax_AI。 https://t.co/FyYKj120ap"
     },
     {
       "id": "2130163965552411092",
@@ -378,20 +392,6 @@
       "likes": 292,
       "reposts": 39,
       "textZh": ". @monero 在 @Poloniex 上零手续费 https://t.co/0pJZJrYCLm"
-    },
-    {
-      "id": "2129229311383314704",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "USDT on TRON, with @Aave and @StaniKulechov. 🔻 https://t.co/LfvDdFr9IA",
-      "createdAt": "2026-12-05T15:00:01.000Z",
-      "url": "https://x.com/justinsuntron/status/2129229311383314704",
-      "kind": "quote",
-      "likes": 90,
-      "reposts": 13,
-      "textZh": "TRON 上的 USDT，与 @Aave 和 @StaniKulechov 一起。🔻 https://t.co/LfvDdFr9IA"
     },
     {
       "id": "2129924626583023969",
