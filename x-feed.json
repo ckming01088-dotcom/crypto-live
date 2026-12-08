@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-08T14:05:06.752+08:00",
+  "asOf": "2026-12-08T15:03:13.499+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,20 @@
   ],
   "posts": [
     {
+      "id": "2130185696350761430",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "The future will have universal epic income https://t.co/FSedCZA5Tn",
+      "createdAt": "2026-12-08T06:20:21.000Z",
+      "url": "https://x.com/elonmusk/status/2130185696350761430",
+      "kind": "quote",
+      "likes": 2113,
+      "reposts": 338,
+      "textZh": "未来将有普遍的史诗级收入 https://t.co/FSedCZA5Tn"
+    },
+    {
       "id": "2130180854974730433",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -168,20 +182,6 @@
       "likes": 5365,
       "reposts": 646,
       "textZh": "仅凭思考控制机械臂 https://t.co/ZPAbUx5TJS"
-    },
-    {
-      "id": "2130110501992734882",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Correct https://t.co/lu7bovGgK0",
-      "createdAt": "2026-12-08T01:21:33.000Z",
-      "url": "https://x.com/elonmusk/status/2130110501992734882",
-      "kind": "quote",
-      "likes": 4802,
-      "reposts": 712,
-      "textZh": "正确 https://t.co/lu7bovGgK0"
     },
     {
       "id": "2130169835678281932",
@@ -590,6 +590,48 @@
       "textZh": "尽管这次投票中略过半数投了赞成，但很明显，目前还没有广泛共识来全面展开关于中本聪持币的辩论，现在就这样做会是个错误。正确的做法是把最大精力放在比特币的抗量子升级上。我们有机会向世界展示，比特币持有者齐心协力时能做成什么。一次成功的升级，将是比特币一次很好的公开胜利。\n\n每家公司和大型经济持有者也应利用这段时间，深入思考自己对中本聪持币的立场，因为那场辩论接下来就会到来。对像 Strive 这样的持有者来说，推迟这场辩论与我们的立场一致：我们不希望为了冻结沉睡币而改变比特币的规则，现有规则应继续有效。\n\n当那场辩论到来时，Strive 将进入 WAR MODE。我们整个比特币团队高度一致：比特币网络永远不应冻结沉睡币，即便过了宽限期也不应，也不应对任何钱包的支出设限，包括被视为中本聪的那些钱包。我们会坚定而审慎地捍卫这些原则，并以比特币所应有的长期视角来看待。\n\n这将是比特币历史上最大的一场辩论，也是网络的一个定义性时刻。我们坚信，比特币将完成抗量子过渡，就反对冻结中本聪持币达成共识，并比以往任何时候都更强大。我们不认同保护比特币根本属性会损害其价格的说法。坚持这些属性，再加上宏观顺风和成功的抗量子过渡，将推动比特币迎来迄今最盛大的牛市。\n\n共识极难达成。没有共识，规则就不会改变。无论我们对中本聪持币持何种看法，让我们先齐心协力完成抗量子过渡。时机到来时，Strive 将准备好进入 WAR MODE，捍卫比特币的基本原则：一个开放、无需许可的网络，执行其规则，而不裁决财产权利。"
     },
     {
+      "id": "2130192762339508531",
+      "name": "LEI",
+      "zh": "市场备忘",
+      "username": "TheMarketMemo",
+      "accountId": "TheMarketMemo",
+      "text": "你持有半導體行業的股票嗎？",
+      "createdAt": "2026-12-08T06:48:26.000Z",
+      "url": "https://x.com/TheMarketMemo/status/2130192762339508531",
+      "kind": "original",
+      "likes": 3,
+      "reposts": 0,
+      "textZh": "你持有半导体行业的股票吗？"
+    },
+    {
+      "id": "2130190823736414402",
+      "name": "LEI",
+      "zh": "市场备忘",
+      "username": "TheMarketMemo",
+      "accountId": "TheMarketMemo",
+      "text": "$MU 行情還在按照這個劇本的方向走 https://t.co/eESNX6Ewv4",
+      "createdAt": "2026-12-08T06:40:44.000Z",
+      "url": "https://x.com/TheMarketMemo/status/2130190823736414402",
+      "kind": "quote",
+      "likes": 24,
+      "reposts": 0,
+      "textZh": "$MU 行情还在按照这个剧本的方向走 https://t.co/eESNX6Ewv4"
+    },
+    {
+      "id": "2130183679498727709",
+      "name": "LEI",
+      "zh": "市场备忘",
+      "username": "TheMarketMemo",
+      "accountId": "TheMarketMemo",
+      "text": "$NVDA 倒下之後， $MU 成為半導體行業的救命稻草。",
+      "createdAt": "2026-12-08T06:12:20.000Z",
+      "url": "https://x.com/TheMarketMemo/status/2130183679498727709",
+      "kind": "original",
+      "likes": 54,
+      "reposts": 0,
+      "textZh": "$NVDA 倒下之后，$MU 成为半导体行业的救命稻草。"
+    },
+    {
       "id": "2130016212847616029",
       "name": "LEI",
       "zh": "市场备忘",
@@ -644,48 +686,6 @@
       "likes": 34,
       "reposts": 0,
       "textZh": "这位网友的评论非常犀利👇 https://t.co/7GCgwZq4lN"
-    },
-    {
-      "id": "2129391417890058665",
-      "name": "LEI",
-      "zh": "市场备忘",
-      "username": "TheMarketMemo",
-      "accountId": "TheMarketMemo",
-      "text": "從明天開始，美股市場將進入 23×5 全天交易，說說你的看法吧～",
-      "createdAt": "2026-12-06T01:44:10.000Z",
-      "url": "https://x.com/TheMarketMemo/status/2129391417890058665",
-      "kind": "original",
-      "likes": 15,
-      "reposts": 0,
-      "textZh": "从明天开始，美股市场将进入 23×5 全天交易，说说你的看法吧～"
-    },
-    {
-      "id": "2129131198320640199",
-      "name": "LEI",
-      "zh": "市场备忘",
-      "username": "TheMarketMemo",
-      "accountId": "TheMarketMemo",
-      "text": "你認為比特幣 $BTC 何時再創歷史新高？",
-      "createdAt": "2026-12-05T08:30:09.000Z",
-      "url": "https://x.com/TheMarketMemo/status/2129131198320640199",
-      "kind": "original",
-      "likes": 13,
-      "reposts": 0,
-      "textZh": "你认为比特币 $BTC 何时再创历史新高？"
-    },
-    {
-      "id": "2129115240650707264",
-      "name": "LEI",
-      "zh": "市场备忘",
-      "username": "TheMarketMemo",
-      "accountId": "TheMarketMemo",
-      "text": "別人講了一個故事，\n可能他自己都半信半疑，\n而你信了，\n你正在為他的錯誤買單。\n\n當你不再相信任何故事的時候，\n你就成熟了。 https://t.co/L0Gcqe5wXO",
-      "createdAt": "2026-12-05T07:26:45.000Z",
-      "url": "https://x.com/TheMarketMemo/status/2129115240650707264",
-      "kind": "quote",
-      "likes": 47,
-      "reposts": 1,
-      "textZh": "别人讲了一个故事，\n可能他自己都半信半疑，\n而你信了，\n你正在为他的错误买单。\n\n当你不再相信任何故事的时候，\n你就成熟了。 https://t.co/L0Gcqe5wXO"
     },
     {
       "id": "2129245305447305670",
