@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-09T16:08:03.756+08:00",
+  "asOf": "2026-12-09T18:10:05.627+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,48 @@
   ],
   "posts": [
     {
+      "id": "2130589922134544720",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Yes https://t.co/9wZGGeafOw",
+      "createdAt": "2026-12-09T09:06:36.000Z",
+      "url": "https://x.com/elonmusk/status/2130589922134544720",
+      "kind": "quote",
+      "likes": 3061,
+      "reposts": 369,
+      "textZh": "是的 https://t.co/9wZGGeafOw"
+    },
+    {
+      "id": "2130589617208574300",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Yeah https://t.co/8Gnyk2viir",
+      "createdAt": "2026-12-09T09:05:23.000Z",
+      "url": "https://x.com/elonmusk/status/2130589617208574300",
+      "kind": "quote",
+      "likes": 1394,
+      "reposts": 195,
+      "textZh": "是啊 https://t.co/8Gnyk2viir"
+    },
+    {
+      "id": "2130579650699268208",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Merry Christmas 🎁🎄 https://t.co/mEN1t7aI5H",
+      "createdAt": "2026-12-09T08:25:47.000Z",
+      "url": "https://x.com/elonmusk/status/2130579650699268208",
+      "kind": "quote",
+      "likes": 3545,
+      "reposts": 458,
+      "textZh": "圣诞快乐 🎁🎄 https://t.co/mEN1t7aI5H"
+    },
+    {
       "id": "2130517494641360924",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -140,48 +182,6 @@
       "likes": 52960,
       "reposts": 5132,
       "textZh": "我所说的超级智能和机器人技术实现全民史诗级收入，是指每个人都能过上比今天任何亿万富翁更好的生活！\n\n这就是我们通过 Grok 和 Optimus 要实现的目标：打造一个你所热爱的未来。"
-    },
-    {
-      "id": "2130387112579182788",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "China really is incredible!\n\nWe need to step up our game in America in many areas, solar being particularly critical. \n\nTesla and SpaceX are building towards 100GW/year production capacity each. Still far below China, which has a~1500GW/year capacity, but a major step in the right direction.",
-      "createdAt": "2026-12-08T19:40:42.000Z",
-      "url": "https://x.com/elonmusk/status/2130387112579182788",
-      "kind": "quote",
-      "likes": 12880,
-      "reposts": 1650,
-      "textZh": "中国真的很了不起！\n\n我们需要在美国的许多领域加把劲，太阳能尤其关键。\n\n特斯拉和 SpaceX 各自正朝着每年 100GW 的产能建设。仍远低于中国，中国约有每年 1500GW 的产能，但这是朝正确方向迈出的重要一步。"
-    },
-    {
-      "id": "2130386278852198891",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Register your child to be able to receive SpaceX shares and many other benefits from people like Michael Dell’s generous gift!\n\nOur goal is to give kids a stake in the future. https://t.co/BP0cq6Lix0",
-      "createdAt": "2026-12-08T19:37:24.000Z",
-      "url": "https://x.com/elonmusk/status/2130386278852198891",
-      "kind": "quote",
-      "likes": 23990,
-      "reposts": 3099,
-      "textZh": "为你的孩子登记，以便能够获得 SpaceX 股份，以及来自像 Michael Dell 这样的人的慷慨赠予等许多其他福利！\n\n我们的目标是让孩子们拥有未来的一份权益。 https://t.co/BP0cq6Lix0"
-    },
-    {
-      "id": "2130335523961233497",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Grok Imagine gains traction https://t.co/rYKYWJ03a3",
-      "createdAt": "2026-12-08T16:15:43.000Z",
-      "url": "https://x.com/elonmusk/status/2130335523961233497",
-      "kind": "quote",
-      "likes": 3953,
-      "reposts": 569,
-      "textZh": "Grok Imagine 获得关注 https://t.co/rYKYWJ03a3"
     },
     {
       "id": "2130508004432973994",
