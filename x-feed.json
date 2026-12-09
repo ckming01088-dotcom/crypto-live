@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-09T10:06:34.142+08:00",
+  "asOf": "2026-12-09T12:03:00.743+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -184,6 +184,34 @@
       "textZh": "我在 2015 年与奥巴马会面，请求设立一个 AI 安全监管机构，就像所有影响公共安全的事项都有监管机构一样 https://t.co/0ctotdD8lR"
     },
     {
+      "id": "2130508004432973994",
+      "name": "CZ 🔶 BNB",
+      "zh": "赵长鹏",
+      "username": "cz_binance",
+      "accountId": "cz_binance",
+      "text": "There seems to be a bit of unhealthy “donation competition” among a few Chinese donors, driven by self publicity reasons. Donations should come from the heart, not a competition.\n\nThis is a small family. No amount of money can replace the human loss they have suffered. https://t.co/CoCr8Iy41j",
+      "createdAt": "2026-12-09T03:41:05.000Z",
+      "url": "https://x.com/cz_binance/status/2130508004432973994",
+      "kind": "quote",
+      "likes": 853,
+      "reposts": 38,
+      "textZh": "少数中国捐赠者之间似乎出现了一点不健康的“捐款竞赛”，原因是自我宣传。捐款应当发自内心，而不是一场竞赛。\n\n这是一个小家庭。再多的钱也无法弥补他们所遭受的失去亲人的痛苦。 https://t.co/CoCr8Iy41j"
+    },
+    {
+      "id": "2130505584499929204",
+      "name": "CZ 🔶 BNB",
+      "zh": "赵长鹏",
+      "username": "cz_binance",
+      "accountId": "cz_binance",
+      "text": "FYI: Akamai, Imperva, AWS CloudFront + AWS WAF, and Fastly are all alternatives to Cloudflare. https://t.co/M3DmANvjPz",
+      "createdAt": "2026-12-09T03:31:28.000Z",
+      "url": "https://x.com/cz_binance/status/2130505584499929204",
+      "kind": "quote",
+      "likes": 1582,
+      "reposts": 179,
+      "textZh": "供参考：Akamai、Imperva、AWS CloudFront + AWS WAF 和 Fastly 都是 Cloudflare 的替代方案。 https://t.co/M3DmANvjPz"
+    },
+    {
       "id": "2130461567041114132",
       "name": "CZ 🔶 BNB",
       "zh": "赵长鹏",
@@ -252,34 +280,6 @@
       "likes": 12395,
       "reposts": 953,
       "textZh": "过去一个多月里又积累（买入）了更多比特币。几乎每天定投（在我的脚本/代理在运行、我没在飞行的时候，等等）。\n\n没有卖出。没有杠杆，只做现货。\n\n现在稳定币用完了，这是我的常态。看看结果如何。🤷‍♂️"
-    },
-    {
-      "id": "2129961815492919403",
-      "name": "CZ 🔶 BNB",
-      "zh": "赵长鹏",
-      "username": "cz_binance",
-      "accountId": "cz_binance",
-      "text": "Block by block... https://t.co/XzgQ3edMHR",
-      "createdAt": "2026-12-07T15:30:44.000Z",
-      "url": "https://x.com/cz_binance/status/2129961815492919403",
-      "kind": "quote",
-      "likes": 2667,
-      "reposts": 219,
-      "textZh": "一个区块接一个区块…… https://t.co/XzgQ3edMHR"
-    },
-    {
-      "id": "2129476360980898209",
-      "name": "CZ 🔶 BNB",
-      "zh": "赵长鹏",
-      "username": "cz_binance",
-      "accountId": "cz_binance",
-      "text": "Lets use AI to find better encryption algos. https://t.co/C6FsbzW1SO",
-      "createdAt": "2026-12-06T07:21:42.000Z",
-      "url": "https://x.com/cz_binance/status/2129476360980898209",
-      "kind": "quote",
-      "likes": 598,
-      "reposts": 63,
-      "textZh": "让我们用 AI 来寻找更好的加密算法。 https://t.co/C6FsbzW1SO"
     },
     {
       "id": "2117719664008851609",
@@ -590,6 +590,20 @@
       "textZh": "Strive 以平均每枚比特币 45,650 美元的价格，斥资 3,460 万美元购入 758 $BTC。待今日晚些时候周末买入结算完成后，Strive 将持有 ₿44,210。\n\n$ASST $SATA $SATS https://t.co/RQpATVn4f0"
     },
     {
+      "id": "2130505212552949964",
+      "name": "LEI",
+      "zh": "市场备忘",
+      "username": "TheMarketMemo",
+      "accountId": "TheMarketMemo",
+      "text": "從大賺 50% 到割肉離場，怎樣設定合理的盈利保護機制？\nhttps://t.co/8eXPtTd3bJ\n\n影片要點：\n- 最高價錨定效應\n- 盈虧在數學計算上的不對稱性\n- 新手的通病：套牢就死死抱住不放\n- 成本保護機制\n- 持股比例上限\n- 對沖與保護 https://t.co/NyxEsfe9w4",
+      "createdAt": "2026-12-09T03:30:00.000Z",
+      "url": "https://x.com/TheMarketMemo/status/2130505212552949964",
+      "kind": "original",
+      "likes": 42,
+      "reposts": 1,
+      "textZh": "从大赚 50% 到割肉离场，怎样设定合理的盈利保护机制？\nhttps://t.co/8eXPtTd3bJ\n\n影片要点：\n- 最高价锚定效应\n- 盈亏在数学计算上的不对称性\n- 新手的通病：套牢就死死抱住不放\n- 成本保护机制\n- 持股比例上限\n- 对冲与保护 https://t.co/NyxEsfe9w4"
+    },
+    {
       "id": "2130477272411119744",
       "name": "LEI",
       "zh": "市场备忘",
@@ -672,20 +686,6 @@
       "likes": 54,
       "reposts": 0,
       "textZh": "$NVDA 倒下之后，$MU 成为半导体行业的救命稻草。"
-    },
-    {
-      "id": "2130016212847616029",
-      "name": "LEI",
-      "zh": "市场备忘",
-      "username": "TheMarketMemo",
-      "accountId": "TheMarketMemo",
-      "text": "僅僅根據投資配置比例，是無法這個問題的。因為我不了解你的收入狀況、資產狀況，以及你對風險的承受能力等等。當然，你也沒有必要告訴我這些隱私信息。\n\n泛泛而談的話，我認為，金融市場沒有任何無腦獲利的方式。即便是百年歷史證明了標普 500 指數具備長期上漲的必然性，長期平均年化收益可以達到 8% 到 10%；但是在熊市中依然會遇到 -30%、-50% 甚至更殘酷大幅下跌。在這種狀況下，你能做到不看自己的帳戶嗎？\n\n我的看法是，每一位認真的投資者都應該掌握對沖風險的工具和策略，在極端狀況下，不至於束手無策。\n\nAI 時代了，學習成本極低。\n\n你只需把你的帳戶持倉情況、你的資產、收入狀況，以及你對風險的承受程度等等告訴 AI 工具，讓它幫你評估市場風險，並制定相應的風險對沖策略即可。",
-      "createdAt": "2026-12-07T19:06:53.000Z",
-      "url": "https://x.com/TheMarketMemo/status/2130016212847616029",
-      "kind": "quote",
-      "likes": 29,
-      "reposts": 3,
-      "textZh": "仅仅根据投资配置比例，是无法回答这个问题的。因为我不了解你的收入状况、资产状况，以及你对风险的承受能力等等。当然，你也没有必要告诉我这些隐私信息。\n\n泛泛而谈的话，我认为，金融市场没有任何无脑获利的方式。即便是百年历史证明了标普 500 指数具备长期上涨的必然性，长期平均年化收益可以达到 8% 到 10%；但是在熊市中依然会遇到 -30%、-50% 甚至更残酷大幅下跌。在这种状况下，你能做到不看自己的账户吗？\n\n我的看法是，每一位认真的投资者都应该掌握对冲风险的工具和策略，在极端状况下，不至于束手无策。\n\nAI 时代了，学习成本极低。\n\n你只需把你的账户持仓情况、你的资产、收入状况，以及你对风险的承受程度等等告诉 AI 工具，让它帮你评估市场风险，并制定相应的风险对冲策略即可。"
     },
     {
       "id": "2129245305447305670",
