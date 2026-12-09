@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-09T08:06:36.290+08:00",
+  "asOf": "2026-12-09T10:06:34.142+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -184,6 +184,20 @@
       "textZh": "我在 2015 年与奥巴马会面，请求设立一个 AI 安全监管机构，就像所有影响公共安全的事项都有监管机构一样 https://t.co/0ctotdD8lR"
     },
     {
+      "id": "2130461567041114132",
+      "name": "CZ 🔶 BNB",
+      "zh": "赵长鹏",
+      "username": "cz_binance",
+      "accountId": "cz_binance",
+      "text": "Their CEO was worried about bitcoin... 🤣 https://t.co/tFcyoJu1zn",
+      "createdAt": "2026-12-09T00:36:34.000Z",
+      "url": "https://x.com/cz_binance/status/2130461567041114132",
+      "kind": "quote",
+      "likes": 4181,
+      "reposts": 389,
+      "textZh": "他们的 CEO 曾担心比特币…… 🤣 https://t.co/tFcyoJu1zn"
+    },
+    {
       "id": "2130169835678281932",
       "name": "CZ 🔶 BNB",
       "zh": "赵长鹏",
@@ -266,20 +280,6 @@
       "likes": 598,
       "reposts": 63,
       "textZh": "让我们用 AI 来寻找更好的加密算法。 https://t.co/C6FsbzW1SO"
-    },
-    {
-      "id": "2129448956698698089",
-      "name": "CZ 🔶 BNB",
-      "zh": "赵长鹏",
-      "username": "cz_binance",
-      "accountId": "cz_binance",
-      "text": "👇 https://t.co/6fshB8VHKf",
-      "createdAt": "2026-12-06T05:32:49.000Z",
-      "url": "https://x.com/cz_binance/status/2129448956698698089",
-      "kind": "quote",
-      "likes": 851,
-      "reposts": 128,
-      "textZh": "👇 https://t.co/6fshB8VHKf"
     },
     {
       "id": "2117719664008851609",
@@ -492,6 +492,20 @@
       "textZh": "“似曾相识的 FUD” https://t.co/r35vAuA39P"
     },
     {
+      "id": "2130456051430686890",
+      "name": "Matt Cole",
+      "zh": "Cole",
+      "username": "ColeMacro",
+      "accountId": "ColeMacro",
+      "text": "🚨 CODE RED 🚨\nUnfortunately, the situation appears to be worsening at an exponential pace and user reports now officially \"show problems with Cloudflare\".\n\nThose experiencing issues with Cloudflare can continue to report them here:\nhttps://t.co/foDbBKLNKi https://t.co/6MfwRSQCss https://t.co/emJGRdYd45",
+      "createdAt": "2026-12-09T00:14:39.000Z",
+      "url": "https://x.com/ColeMacro/status/2130456051430686890",
+      "kind": "quote",
+      "likes": 1351,
+      "reposts": 204,
+      "textZh": "🚨 红色警报 🚨\n不幸的是，情况似乎正以指数级速度恶化，用户报告现在正式“显示 Cloudflare 存在问题”。\n\n遇到 Cloudflare 问题的人可以继续在这里报告：\nhttps://t.co/foDbBKLNKi https://t.co/6MfwRSQCss https://t.co/emJGRdYd45"
+    },
+    {
       "id": "2130449896297877861",
       "name": "Matt Cole",
       "zh": "Cole",
@@ -576,18 +590,32 @@
       "textZh": "Strive 以平均每枚比特币 45,650 美元的价格，斥资 3,460 万美元购入 758 $BTC。待今日晚些时候周末买入结算完成后，Strive 将持有 ₿44,210。\n\n$ASST $SATA $SATS https://t.co/RQpATVn4f0"
     },
     {
-      "id": "2129690811600376175",
-      "name": "Matt Cole",
-      "zh": "Cole",
-      "username": "ColeMacro",
-      "accountId": "ColeMacro",
-      "text": "Retiring vulnerable signatures is freezing coins, and Strive is against it.\n\nOwnership requires maintenance, but an open, permissionless, decentralized network should not mandate it through consensus rules. Making legacy signatures invalid would leave unmoved coins unspendable. That is a protocol-level decision about coin spendability that we believe runs contrary to Bitcoin’s core ethos.\n\nOur first-principles framework draws the line: holders are responsible for securing their coins, but Bitcoin should not freeze or ration dormant coins, even after a grace period:\nhttps://t.co/wqMpnpoIjq",
-      "createdAt": "2026-12-06T21:33:51.000Z",
-      "url": "https://x.com/ColeMacro/status/2129690811600376175",
+      "id": "2130477272411119744",
+      "name": "LEI",
+      "zh": "市场备忘",
+      "username": "TheMarketMemo",
+      "accountId": "TheMarketMemo",
+      "text": "不懂看圖，是多數人在金融市場虧錢的主要原因；  把圖畫得太複雜，是多數會看圖的人虧損的主因；  試圖找到一個決勝指標或者某個神奇數字，又是多數人在建立交易系統過程中虧損的主要原因。  \n\n在金融市場裡長期獲利，我認為以下兩個認知非常重要。所有的方法工具都必須圍繞這兩點展開：  \n\n1. 識別趨勢。什麼時候市場運動的方向對我有利，什麼時候不利。  \n2. 趨勢對我不利的時候，不參與或者做保護；趨勢對我有利的時候，要抱住不放。直到趨勢開始對我不利。  \n\n簡而言之：做趨勢的朋友。",
+      "createdAt": "2026-12-09T01:38:58.000Z",
+      "url": "https://x.com/TheMarketMemo/status/2130477272411119744",
+      "kind": "original",
+      "likes": 69,
+      "reposts": 3,
+      "textZh": "不懂看图，是多数人在金融市场亏钱的主要原因；  把图画得太复杂，是多数会看图的人亏损的主因；  试图找到一个决胜指标或者某个神奇数字，又是多数人在建立交易系统过程中亏损的主要原因。  \n\n在金融市场里长期获利，我认为以下两个认知非常重要。所有的方法工具都必须围绕这两点展开：  \n\n1. 识别趋势。什么时候市场运动的方向对我有利，什么时候不利。  \n2. 趋势对我不利的时候，不参与或者做保护；趋势对我有利的时候，要抱住不放。直到趋势开始对我不利。  \n\n简而言之：做趋势的朋友。"
+    },
+    {
+      "id": "2130468006178566417",
+      "name": "LEI",
+      "zh": "市场备忘",
+      "username": "TheMarketMemo",
+      "accountId": "TheMarketMemo",
+      "text": "尊重事實，遠離情緒‼️ https://t.co/21TPlBZ6C1",
+      "createdAt": "2026-12-09T01:02:09.000Z",
+      "url": "https://x.com/TheMarketMemo/status/2130468006178566417",
       "kind": "quote",
-      "likes": 322,
-      "reposts": 41,
-      "textZh": "淘汰易受攻击的签名等于冻结币，Strive 反对这样做。\n\n所有权需要维护，但一个开放、无需许可、去中心化的网络不应通过共识规则来强制要求。让旧版签名失效，会使未转移的币变得无法花费。这是协议层面对币可否花费的决定，我们认为这有违比特币的核心精神。\n\n我们的第一性原理框架划出了界限：持有人有责任保护自己的币，但比特币不应冻结或配给休眠的币，即使过了宽限期也是如此：\nhttps://t.co/wqMpnpoIjq"
+      "likes": 40,
+      "reposts": 1,
+      "textZh": "尊重事实，远离情绪‼️ https://t.co/21TPlBZ6C1"
     },
     {
       "id": "2130443626333520352",
@@ -658,34 +686,6 @@
       "likes": 29,
       "reposts": 3,
       "textZh": "仅仅根据投资配置比例，是无法回答这个问题的。因为我不了解你的收入状况、资产状况，以及你对风险的承受能力等等。当然，你也没有必要告诉我这些隐私信息。\n\n泛泛而谈的话，我认为，金融市场没有任何无脑获利的方式。即便是百年历史证明了标普 500 指数具备长期上涨的必然性，长期平均年化收益可以达到 8% 到 10%；但是在熊市中依然会遇到 -30%、-50% 甚至更残酷大幅下跌。在这种状况下，你能做到不看自己的账户吗？\n\n我的看法是，每一位认真的投资者都应该掌握对冲风险的工具和策略，在极端状况下，不至于束手无策。\n\nAI 时代了，学习成本极低。\n\n你只需把你的账户持仓情况、你的资产、收入状况，以及你对风险的承受程度等等告诉 AI 工具，让它帮你评估市场风险，并制定相应的风险对冲策略即可。"
-    },
-    {
-      "id": "2129966347899793703",
-      "name": "LEI",
-      "zh": "市场备忘",
-      "username": "TheMarketMemo",
-      "accountId": "TheMarketMemo",
-      "text": "一個月之後再回顧這條貼文，你有什麼看法？ https://t.co/ByrSmZPiGJ",
-      "createdAt": "2026-12-07T15:48:44.000Z",
-      "url": "https://x.com/TheMarketMemo/status/2129966347899793703",
-      "kind": "quote",
-      "likes": 167,
-      "reposts": 0,
-      "textZh": "一个月之后再回顾这条贴文，你有什么看法？ https://t.co/ByrSmZPiGJ"
-    },
-    {
-      "id": "2129717358893879445",
-      "name": "LEI",
-      "zh": "市场备忘",
-      "username": "TheMarketMemo",
-      "accountId": "TheMarketMemo",
-      "text": "美股進入 23 小時交易制度後，CME 股指期貨（如 NQ、ES）與美股現貨的運行時間並未對齊，而是形成了首尾錯開 3 小時、每日維護時段也完全錯位的狀況。\n\n具體而言，每週日美國東部時間（ET）18:00 期貨率先開盤，現貨則晚 3 小時於 21:00 才啟動；平日交易期間，期貨固定在每日 ET 17:00 至 18:00 暫停維護 1 小時，現貨則照常處於盤後交易，而當現貨在 ET 20:00 至 21:00 進行每日清算暫停時，期貨又已恢復正常運作；到了週五收盤，期貨在 ET 17:00 便提前結束本週交易，現貨卻能繼續交易至 20:00。兩者各自休息的 1 小時剛好互補，使整個美股生態系從週日傍晚到週五晚間連續 122 小時無間斷運轉。\n\n這種時間錯位在實戰中會製造出明顯的定價斷層與對沖盲區。\n\n首先，在週五 ET 17:00 至 20:00 期貨休市後的 3 小時內，以及平日 ET 17:00 至 18:00 科技股盤後財報電話會議的關鍵期，由於期貨工具暫停，機構一旦遇到突發消息便無法透過做空期貨快速對沖，只能直接砸盤賣出 QQQ、SPY 等高流動性 ETF，容易放大尾盤或財報時段的現貨滑點與波動；其次，週日 ET 18:00 至 21:00 期貨單獨開盤的 3 小時內，因缺乏現貨成分股作為套利錨點，期貨極易在週末消息刺激下出現單邊過度定價，等到 21:00 現貨開盤引入真實買賣盤後，往往會觸發反向的期現收斂行情。\n\n此外，個股期權並不參與 23 小時交易制度，可能會帶來一些意想不到的效果，很期待。",
-      "createdAt": "2026-12-06T23:19:21.000Z",
-      "url": "https://x.com/TheMarketMemo/status/2129717358893879445",
-      "kind": "original",
-      "likes": 55,
-      "reposts": 3,
-      "textZh": "美股进入 23 小时交易制度后，CME 股指期货（如 NQ、ES）与美股现货的运行时间并未对齐，而是形成了首尾错开 3 小时、每日维护时段也完全错位的状况。\n\n具体而言，每周日美国东部时间（ET）18:00 期货率先开盘，现货则晚 3 小时于 21:00 才启动；平日交易期间，期货固定在每日 ET 17:00 至 18:00 暂停维护 1 小时，现货则照常处于盘后交易，而当现货在 ET 20:00 至 21:00 进行每日清算暂停时，期货又已恢复正常运作；到了周五收盘，期货在 ET 17:00 便提前结束本周交易，现货却能继续交易至 20:00。两者各自休息的 1 小时刚好互补，使整个美股生态系从周日傍晚到周五晚间连续 122 小时无间断运转。\n\n这种时间错位在实战中会制造出明显的定价断层与对冲盲区。\n\n首先，在周五 ET 17:00 至 20:00 期货休市后的 3 小时内，以及平日 ET 17:00 至 18:00 科技股盘后财报电话会议的关键期，由于期货工具暂停，机构一旦遇到突发消息便无法通过做空期货快速对冲，只能直接砸盘卖出 QQQ、SPY 等高流动性 ETF，容易放大尾盘或财报时段的现货滑点与波动；其次，周日 ET 18:00 至 21:00 期货单独开盘的 3 小时内，因缺乏现货成分股作为套利锚点，期货极易在周末消息刺激下出现单边过度定价，等到 21:00 现货开盘引入真实买卖盘后，往往会触发反向的期现收敛行情。\n\n此外，个股期权并不参与 23 小时交易制度，可能会带来一些意想不到的效果，很期待。"
     },
     {
       "id": "2129245305447305670",
