@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-09T12:03:00.743+08:00",
+  "asOf": "2026-12-09T13:02:22.634+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,34 @@
   ],
   "posts": [
     {
+      "id": "2130517494641360924",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "True https://t.co/a0t43qD96k",
+      "createdAt": "2026-12-09T04:18:48.000Z",
+      "url": "https://x.com/elonmusk/status/2130517494641360924",
+      "kind": "quote",
+      "likes": 2833,
+      "reposts": 328,
+      "textZh": "确实如此 https://t.co/a0t43qD96k"
+    },
+    {
+      "id": "2130516082637299916",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Beautiful https://t.co/I4QfwSKo8p",
+      "createdAt": "2026-12-09T04:13:11.000Z",
+      "url": "https://x.com/elonmusk/status/2130516082637299916",
+      "kind": "quote",
+      "likes": 5178,
+      "reposts": 539,
+      "textZh": "真美 https://t.co/I4QfwSKo8p"
+    },
+    {
       "id": "2130450595979080047",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -154,34 +182,6 @@
       "likes": 3953,
       "reposts": 569,
       "textZh": "Grok Imagine 获得关注 https://t.co/rYKYWJ03a3"
-    },
-    {
-      "id": "2130333190682227171",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "The Tesla Christmas Special software release is a lot of fun",
-      "createdAt": "2026-12-08T16:06:26.000Z",
-      "url": "https://x.com/elonmusk/status/2130333190682227171",
-      "kind": "original",
-      "likes": 26638,
-      "reposts": 1658,
-      "textZh": "特斯拉圣诞特别版软件更新非常有趣"
-    },
-    {
-      "id": "2130332001689292905",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "I met with Obama in 2015 to request that there be a safety regulatory agency for AI, just like there is for all matters that affect public safety https://t.co/0ctotdD8lR",
-      "createdAt": "2026-12-08T16:01:43.000Z",
-      "url": "https://x.com/elonmusk/status/2130332001689292905",
-      "kind": "quote",
-      "likes": 20668,
-      "reposts": 2018,
-      "textZh": "我在 2015 年与奥巴马会面，请求设立一个 AI 安全监管机构，就像所有影响公共安全的事项都有监管机构一样 https://t.co/0ctotdD8lR"
     },
     {
       "id": "2130508004432973994",
