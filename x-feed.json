@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-09T13:02:22.634+08:00",
+  "asOf": "2026-12-09T15:09:05.418+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -296,6 +296,20 @@
       "textZh": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement…"
     },
     {
+      "id": "2130559745094476225",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "我的团队已经与@RoofKorean7 取得联系，并且正在积极的跟当地组织和志愿者沟通协调。一切已经串起来了，请关注我们最后的行程安排，会尽快发出。 12/12 Jacky Day 谢谢\n\nMy team has connected with @RoofKorean7 and is actively coordinating with local organizations and volunteers. The arrangements are coming together, and we’ll share the finalized schedule once it’s confirmed very soon. 12/12 Jacky Day Thank you.",
+      "createdAt": "2026-12-09T07:06:41.000Z",
+      "url": "https://x.com/justinsuntron/status/2130559745094476225",
+      "kind": "quote",
+      "likes": 10,
+      "reposts": 1,
+      "textZh": "我的团队已经与@RoofKorean7 取得联系，并且正在积极的跟当地组织和志愿者沟通协调。一切已经串起来了，请关注我们最后的行程安排，会尽快发出。 12/12 Jacky Day 谢谢\n\n我的团队已与 @RoofKorean7 取得联系，正在积极与当地组织和志愿者沟通协调。各项安排正在落实，一旦确认，我们会尽快公布最终行程。12/12 Jacky Day 谢谢。"
+    },
+    {
       "id": "2130325928735887591",
       "name": "H.E. Justin Sun 👨‍🚀 🌞",
       "zh": "孙宇晨",
@@ -378,20 +392,6 @@
       "likes": 19,
       "reposts": 0,
       "textZh": "TRON 持续建设。🔻 https://t.co/zS3GMPL5K6"
-    },
-    {
-      "id": "2130158454014939477",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "DEX volume on TRON. 🔻 https://t.co/c2DtxtoxKf",
-      "createdAt": "2026-12-08T04:32:06.000Z",
-      "url": "https://x.com/justinsuntron/status/2130158454014939477",
-      "kind": "quote",
-      "likes": 36,
-      "reposts": 4,
-      "textZh": "TRON 上的 DEX 交易量。🔻 https://t.co/c2DtxtoxKf"
     },
     {
       "id": "2130404956431651159",
@@ -590,6 +590,20 @@
       "textZh": "Strive 以平均每枚比特币 45,650 美元的价格，斥资 3,460 万美元购入 758 $BTC。待今日晚些时候周末买入结算完成后，Strive 将持有 ₿44,210。\n\n$ASST $SATA $SATS https://t.co/RQpATVn4f0"
     },
     {
+      "id": "2130559018435514492",
+      "name": "LEI",
+      "zh": "市场备忘",
+      "username": "TheMarketMemo",
+      "accountId": "TheMarketMemo",
+      "text": "看來半導體類股還沒跌到位‼️ https://t.co/lV0kO0Pc02",
+      "createdAt": "2026-12-09T07:03:48.000Z",
+      "url": "https://x.com/TheMarketMemo/status/2130559018435514492",
+      "kind": "original",
+      "likes": 10,
+      "reposts": 0,
+      "textZh": "看来半导体类股还没跌到位‼️ https://t.co/lV0kO0Pc02"
+    },
+    {
       "id": "2130505212552949964",
       "name": "LEI",
       "zh": "市场备忘",
@@ -672,20 +686,6 @@
       "likes": 24,
       "reposts": 0,
       "textZh": "$MU 行情还在按照这个剧本的方向走 https://t.co/eESNX6Ewv4"
-    },
-    {
-      "id": "2130183679498727709",
-      "name": "LEI",
-      "zh": "市场备忘",
-      "username": "TheMarketMemo",
-      "accountId": "TheMarketMemo",
-      "text": "$NVDA 倒下之後， $MU 成為半導體行業的救命稻草。",
-      "createdAt": "2026-12-08T06:12:20.000Z",
-      "url": "https://x.com/TheMarketMemo/status/2130183679498727709",
-      "kind": "original",
-      "likes": 54,
-      "reposts": 0,
-      "textZh": "$NVDA 倒下之后，$MU 成为半导体行业的救命稻草。"
     },
     {
       "id": "2129245305447305670",
