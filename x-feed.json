@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-10T13:06:38.352+08:00",
+  "asOf": "2026-12-10T17:06:31.809+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,20 @@
   ],
   "posts": [
     {
+      "id": "2130936776105828399",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Compliment sandwich 😂 https://t.co/3PmjGojpX6",
+      "createdAt": "2026-12-10T08:04:52.000Z",
+      "url": "https://x.com/elonmusk/status/2130936776105828399",
+      "kind": "quote",
+      "likes": 1756,
+      "reposts": 227,
+      "textZh": "赞美三明治 😂 https://t.co/3PmjGojpX6"
+    },
+    {
       "id": "2130741417173721393",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -170,18 +184,18 @@
       "textZh": "确实如此 https://t.co/a0t43qD96k"
     },
     {
-      "id": "2130516082637299916",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Beautiful https://t.co/I4QfwSKo8p",
-      "createdAt": "2026-12-09T04:13:11.000Z",
-      "url": "https://x.com/elonmusk/status/2130516082637299916",
+      "id": "2130946383326876062",
+      "name": "CZ 🔶 BNB",
+      "zh": "赵长鹏",
+      "username": "cz_binance",
+      "accountId": "cz_binance",
+      "text": "The real story emerges after all the FUD, and all that damage. https://t.co/yGWcJx2IQK",
+      "createdAt": "2026-12-10T08:43:03.000Z",
+      "url": "https://x.com/cz_binance/status/2130946383326876062",
       "kind": "quote",
-      "likes": 5178,
-      "reposts": 539,
-      "textZh": "真美 https://t.co/I4QfwSKo8p"
+      "likes": 454,
+      "reposts": 41,
+      "textZh": "在所有的 FUD 和那些损害之后，真实情况浮出水面。 https://t.co/yGWcJx2IQK"
     },
     {
       "id": "2130673012446015775",
@@ -268,20 +282,6 @@
       "textZh": "（一些）区块链正在经历持续不断的升级。 https://t.co/aMZVzTf4bh"
     },
     {
-      "id": "2130168915754156081",
-      "name": "CZ 🔶 BNB",
-      "zh": "赵长鹏",
-      "username": "cz_binance",
-      "accountId": "cz_binance",
-      "text": "Liang Jie Cai should have made it home safely; I’m donating in his memory to support his wife, 11-year-old son and 75-year-old mother, who depended on him, and I hope those responsible for his death are held fully accountable.",
-      "createdAt": "2026-12-08T05:13:40.000Z",
-      "url": "https://x.com/cz_binance/status/2130168915754156081",
-      "kind": "original",
-      "likes": 4023,
-      "reposts": 253,
-      "textZh": "Liang Jie Cai 本应平安到家；我正以纪念他的名义捐款，支持依赖他的妻子、11 岁的儿子和 75 岁的母亲，并希望对他的死亡负有责任的人受到全面追究。"
-    },
-    {
       "id": "2117719664008851609",
       "name": "Donald J. Trump",
       "zh": "特朗普",
@@ -294,6 +294,20 @@
       "likes": 0,
       "reposts": 2826,
       "textZh": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement…"
+    },
+    {
+      "id": "2130946873343324448",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "Stablecoins on TRON. 🔻 https://t.co/R9IUaPvhjz",
+      "createdAt": "2026-12-10T08:45:00.000Z",
+      "url": "https://x.com/justinsuntron/status/2130946873343324448",
+      "kind": "quote",
+      "likes": 57,
+      "reposts": 5,
+      "textZh": "TRON 上的稳定币。🔻 https://t.co/R9IUaPvhjz"
     },
     {
       "id": "2130881588183580982",
@@ -378,20 +392,6 @@
       "likes": 227,
       "reposts": 21,
       "textZh": "火币全网最强的XMR家园！ https://t.co/FfxGnxFMX4"
-    },
-    {
-      "id": "2130315371886645494",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "梁杰才，广东人，四十二岁。\n\n四年前，他离开家乡来到纽约，在布鲁克林一家粤菜馆做厨师，每天工作十一个小时，供养国内的家人。在海外的中国人，很多都是这样走过来的。\n\n十一月下旬的一个夜晚，他下班乘地铁回住处，途中遭人殴打，重伤入院。九天后，他离开了人世。\n\n他身后，有妻子，有七十五岁的母亲，有十一岁的儿子。\n\n我已向他的家人捐款十五万美元。这改变不了已经发生的事，只希望这个家在最难的时候能撑下去。也感谢所有已经捐款的人。\n\n华人在外，彼此照应。\n\n杰才，安息。",
-      "createdAt": "2026-12-08T14:55:38.000Z",
-      "url": "https://x.com/justinsuntron/status/2130315371886645494",
-      "kind": "original",
-      "likes": 13005,
-      "reposts": 582,
-      "textZh": "梁杰才，广东人，四十二岁。\n\n四年前，他离开家乡来到纽约，在布鲁克林一家粤菜馆做厨师，每天工作十一个小时，供养国内的家人。在海外的中国人，很多都是这样走过来的。\n\n十一月下旬的一个夜晚，他下班乘地铁回住处，途中遭人殴打，重伤入院。九天后，他离开了人世。\n\n他身后，有妻子，有七十五岁的母亲，有十一岁的儿子。\n\n我已向他的家人捐款十五万美元。这改变不了已经发生的事，只希望这个家在最难的时候能撑下去。也感谢所有已经捐款的人。\n\n华人在外，彼此照应。\n\n杰才，安息。"
     },
     {
       "id": "2130676081732788502",
@@ -688,6 +688,20 @@
       "textZh": "如果你没有能力画图，\n那就务必学会看图。 https://t.co/bwNvRrVdKx"
     },
     {
+      "id": "2130949526114705752",
+      "name": "JackYi",
+      "zh": "JackYi",
+      "username": "Jackyi_ld",
+      "accountId": "Jackyi_ld",
+      "text": "加息落地后，预期还有2到3次加息，并且2028年才可能降息，就像我们说的，加息周期下的流动性危机，坚持现金策略➕跌多做短反弹。其实现在已经失去了技术分析的意义，目前的流动性盘面下，市场随时可能被操纵，首要原则是不亏钱。我们在86反复喊回调，以及6万多喊现金策略，现在看就像是一场生死逃脱的劫后余生。同时还是建议大家一半资金和精力配置在AI领域，选择大于努力，一个ANT市值相当于BTC，虽然我们依旧看好新一轮牛市20万左右，但是单一资产风险过大，并且机会远不如AI。AI安全机构GCSA曾对宇树科技发现漏洞并且得到宇树响应修复，AI和具身领域的安全，数据是核心。",
+      "createdAt": "2026-12-10T08:55:32.000Z",
+      "url": "https://x.com/Jackyi_ld/status/2130949526114705752",
+      "kind": "quote",
+      "likes": 6,
+      "reposts": 0,
+      "textZh": "加息落地后，预期还有2到3次加息，并且2028年才可能降息，就像我们说的，加息周期下的流动性危机，坚持现金策略➕跌多做短反弹。其实现在已经失去了技术分析的意义，目前的流动性盘面下，市场随时可能被操纵，首要原则是不亏钱。我们在86反复喊回调，以及6万多喊现金策略，现在看就像是一场生死逃脱的劫后余生。同时还是建议大家一半资金和精力配置在AI领域，选择大于努力，一个ANT市值相当于BTC，虽然我们依旧看好新一轮牛市20万左右，但是单一资产风险过大，并且机会远不如AI。AI安全机构GCSA曾对宇树科技发现漏洞并且得到宇树响应修复，AI和具身领域的安全，数据是核心。"
+    },
+    {
       "id": "2129245305447305670",
       "name": "JackYi",
       "zh": "JackYi",
@@ -770,20 +784,6 @@
       "likes": 127,
       "reposts": 10,
       "textZh": "投资时间越久，越能理解巴菲特的智慧。慢慢变富是一种能力，投资的首要原则是不要亏钱，人生就像滚雪球，理解复利的力量。别人恐惧时贪婪，别人贪婪时恐惧，做一个善良的人，选择正直的人同行。巴菲特就是一个把常识当作原则和做到极致的人，真正的智慧不是在于会说多少大道理，而是知行合一，言行合一，我想这是未来投资之路修炼的地方。股神一路走好🙏"
-    },
-    {
-      "id": "2127628229439893753",
-      "name": "JackYi",
-      "zh": "JackYi",
-      "username": "Jackyi_ld",
-      "accountId": "Jackyi_ld",
-      "text": "每当熊市，就有各种fud加密声音，首先承认加密过去几年是失望的，预期中的加密重构金融并没有发生，其次加密项目大部分Rug结尾。最后是AI带来的冲击，无论是投资机会还是技术进步速度和实用性。这些因素逐渐让加密失去了吸引力，现在的行业像极了2019年。但是，比特币还是那个对冲印钞机和私有财产手段，并没有什么变化，只是现在宏观环境处于加息周期，除了AI大牛市，金融处于流动性紧缩，我们依旧相信未来会迎来降息放水，加密新一轮牛市还是有不错的回报机会。牛市顶部才谈fud和逃离，熊市悲观论并不高明。但是配置AI投资确实是每个投资人的必修项。",
-      "createdAt": "2026-12-01T04:57:53.000Z",
-      "url": "https://x.com/Jackyi_ld/status/2127628229439893753",
-      "kind": "original",
-      "likes": 137,
-      "reposts": 6,
-      "textZh": "每当熊市，就有各种fud加密声音，首先承认加密过去几年是失望的，预期中的加密重构金融并没有发生，其次加密项目大部分Rug结尾。最后是AI带来的冲击，无论是投资机会还是技术进步速度和实用性。这些因素逐渐让加密失去了吸引力，现在的行业像极了2019年。但是，比特币还是那个对冲印钞机和私有财产手段，并没有什么变化，只是现在宏观环境处于加息周期，除了AI大牛市，金融处于流动性紧缩，我们依旧相信未来会迎来降息放水，加密新一轮牛市还是有不错的回报机会。牛市顶部才谈fud和逃离，熊市悲观论并不高明。但是配置AI投资确实是每个投资人的必修项。"
     }
   ]
 }
