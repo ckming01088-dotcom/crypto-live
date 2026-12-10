@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-10T08:12:26.104+08:00",
+  "asOf": "2026-12-10T09:11:26.821+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -492,6 +492,20 @@
       "textZh": "一次一个点。 https://t.co/yWQZFbRQOu"
     },
     {
+      "id": "2130817571494797680",
+      "name": "Matt Cole",
+      "zh": "Cole",
+      "username": "ColeMacro",
+      "accountId": "ColeMacro",
+      "text": "This hike was priced at 100% for weeks. Grading a fully priced Fed move on one day's yield changes is amateur cherry-picking, especially when yields were already lower before the Fed spoke and the 2-year jumped on the decision itself. A fixed income account should know better.\n\nAnd your points get even worse when you zoom out. Since January 1, 2026: 3m +70bp, 2y +130bp, 10y +75bp, 30y +50bp, all materially HIGHER. The Treasury borrows at those rates, including $7.4T of bills rolling within a year at rates the Fed sets. This year's two hikes alone add ~$37B a year to that tab. So yes, debt servicing went up. You very rudely asked how. There you go.\n\nAnd to state the obvious for a fixed income trader: long yields price the expected path of short rates plus a term premium. A hike that's already in the price doesn't move them. What moved them today was the market's read on where this ends, and a flatter curve after a hawkish hike says it ends in cuts. Reality vs the spin, indeed!",
+      "createdAt": "2026-12-10T00:11:12.000Z",
+      "url": "https://x.com/ColeMacro/status/2130817571494797680",
+      "kind": "quote",
+      "likes": 110,
+      "reposts": 9,
+      "textZh": "这次加息已经连续数周被定价为100%。用一天的收益率变动给一次早已充分定价的美联储行动打分，是业余式的挑拣数据，尤其是美联储发声前收益率本已更低，而两年期在决议本身上跳升。固定收益账户本该更清楚。\n\n把视野拉远，你的论点只会更糟。自2026年1月1日以来：3个月+70个基点，2年+130个基点，10年+75个基点，30年+50个基点，全部明显更高。财政部按这些利率借钱，其中包括约7.4万亿美元将在一年内滚动的短期国债，利率由美联储设定。今年仅两次加息，就让这笔账单每年多出约370亿美元。所以是的，偿债成本上升了。你很无礼地问怎么升的——答案在此。\n\n对固定收益交易员再说一遍显而易见的事：长端收益率定价的是短期利率的预期路径加上期限溢价。一次早已计入价格的加息不会推动它们。今天真正推动它们的，是市场对这条路径终点的解读；在鹰派加息之后曲线反而更平，说明终点是降息。现实对上话术，的确如此！"
+    },
+    {
       "id": "2130790936955502951",
       "name": "Matt Cole",
       "zh": "Cole",
@@ -576,18 +590,32 @@
       "textZh": "🚨 红色警报 🚨\n不幸的是，情况似乎正以指数级速度恶化，用户报告现在正式“显示 Cloudflare 存在问题”。\n\n遇到 Cloudflare 问题的人可以继续在这里报告：\nhttps://t.co/foDbBKLNKi https://t.co/6MfwRSQCss https://t.co/emJGRdYd45"
     },
     {
-      "id": "2130449896297877861",
-      "name": "Matt Cole",
-      "zh": "Cole",
-      "username": "ColeMacro",
-      "accountId": "ColeMacro",
-      "text": "🚨 URGENT 🚨 \nThe situation appears to have gotten worse. \nCloudflare operaitons no longer appear normal.\n\nIf you're experiencing an issue with Cloudflare,\nreport it here: https://t.co/foDbBKLNKi https://t.co/Z60J7l2sfU https://t.co/2SVEHYlYqN",
-      "createdAt": "2026-12-08T23:50:11.000Z",
-      "url": "https://x.com/ColeMacro/status/2130449896297877861",
-      "kind": "quote",
-      "likes": 264,
-      "reposts": 48,
-      "textZh": "🚨 紧急 🚨 \n情况似乎变得更糟了。 \nCloudflare 的运营看起来已不再正常。\n\n如果你遇到 Cloudflare 的问题，\n请在这里报告： https://t.co/foDbBKLNKi https://t.co/Z60J7l2sfU https://t.co/2SVEHYlYqN"
+      "id": "2130827559994810448",
+      "name": "LEI",
+      "zh": "市场备忘",
+      "username": "TheMarketMemo",
+      "accountId": "TheMarketMemo",
+      "text": "投資者的三觀是什麼？ https://t.co/x2hR6lyJoW",
+      "createdAt": "2026-12-10T00:50:53.000Z",
+      "url": "https://x.com/TheMarketMemo/status/2130827559994810448",
+      "kind": "original",
+      "likes": 23,
+      "reposts": 3,
+      "textZh": "投资者的三观是什么？ https://t.co/x2hR6lyJoW"
+    },
+    {
+      "id": "2130819488459395371",
+      "name": "LEI",
+      "zh": "市场备忘",
+      "username": "TheMarketMemo",
+      "accountId": "TheMarketMemo",
+      "text": "有些事，只有真正痛過才會懂。 https://t.co/AJ2gjarnUv",
+      "createdAt": "2026-12-10T00:18:49.000Z",
+      "url": "https://x.com/TheMarketMemo/status/2130819488459395371",
+      "kind": "original",
+      "likes": 33,
+      "reposts": 0,
+      "textZh": "有些事，只有真正痛过才会懂。 https://t.co/AJ2gjarnUv"
     },
     {
       "id": "2130810706861908234",
@@ -658,34 +686,6 @@
       "likes": 10,
       "reposts": 0,
       "textZh": "看来半导体类股还没跌到位‼️ https://t.co/lV0kO0Pc02"
-    },
-    {
-      "id": "2130505212552949964",
-      "name": "LEI",
-      "zh": "市场备忘",
-      "username": "TheMarketMemo",
-      "accountId": "TheMarketMemo",
-      "text": "從大賺 50% 到割肉離場，怎樣設定合理的盈利保護機制？\nhttps://t.co/8eXPtTd3bJ\n\n影片要點：\n- 最高價錨定效應\n- 盈虧在數學計算上的不對稱性\n- 新手的通病：套牢就死死抱住不放\n- 成本保護機制\n- 持股比例上限\n- 對沖與保護 https://t.co/NyxEsfe9w4",
-      "createdAt": "2026-12-09T03:30:00.000Z",
-      "url": "https://x.com/TheMarketMemo/status/2130505212552949964",
-      "kind": "original",
-      "likes": 42,
-      "reposts": 1,
-      "textZh": "从大赚 50% 到割肉离场，怎样设定合理的盈利保护机制？\nhttps://t.co/8eXPtTd3bJ\n\n影片要点：\n- 最高价锚定效应\n- 盈亏在数学计算上的不对称性\n- 新手的通病：套牢就死死抱住不放\n- 成本保护机制\n- 持股比例上限\n- 对冲与保护 https://t.co/NyxEsfe9w4"
-    },
-    {
-      "id": "2130477272411119744",
-      "name": "LEI",
-      "zh": "市场备忘",
-      "username": "TheMarketMemo",
-      "accountId": "TheMarketMemo",
-      "text": "不懂看圖，是多數人在金融市場虧錢的主要原因；  把圖畫得太複雜，是多數會看圖的人虧損的主因；  試圖找到一個決勝指標或者某個神奇數字，又是多數人在建立交易系統過程中虧損的主要原因。  \n\n在金融市場裡長期獲利，我認為以下兩個認知非常重要。所有的方法工具都必須圍繞這兩點展開：  \n\n1. 識別趨勢。什麼時候市場運動的方向對我有利，什麼時候不利。  \n2. 趨勢對我不利的時候，不參與或者做保護；趨勢對我有利的時候，要抱住不放。直到趨勢開始對我不利。  \n\n簡而言之：做趨勢的朋友。",
-      "createdAt": "2026-12-09T01:38:58.000Z",
-      "url": "https://x.com/TheMarketMemo/status/2130477272411119744",
-      "kind": "original",
-      "likes": 69,
-      "reposts": 3,
-      "textZh": "不懂看图，是多数人在金融市场亏钱的主要原因；  把图画得太复杂，是多数会看图的人亏损的主因；  试图找到一个决胜指标或者某个神奇数字，又是多数人在建立交易系统过程中亏损的主要原因。  \n\n在金融市场里长期获利，我认为以下两个认知非常重要。所有的方法工具都必须围绕这两点展开：  \n\n1. 识别趋势。什么时候市场运动的方向对我有利，什么时候不利。  \n2. 趋势对我不利的时候，不参与或者做保护；趋势对我有利的时候，要抱住不放。直到趋势开始对我不利。  \n\n简而言之：做趋势的朋友。"
     },
     {
       "id": "2129245305447305670",
