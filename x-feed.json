@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-10T17:06:31.809+08:00",
+  "asOf": "2026-12-10T18:08:31+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,62 @@
   ],
   "posts": [
     {
+      "id": "2130960295254450378",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "We put a lot of effort into ensuring Robotaxi does not run over your pets https://t.co/hTw5ZJ2qXL",
+      "createdAt": "2026-12-10T09:38:20.000Z",
+      "url": "https://x.com/elonmusk/status/2130960295254450378",
+      "kind": "quote",
+      "likes": 1795,
+      "reposts": 215,
+      "textZh": "我们投入了大量精力，确保 Robotaxi 不会碾到你的宠物 https://t.co/hTw5ZJ2qXL"
+    },
+    {
+      "id": "2130959696656031982",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Tesla FSD allows you to arrive at your destination with no driver fatigue. It’s a big deal. https://t.co/9E37ZnfMvS",
+      "createdAt": "2026-12-10T09:35:57.000Z",
+      "url": "https://x.com/elonmusk/status/2130959696656031982",
+      "kind": "quote",
+      "likes": 2072,
+      "reposts": 186,
+      "textZh": "Tesla FSD 让你抵达目的地时不会有驾驶疲劳。这很重要。 https://t.co/9E37ZnfMvS"
+    },
+    {
+      "id": "2130959325086785944",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "True https://t.co/3SF1oTlVsi",
+      "createdAt": "2026-12-10T09:34:29.000Z",
+      "url": "https://x.com/elonmusk/status/2130959325086785944",
+      "kind": "quote",
+      "likes": 1287,
+      "reposts": 240,
+      "textZh": "确实如此 https://t.co/3SF1oTlVsi"
+    },
+    {
+      "id": "2130958776899698881",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "🤔 https://t.co/4QUeoNSYyb",
+      "createdAt": "2026-12-10T09:32:18.000Z",
+      "url": "https://x.com/elonmusk/status/2130958776899698881",
+      "kind": "quote",
+      "likes": 1878,
+      "reposts": 348,
+      "textZh": "🤔 https://t.co/4QUeoNSYyb"
+    },
+    {
       "id": "2130936776105828399",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -126,62 +182,6 @@
       "likes": 10259,
       "reposts": 1500,
       "textZh": "Ashlee Vance 拍摄的 Neuralink 纪录片 https://t.co/YHgaNTDvmG"
-    },
-    {
-      "id": "2130589922134544720",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Yes https://t.co/9wZGGeafOw",
-      "createdAt": "2026-12-09T09:06:36.000Z",
-      "url": "https://x.com/elonmusk/status/2130589922134544720",
-      "kind": "quote",
-      "likes": 3061,
-      "reposts": 369,
-      "textZh": "是的 https://t.co/9wZGGeafOw"
-    },
-    {
-      "id": "2130589617208574300",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Yeah https://t.co/8Gnyk2viir",
-      "createdAt": "2026-12-09T09:05:23.000Z",
-      "url": "https://x.com/elonmusk/status/2130589617208574300",
-      "kind": "quote",
-      "likes": 1394,
-      "reposts": 195,
-      "textZh": "是啊 https://t.co/8Gnyk2viir"
-    },
-    {
-      "id": "2130579650699268208",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Merry Christmas 🎁🎄 https://t.co/mEN1t7aI5H",
-      "createdAt": "2026-12-09T08:25:47.000Z",
-      "url": "https://x.com/elonmusk/status/2130579650699268208",
-      "kind": "quote",
-      "likes": 3545,
-      "reposts": 458,
-      "textZh": "圣诞快乐 🎁🎄 https://t.co/mEN1t7aI5H"
-    },
-    {
-      "id": "2130517494641360924",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "True https://t.co/a0t43qD96k",
-      "createdAt": "2026-12-09T04:18:48.000Z",
-      "url": "https://x.com/elonmusk/status/2130517494641360924",
-      "kind": "quote",
-      "likes": 2833,
-      "reposts": 328,
-      "textZh": "确实如此 https://t.co/a0t43qD96k"
     },
     {
       "id": "2130946383326876062",
@@ -296,6 +296,20 @@
       "textZh": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement…"
     },
     {
+      "id": "2130958822630207692",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "从2018年坚持在全球做公益与慈善已经有八年时间了。 https://t.co/jz6Q8IpyEA",
+      "createdAt": "2026-12-10T09:32:29.000Z",
+      "url": "https://x.com/justinsuntron/status/2130958822630207692",
+      "kind": "quote",
+      "likes": 95,
+      "reposts": 9,
+      "textZh": "从2018年坚持在全球做公益与慈善已经有八年时间了。 https://t.co/jz6Q8IpyEA"
+    },
+    {
       "id": "2130946873343324448",
       "name": "H.E. Justin Sun 👨‍🚀 🌞",
       "zh": "孙宇晨",
@@ -378,20 +392,6 @@
       "likes": 10,
       "reposts": 1,
       "textZh": "我的团队已经与@RoofKorean7 取得联系，并且正在积极的跟当地组织和志愿者沟通协调。一切已经串起来了，请关注我们最后的行程安排，会尽快发出。 12/12 Jacky Day 谢谢\n\n我的团队已与 @RoofKorean7 取得联系，正在积极与当地组织和志愿者沟通协调。各项安排正在落实，一旦确认，我们会尽快公布最终行程。12/12 Jacky Day 谢谢。"
-    },
-    {
-      "id": "2130325928735887591",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "火币全网最强的XMR家园！ https://t.co/FfxGnxFMX4",
-      "createdAt": "2026-12-08T15:37:35.000Z",
-      "url": "https://x.com/justinsuntron/status/2130325928735887591",
-      "kind": "quote",
-      "likes": 227,
-      "reposts": 21,
-      "textZh": "火币全网最强的XMR家园！ https://t.co/FfxGnxFMX4"
     },
     {
       "id": "2130676081732788502",
