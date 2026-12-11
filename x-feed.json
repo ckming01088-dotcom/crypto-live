@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-11T10:07:05+08:00",
+  "asOf": "2026-12-11T13:08:29+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,20 @@
   ],
   "posts": [
     {
+      "id": "2131239442853892562",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Bravo, Gwynne! https://t.co/n2u0Yi0aRt",
+      "createdAt": "2026-12-11T04:07:34.000Z",
+      "url": "https://x.com/elonmusk/status/2131239442853892562",
+      "kind": "quote",
+      "likes": 3862,
+      "reposts": 374,
+      "textZh": "干得漂亮，Gwynne！ https://t.co/n2u0Yi0aRt"
+    },
+    {
       "id": "2131088587718525389",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -170,18 +184,18 @@
       "textZh": "🤔 https://t.co/4QUeoNSYyb"
     },
     {
-      "id": "2130936776105828399",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Compliment sandwich 😂 https://t.co/3PmjGojpX6",
-      "createdAt": "2026-12-10T08:04:52.000Z",
-      "url": "https://x.com/elonmusk/status/2130936776105828399",
+      "id": "2131248450809528627",
+      "name": "CZ 🔶 BNB",
+      "zh": "赵长鹏",
+      "username": "cz_binance",
+      "accountId": "cz_binance",
+      "text": "2,500,000 kids study with @GiggleAcademy.\n\nFree education. No ads, No premium features. No charges. Accessible to all. https://t.co/1agNG7MMKf",
+      "createdAt": "2026-12-11T04:43:22.000Z",
+      "url": "https://x.com/cz_binance/status/2131248450809528627",
       "kind": "quote",
-      "likes": 1756,
-      "reposts": 227,
-      "textZh": "赞美三明治 😂 https://t.co/3PmjGojpX6"
+      "likes": 320,
+      "reposts": 44,
+      "textZh": "250 万名孩子在 @GiggleAcademy 学习。\n\n免费教育。没有广告，没有高级功能。不收费。所有人都能使用。 https://t.co/1agNG7MMKf"
     },
     {
       "id": "2131020204042064364",
@@ -266,20 +280,6 @@
       "likes": 1582,
       "reposts": 179,
       "textZh": "供参考：Akamai、Imperva、AWS CloudFront + AWS WAF 和 Fastly 都是 Cloudflare 的替代方案。 https://t.co/M3DmANvjPz"
-    },
-    {
-      "id": "2130461567041114132",
-      "name": "CZ 🔶 BNB",
-      "zh": "赵长鹏",
-      "username": "cz_binance",
-      "accountId": "cz_binance",
-      "text": "Their CEO was worried about bitcoin... 🤣 https://t.co/tFcyoJu1zn",
-      "createdAt": "2026-12-09T00:36:34.000Z",
-      "url": "https://x.com/cz_binance/status/2130461567041114132",
-      "kind": "quote",
-      "likes": 4181,
-      "reposts": 389,
-      "textZh": "他们的 CEO 曾担心比特币…… 🤣 https://t.co/tFcyoJu1zn"
     },
     {
       "id": "2117719664008851609",
