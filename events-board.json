@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-10T12:17:00+08:00",
+  "asOf": "2026-12-11T09:47:59+08:00",
   "window": {
-    "from": "2026-12-10",
-    "to": "2027-03-10"
+    "from": "2026-12-11",
+    "to": "2027-03-11"
   },
   "disclaimer": "本板块为事件观察与公开数据整理，不是买卖建议，也不构成对未来利率或价格的预测保证。预测市场隐含概率不等于官方概率，亦不必相加后精确等于 100%。",
   "policy": {
@@ -10,10 +10,10 @@
     "targetFrom": 4.0,
     "targetTo": 4.25,
     "effective": 3.89,
-    "effectiveDate": "2026-12-08",
+    "effectiveDate": "2026-12-09",
     "sourceName": "纽约联储有效联邦基金利率（EFFR）",
     "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/effr",
-    "updatedAt": "2026-12-08"
+    "updatedAt": "2026-12-09"
   },
   "meetings": [
     {
@@ -32,20 +32,20 @@
       "calendarUpdatedAt": "2026-12-09",
       "probSource": "Polymarket「Fed Decision in January?」预测市场中间价",
       "probUrl": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
-      "probAsOf": "2026-12-10T12:17:00+08:00",
+      "probAsOf": "2026-12-11T09:47:59+08:00",
       "probNote": "相对此次会议前的目标利率上限变动；已按市场 Yes 价格归一化以便展示。",
       "outcomes": [
         {
           "key": "cut50",
           "label": "降息 50bp+",
           "bp": -50,
-          "raw": 0.0075
+          "raw": 0.0065
         },
         {
           "key": "cut25",
           "label": "降息 25bp",
           "bp": -25,
-          "raw": 0.0075
+          "raw": 0.008
         },
         {
           "key": "hold",
@@ -63,7 +63,7 @@
           "key": "hike50",
           "label": "加息 50bp+",
           "bp": 50,
-          "raw": 0.0125
+          "raw": 0.0115
         }
       ]
     },
@@ -83,26 +83,26 @@
       "calendarUpdatedAt": "2026-12-09",
       "probSource": "Polymarket「Fed Decision in March?」预测市场中间价",
       "probUrl": "https://polymarket.com/event/fed-decision-in-march-2027",
-      "probAsOf": "2026-12-10T12:17:00+08:00",
+      "probAsOf": "2026-12-11T09:47:59+08:00",
       "probNote": "相对此次会议前的目标利率上限变动；已按市场 Yes 价格归一化以便展示。",
       "outcomes": [
         {
           "key": "cut50",
           "label": "降息 50bp+",
           "bp": -50,
-          "raw": 0.0105
+          "raw": 0.0115
         },
         {
           "key": "cut25",
           "label": "降息 25bp",
           "bp": -25,
-          "raw": 0.0305
+          "raw": 0.021
         },
         {
           "key": "hold",
           "label": "维持不变",
           "bp": 0,
-          "raw": 0.345
+          "raw": 0.355
         },
         {
           "key": "hike25",
@@ -114,7 +114,7 @@
           "key": "hike50",
           "label": "加息 50bp+",
           "bp": 50,
-          "raw": 0.009
+          "raw": 0.01
         }
       ]
     }
@@ -123,7 +123,7 @@
     "title": "2026 年底目标利率上限",
     "sourceName": "Polymarket「What will the Fed rate be at the end of 2026?」",
     "sourceUrl": "https://polymarket.com/event/what-will-the-fed-rate-be-at-the-end-of-2026",
-    "asOf": "2026-12-10T12:17:00+08:00",
+    "asOf": "2026-12-11T09:47:59+08:00",
     "note": "当前目标利率上限为 4.25%。该预测市场已在 2026 年 12 月议息（12 月 9 日）后结算：4.25% 结果为 Yes，其余结果为 No；下列为结算价，不是进行中的市场中间价。",
     "buckets": [
       {
@@ -145,15 +145,6 @@
     ]
   },
   "events": [
-    {
-      "date": "2026-12-10",
-      "time": "08:30 ET",
-      "title": "美国 CPI（11月）",
-      "cat": "cpi",
-      "catLabel": "物价",
-      "sourceName": "美国劳工统计局 CPI 发布日程",
-      "sourceUrl": "https://www.bls.gov/schedule/news_release/cpi.htm"
-    },
     {
       "date": "2026-12-15",
       "time": "08:30 ET",
@@ -301,12 +292,12 @@
     }
   ],
   "notes": [
-    "窗口为 2026-12-10 至 2027-03-10。已过去的数据发布未列入。",
+    "窗口为 2026-12-11 至 2027-03-11。已过去的数据发布未列入。",
     "2026 年 12 月 8–9 日 FOMC：委员会以 12 比 0 决定将联邦基金目标利率区间上调 1/4 个百分点至 4% 至 4.25%；实施说明写明新目标区间自 2026 年 12 月 10 日起生效。来源：美联储 2026 年 12 月 9 日政策声明及实施说明。",
-    "纽约联储最新已公布的有效联邦基金利率（EFFR）为 2026 年 12 月 8 日的 3.89%，该日目标区间仍为 3.75%–4.00%；12 月议息后的 EFFR 尚未公布。",
+    "纽约联储最新已公布的有效联邦基金利率（EFFR）为 2026 年 12 月 9 日的 3.89%，该日目标区间仍为 3.75%–4.00%；12 月议息后（新目标区间自 2026 年 12 月 10 日起生效）的 EFFR 尚未公布。",
     "11 月个人收入与支出（PCE）已由经济分析局排在 2026 年 12 月 23 日 08:30 ET，已列入。",
     "经济分析局 2027 年日程将 12 月个人收入与支出（PCE）排在 2027 年 1 月 28 日，与四季度及全年 GDP 初值同日；旧档所列 2027 年 2 月 4 日不再沿用。",
-    "下一次 FOMC 之后的再下一次会议为 2027 年 3 月 16–17 日（含 SEP），晚于窗口结束日 2027-03-10，故列入上方议息卡片，未列入窗口内日程。",
+    "下一次 FOMC 之后的再下一次会议为 2027 年 3 月 16–17 日（含 SEP），晚于窗口结束日 2027-03-11，故列入上方议息卡片，未列入窗口内日程。",
     "Polymarket「What will the Fed rate be at the end of 2026?」已在 2026 年 12 月议息后结算（结算时间 2026-12-10 06:06 香港时间），4.25% 为 Yes。",
     "当前窗口内未检索到已排期、可核验的比特币 ETF 或监管节点，故未编造此类条目。",
     "加息/降息概率来自公开预测市场，不是芝加哥商业交易所 FedWatch 官方概率，亦非美联储立场。"
