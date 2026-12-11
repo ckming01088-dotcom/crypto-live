@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-11T16:07:36+08:00",
+  "asOf": "2026-12-11T17:08:20+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,34 @@
   ],
   "posts": [
     {
+      "id": "2131301200020848782",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Tesla has superhuman vision https://t.co/KLRvmghfo0",
+      "createdAt": "2026-12-11T08:12:58.000Z",
+      "url": "https://x.com/elonmusk/status/2131301200020848782",
+      "kind": "quote",
+      "likes": 3299,
+      "reposts": 436,
+      "textZh": "特斯拉拥有超人的视觉 https://t.co/KLRvmghfo0"
+    },
+    {
+      "id": "2131299666113528020",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Don’t OD on rejuvenation serum or you’ll turn into a baby! https://t.co/iV7uO6see3",
+      "createdAt": "2026-12-11T08:06:52.000Z",
+      "url": "https://x.com/elonmusk/status/2131299666113528020",
+      "kind": "quote",
+      "likes": 2190,
+      "reposts": 266,
+      "textZh": "别过量使用返老还童血清，否则你会变成婴儿！ https://t.co/iV7uO6see3"
+    },
+    {
       "id": "2131296551805104353",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -154,34 +182,6 @@
       "likes": 32803,
       "reposts": 2468,
       "textZh": "$5 https://t.co/9M65RVIFcE"
-    },
-    {
-      "id": "2131088514662240600",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Wow https://t.co/PHjHUiHcvo",
-      "createdAt": "2026-12-10T18:07:50.000Z",
-      "url": "https://x.com/elonmusk/status/2131088514662240600",
-      "kind": "quote",
-      "likes": 8640,
-      "reposts": 946,
-      "textZh": "哇 https://t.co/PHjHUiHcvo"
-    },
-    {
-      "id": "2130960295254450378",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "We put a lot of effort into ensuring Robotaxi does not run over your pets https://t.co/hTw5ZJ2qXL",
-      "createdAt": "2026-12-10T09:38:20.000Z",
-      "url": "https://x.com/elonmusk/status/2130960295254450378",
-      "kind": "quote",
-      "likes": 1795,
-      "reposts": 215,
-      "textZh": "我们投入了大量精力，确保 Robotaxi 不会碾到你的宠物 https://t.co/hTw5ZJ2qXL"
     },
     {
       "id": "2131282627336511760",
@@ -296,6 +296,20 @@
       "textZh": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement…"
     },
     {
+      "id": "2131305489514549420",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "The Pulse: Money Onchain, with @john3gan  and @0xPolygon. https://t.co/Byvj5kguqb",
+      "createdAt": "2026-12-11T08:30:01.000Z",
+      "url": "https://x.com/justinsuntron/status/2131305489514549420",
+      "kind": "quote",
+      "likes": 42,
+      "reposts": 2,
+      "textZh": "The Pulse：链上货币，与 @john3gan 和 @0xPolygon。 https://t.co/Byvj5kguqb"
+    },
+    {
       "id": "2131280313292841449",
       "name": "H.E. Justin Sun 👨‍🚀 🌞",
       "zh": "孙宇晨",
@@ -378,20 +392,6 @@
       "likes": 65,
       "reposts": 8,
       "textZh": "4.19 亿个账户。🔻 https://t.co/5TvQhRYXAz"
-    },
-    {
-      "id": "2130617207369724132",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "哪个模型优惠多力度大，一眼就看出来了 https://t.co/GxPrUddz01",
-      "createdAt": "2026-12-09T10:55:01.000Z",
-      "url": "https://x.com/justinsuntron/status/2130617207369724132",
-      "kind": "quote",
-      "likes": 26,
-      "reposts": 5,
-      "textZh": "哪个模型优惠多力度大，一眼就看出来了 https://t.co/GxPrUddz01"
     },
     {
       "id": "2131004491939901531",
