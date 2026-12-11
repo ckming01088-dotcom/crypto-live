@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-11T14:07:03+08:00",
+  "asOf": "2026-12-11T15:10:49+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,20 @@
   ],
   "posts": [
     {
+      "id": "2131276493699657847",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "It’s awesome https://t.co/IqoF9vEpw1",
+      "createdAt": "2026-12-11T06:34:47.000Z",
+      "url": "https://x.com/elonmusk/status/2131276493699657847",
+      "kind": "quote",
+      "likes": 1963,
+      "reposts": 241,
+      "textZh": "太棒了 https://t.co/IqoF9vEpw1"
+    },
+    {
       "id": "2131239442853892562",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -170,18 +184,18 @@
       "textZh": "确实如此 https://t.co/3SF1oTlVsi"
     },
     {
-      "id": "2130958776899698881",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "🤔 https://t.co/4QUeoNSYyb",
-      "createdAt": "2026-12-10T09:32:18.000Z",
-      "url": "https://x.com/elonmusk/status/2130958776899698881",
+      "id": "2131282627336511760",
+      "name": "CZ 🔶 BNB",
+      "zh": "赵长鹏",
+      "username": "cz_binance",
+      "accountId": "cz_binance",
+      "text": "Decentralized but united. https://t.co/IXu23JKq3F",
+      "createdAt": "2026-12-11T06:59:10.000Z",
+      "url": "https://x.com/cz_binance/status/2131282627336511760",
       "kind": "quote",
-      "likes": 1878,
-      "reposts": 348,
-      "textZh": "🤔 https://t.co/4QUeoNSYyb"
+      "likes": 317,
+      "reposts": 43,
+      "textZh": "去中心化，但团结一致。 https://t.co/IXu23JKq3F"
     },
     {
       "id": "2131248450809528627",
@@ -268,20 +282,6 @@
       "textZh": "少数中国捐赠者之间似乎出现了一点不健康的“捐款竞赛”，原因是自我宣传。捐款应当发自内心，而不是一场竞赛。\n\n这是一个小家庭。再多的钱也无法弥补他们所遭受的失去亲人的痛苦。 https://t.co/CoCr8Iy41j"
     },
     {
-      "id": "2130505584499929204",
-      "name": "CZ 🔶 BNB",
-      "zh": "赵长鹏",
-      "username": "cz_binance",
-      "accountId": "cz_binance",
-      "text": "FYI: Akamai, Imperva, AWS CloudFront + AWS WAF, and Fastly are all alternatives to Cloudflare. https://t.co/M3DmANvjPz",
-      "createdAt": "2026-12-09T03:31:28.000Z",
-      "url": "https://x.com/cz_binance/status/2130505584499929204",
-      "kind": "quote",
-      "likes": 1582,
-      "reposts": 179,
-      "textZh": "供参考：Akamai、Imperva、AWS CloudFront + AWS WAF 和 Fastly 都是 Cloudflare 的替代方案。 https://t.co/M3DmANvjPz"
-    },
-    {
       "id": "2117719664008851609",
       "name": "Donald J. Trump",
       "zh": "特朗普",
@@ -294,6 +294,20 @@
       "likes": 0,
       "reposts": 2826,
       "textZh": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement…"
+    },
+    {
+      "id": "2131280313292841449",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "Formal publication is not a prerequisite. #JustinSunPrize https://t.co/O9JxXj1XeG",
+      "createdAt": "2026-12-11T06:49:58.000Z",
+      "url": "https://x.com/justinsuntron/status/2131280313292841449",
+      "kind": "quote",
+      "likes": 29,
+      "reposts": 3,
+      "textZh": "正式发表并非前提条件。#JustinSunPrize https://t.co/O9JxXj1XeG"
     },
     {
       "id": "2131188595478454666",
@@ -378,20 +392,6 @@
       "likes": 26,
       "reposts": 5,
       "textZh": "哪个模型优惠多力度大，一眼就看出来了 https://t.co/GxPrUddz01"
-    },
-    {
-      "id": "2130570091611996384",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "https://t.co/Id9VsXTy4C is teaming up with @Baidu_Inc ! https://t.co/dOYyEc4CU3",
-      "createdAt": "2026-12-09T07:47:48.000Z",
-      "url": "https://x.com/justinsuntron/status/2130570091611996384",
-      "kind": "quote",
-      "likes": 51,
-      "reposts": 4,
-      "textZh": "https://t.co/Id9VsXTy4C 正与 @Baidu_Inc 合作！ https://t.co/dOYyEc4CU3"
     },
     {
       "id": "2131004491939901531",
@@ -590,6 +590,20 @@
       "textZh": "这是一张很出色的图表，乍看之下也令人担忧。股票发行总额占货币供应量的比例已回到接近 2007 年峰值的位置，而前两次冲高都以很糟糕的结局收场。\n\n深入挖掘之后，我认为，只要回答任何一次股票出售中最重要的问题——“现金归谁，他们拿这些钱在做什么？”——“趁高把这堆垃圾甩出去”的解读就站不住了。\n\n1999 到 2000 年，现金流向了没有盈利的年轻公司，内部人在锁定期结束后卖掉了自己的股份。2008 年，现金流向了填补资产负债表窟窿的银行。2026 年，几乎所有现金都流向了为建设而融资的公司。图表上的一条线，三种截然不同的信号。\n\n再往深处看，所谓“前两次”其实只有一次。\n\n2008 年并没有“趁高把这堆垃圾甩出去”\n\n1999–2000 年是“趁高把这堆垃圾甩出去”的教科书案例。1999 年有 476 宗 IPO，2000 年有 380 宗。其中分别有 76% 和 81% 的过去十二个月盈利为负。这两年 IPO 的平均表现是此后三年下跌 53%。那才是抛售的样子：数百家年轻、亏损的公司在价格高点被卖给公众。\n\n2008 年在图表上看起来相似，但完全是另一回事。截至 2008 年 9 月的一年里，全球金融机构筹集了超过 4340 亿美元的新资本。在美国，2008 年前九个月规模最大的十笔股票发行全部是金融股，而且当年美国发行量增长，全球发行量却下降了三分之一。\n\n再仔细看这张图。2008 年的尖峰位于熊市阴影之内。银行是在泡沫已经破裂之后，为了生存而筹集应急资本。那次尖峰出现在顶部之后，所以没有警示任何人。它恰恰通不过这张图本应通过的检验。\n\n因此，“发行量尖峰意味着内部人在抢先逃离即将到来的暴跌”这一说法背后的历史，归结起来只有一个真实例子。\n\n2026 年，筹集的现金正在流向公司本身\n\n推动今年尖峰的两笔交易，是史上规模最大的两宗 IPO。\n\nSpaceX 的 IPO 是 100% 一级发行，也就是公司只出售新股。857 亿美元中的每一美元都归 SpaceX。没有任何现有股东在这笔交易中卖出一股，马斯克也包括在内。\n\nAnthropic 筹集了 935 亿美元，其中 916 亿美元归公司。现有股东卖出了约 2400 万股，而总股本为 11.27 亿股，约占这笔交易的 2%。此外，谷歌、微软、英伟达、AMD、博通、美光和台积电以 IPO 价格在定向增发中买入了 260 亿美元的股票。\n\n当内部人想离场时，招股书封面会显示出来：一大块由“售股股东”出售的股份。这两份封面显示，创始人和风投几乎保留了全部股份。全球最了解 AI 算力的买家，支付了与公众相同的价格。\n\n交易数量也与 1999 年完全不同。高盛预计今年美国 IPO 约为 100 宗，接近 25 年中位数，只是 1999 年数量的一小部分。这是少数几笔巨型交易，而不是数百笔小交易。\n\n用 M2 去除，部分衡量的是估值\n\n每当股票价值增长快于货币供应量，发行额占货币供应量的比例就会上升，即使公司每年出售自身的比例不变。在市值相对 M2 接近历史高位的情况下，这张图部分是在告诉我们股票很贵。这是一个合理的担忧，但是另一回事，我会把它归因于多数发达国家在不可持续的债务负担下法币贬值，而不是内部人套现。\n\n把融资规模与市场本身相比，尖峰就会缩小。高盛估计，2026 年美国股票发行总额约为 7000 亿美元，包括 IPO、增发、可转债和 SPAC。这大约是罗素 3000 市值的 1%，与 2015–2019 年平均水平相当，低于 2021 年约 1.5%，只有互联网泡沫高峰时约 2% 的一半。\n\n真正值得担心的是净发行\n\n在这里，空头值得肯定。净发行，即总发行减去回购和现金收购，在公司缩减股份数量大约二十年后转为正值。美联储数据显示，2026 年第二季度净发行 6128 亿美元，而 2023 年全年为负 6029 亿美元。\n\n对最吓人的数字有两点说明。Acadian 被广泛转发的 2.4 万亿美元滚动数字，把 SpaceX IPO 按上市首日 2.1 万亿美元的完整市值计入，尽管实际只卖出了公司约 4%。剔除 SpaceX 后，该数字为 1920 亿美元。而按摩根大通以现金计的口径，今年回购和收购仍比 IPO 和二次发行多出 1.1 万亿美元，年初至今回购超过 1.3 万亿美元。即使超大规模云厂商有所收缩，高盛给出的回购收益率仍比 1990 年代末高出约一个百分点。\n\n净发行故事里更重要的部分是谁发生了转变。过去一年，科技七巨头从净回购 1440 亿美元，变成净发行 2760 亿美元，Alphabet 和 Meta 从回购股票转为发行股票。公司在认为股价昂贵、或有大事要融资时才会发行股票。对超大规模云厂商来说，他们在为什么融资，会出现在每一条资本开支数据里。\n\n为建设而融资并不是解除警报的信号\n\n下面是我能为 Luke 那篇帖子背后的论点提出的最强版本。1999 年筹集的很多钱也是用来建设的。电信公司筹集巨资铺设光纤，其中很多光纤多年闲置。Acadian 的 Owen Lamont 把更广的观点说得很清楚：从 19 世纪的铁路到互联网，与资本开支浪潮相伴的发行浪潮，通常令股东失望。如果建得太多，把钱花在实物资产上也不能保护你。\n\n于是问题从内部人是否在抛售，转为这笔 AI 支出能否赚回其资本成本。这是我会关注的问题，而答案需要多年才能揭晓。\n\n真正的“出手”检验在 2027 年\n\n内部人大多还没卖，因为他们不能卖。最多 9.115 亿股 SpaceX 上市前股份在 8 月变得可以出售，而马斯克仍有一年锁定期。接下来是 Anthropic 的锁定期，OpenAI 预计在 2027 年上市。到那时我们才会知道，创始人、员工和风投是否以及以多大规模奔向出口。如果现有持有人的出售开始主导发行，Luke 的图表也许会被证明既超前又正确。\n\n值得关注：\n- 现有持有人的出售，对比公司出售的新股\n- 发行额占市值的比例，以及它占 M2 的比例\n- 剔除巨型 IPO 首日市值后的净发行\n- SpaceX 和 Anthropic 锁定期到期时的出售\n- OpenAI 的 IPO 中有多少由现有持有人出售\n- 这笔钱所资助的 AI 支出的回报\n\n结论\n有大量股票正在被出售。到目前为止，主要是公司出售新股来为建设融资，规模约为市值的 1%，而创始人保留了股份。这是对建设的一次大押注。大押注可能出错，而且需要多年才能知道结果。这与 1999 年的 IPO 抛售或 2008 年的银行资本重组是非常不同的局面，把三者当成同一个信号会夸大警示。综合以上，我认为当前局面适合逢低买入，同时密切关注这些数据，因为这里的真实信号比我关注的几乎任何其他地方都多。"
     },
     {
+      "id": "2131277379712737630",
+      "name": "LEI",
+      "zh": "市场备忘",
+      "username": "TheMarketMemo",
+      "accountId": "TheMarketMemo",
+      "text": "在牛市行情裡賺了多少其實一點也不重要，真正決定投資者的水準的只有一件事：在熊市來臨之前，你能把多少帳面盈利留在手上。",
+      "createdAt": "2026-12-11T06:38:19.000Z",
+      "url": "https://x.com/TheMarketMemo/status/2131277379712737630",
+      "kind": "original",
+      "likes": 87,
+      "reposts": 5,
+      "textZh": "在牛市行情里赚了多少其实一点也不重要，真正决定投资者的水准的只有一件事：在熊市来临之前，你能把多少账面盈利留在手上。"
+    },
+    {
       "id": "2131257987729920063",
       "name": "LEI",
       "zh": "市场备忘",
@@ -672,20 +686,6 @@
       "likes": 23,
       "reposts": 3,
       "textZh": "投资者的三观是什么？ https://t.co/x2hR6lyJoW"
-    },
-    {
-      "id": "2130819488459395371",
-      "name": "LEI",
-      "zh": "市场备忘",
-      "username": "TheMarketMemo",
-      "accountId": "TheMarketMemo",
-      "text": "有些事，只有真正痛過才會懂。 https://t.co/AJ2gjarnUv",
-      "createdAt": "2026-12-10T00:18:49.000Z",
-      "url": "https://x.com/TheMarketMemo/status/2130819488459395371",
-      "kind": "original",
-      "likes": 33,
-      "reposts": 0,
-      "textZh": "有些事，只有真正痛过才会懂。 https://t.co/AJ2gjarnUv"
     },
     {
       "id": "2130949526114705752",
