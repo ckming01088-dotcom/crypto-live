@@ -107,6 +107,28 @@
     .coin .name { font-weight: 700; }
     .coin .px { text-align: right; font-variant-numeric: tabular-nums; font-weight: 650; }
     .coin .chg { text-align: right; font-size: 13px; }
+    .macro-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+    .macro-card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 12px 10px; min-width: 0;
+    }
+    .macro-card .sym { color: var(--muted); font-size: 13px; font-weight: 600; }
+    .macro-card .macro-sub { color: var(--muted); font-size: 11px; line-height: 1.3; min-height: 1.3em; }
+    .macro-card .macro-price {
+      font-size: 24px; font-weight: 720; font-variant-numeric: tabular-nums; letter-spacing: -0.03em;
+      line-height: 1.15; margin: 4px 0 6px; white-space: nowrap;
+    }
+    .macro-card .macro-pcts { display: flex; flex-direction: column; gap: 2px; font-size: 12px; }
+    .macro-card .macro-pcts .pct { display: flex; justify-content: space-between; gap: 4px; }
+    .macro-card .macro-pcts .lbl { color: var(--muted); font-weight: 500; }
+    .macro-card .macro-time { color: var(--muted); font-size: 10px; margin-top: 6px; line-height: 1.3; }
+    .macro-note { color: var(--muted); font-size: 11px; line-height: 1.45; margin: 6px 2px 0; }
+    @media (max-width: 400px) {
+      .macro-grid { gap: 6px; }
+      .macro-card { padding: 10px 7px; border-radius: 14px; }
+      .macro-card .sym { font-size: 12px; }
+      .macro-card .macro-price { font-size: 19px; }
+      .macro-card .macro-pcts { font-size: 11px; }
+    }
     h2 { margin: 18px 2px 8px; font-size: 14px; color: var(--muted); font-weight: 650; }
     .kv { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-top: 1px solid var(--line); font-size: 14px; }
     .block .kv:first-of-type { border-top: 0; padding-top: 0; }
@@ -844,6 +866,11 @@
   <section class="block" id="btc-sr"></section>
   <h2>其他币种</h2>
   <section class="list" id="others"></section>
+  <h2>原油与美元指数</h2>
+  <section class="macro-grid" id="macro-quotes" aria-label="原油与美元指数">
+    <p class="macro-note" style="grid-column:1/-1">正在加载原油与美元指数…</p>
+  </section>
+  <p class="macro-note" id="macro-note"></p>
   <h2>比特币技术</h2>
   <section class="block" id="btc-tech"></section>
   <h2>以太坊技术</h2>
@@ -5593,8 +5620,152 @@
     }
   }
 
+  // 原油与美元指数：价格与当日涨跌优先取 CNBC 实时报价（允许跨域），失败时回退到随页面发布的 macro-quotes.json 快照；
+  // 7 日、30 日用快照日线收盘计算：当前价相对 7 / 30 个交易日前收盘的涨跌。
+  const MACRO_QUOTE_URL = "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=@CL.1%7C@LCO.1%7C.DXY&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json&events=1";
+  const MACRO_MONTHS = { Jan: 1, Feb: 2, Mar: 3, Apr: 4, May: 5, Jun: 6, Jul: 7, Aug: 8, Sep: 9, Oct: 10, Nov: 11, Dec: 12 };
+  const macroState = { snapshot: null, snapshotError: "", live: null, liveFetchedAt: null, liveError: "" };
+  function macroNum(v) {
+    if (v == null) return null;
+    const n = parseFloat(String(v).replace(/[,%]/g, ""));
+    return Number.isFinite(n) ? n : null;
+  }
+  function macroTimeHK(iso) {
+    if (!iso) return "";
+    const m = String(iso).match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2}):(\d{2})(?:\.\d+)?([+-]\d{2}):?(\d{2})$/);
+    let d;
+    if (m) d = new Date(`${m[1]}-${m[2]}-${m[3]}T${m[4]}:${m[5]}:${m[6]}${m[7]}:${m[8]}`);
+    else d = new Date(iso);
+    if (Number.isNaN(d.getTime())) return "";
+    return d.toLocaleString("zh-CN", { timeZone: "Asia/Hong_Kong", month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit", hour12: false }) + " HKT";
+  }
+  function macroQuoteDate(iso) {
+    const m = String(iso || "").match(/^(\d{4}-\d{2}-\d{2})/);
+    return m ? m[1] : null;
+  }
+  function macroContractLabel(sourceName) {
+    const m = String(sourceName || "").match(/\(([A-Za-z]{3})'(\d{2})\)/);
+    if (!m || !MACRO_MONTHS[m[1]]) return "近月期货";
+    return `近月期货 · 20${m[2]}年${MACRO_MONTHS[m[1]]}月合约`;
+  }
+  function macroPrice(x, dec) {
+    if (x == null) return "—";
+    return x.toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  // 取报价所属交易日之前的日线；7 / 30 个交易日前即其中倒数第 7 / 30 根。
+  function macroRefClose(daily, quoteDate, n) {
+    if (!Array.isArray(daily) || !quoteDate) return null;
+    const prior = daily.filter((row) => Array.isArray(row) && row[0] < quoteDate && Number.isFinite(+row[1]));
+    if (prior.length < n) return null;
+    const row = prior[prior.length - n];
+    return { date: row[0], close: +row[1] };
+  }
+  async function loadMacroSnapshot() {
+    try {
+      const payload = await fetchJson("./macro-quotes.json");
+      macroState.snapshot = payload;
+      macroState.snapshotError = "";
+    } catch (e) {
+      macroState.snapshotError = "快照加载失败";
+      console.warn(e);
+    }
+    renderMacro();
+  }
+  async function refreshMacroQuotes() {
+    try {
+      const ctrl = typeof AbortController === "function" ? new AbortController() : null;
+      const timer = ctrl ? setTimeout(() => ctrl.abort(), 12000) : 0;
+      let payload;
+      try {
+        const res = await fetch(MACRO_QUOTE_URL, ctrl ? { cache: "no-store", signal: ctrl.signal } : { cache: "no-store" });
+        if (!res.ok) throw new Error("CNBC " + res.status);
+        payload = await res.json();
+      } finally { if (timer) clearTimeout(timer); }
+      const rows = payload && payload.FormattedQuoteResult && payload.FormattedQuoteResult.FormattedQuote;
+      if (!Array.isArray(rows)) throw new Error("CNBC 返回格式异常");
+      const live = {};
+      rows.forEach((row) => {
+        if (!row || row.code !== 0 && row.code !== "0") return;
+        const last = macroNum(row.last);
+        if (last == null) return;
+        live[row.symbol] = {
+          last,
+          change_pct: macroNum(row.change_pct),
+          previous_day_closing: macroNum(row.previous_day_closing),
+          last_time: row.last_time || "",
+          name: row.name || "",
+        };
+      });
+      if (!Object.keys(live).length) throw new Error("CNBC 无有效报价");
+      macroState.live = live;
+      macroState.liveFetchedAt = Date.now();
+      macroState.liveError = "";
+    } catch (e) {
+      macroState.liveError = "实时报价获取失败";
+      console.warn(e);
+    }
+    renderMacro();
+  }
+  function renderMacro() {
+    const box = $("macro-quotes");
+    const note = $("macro-note");
+    if (!box) return;
+    const snap = macroState.snapshot;
+    const items = snap && Array.isArray(snap.items) ? snap.items : [];
+    if (!items.length) {
+      if (macroState.snapshotError) {
+        box.innerHTML = `<p class="macro-note" style="grid-column:1/-1">原油与美元指数数据暂不可用。</p>`;
+      }
+      return;
+    }
+    let anyLive = false, anyFallback = false, histAsOf = null;
+    box.innerHTML = items.map((it) => {
+      const live = macroState.live && macroState.live[it.quote_symbol];
+      const useLive = !!(live && live.last != null);
+      if (useLive) anyLive = true; else anyFallback = true;
+      const price = useLive ? live.last : macroNum(it.last);
+      let d1 = useLive ? live.change_pct : macroNum(it.change_pct);
+      const prevClose = useLive && live.previous_day_closing != null ? live.previous_day_closing : macroNum(it.previous_day_closing);
+      if (d1 == null && price != null && prevClose) d1 = pct(price, prevClose);
+      const qTime = useLive ? live.last_time : it.last_time;
+      const qDate = macroQuoteDate(qTime);
+      const r7 = macroRefClose(it.daily, qDate, 7);
+      const r30 = macroRefClose(it.daily, qDate, 30);
+      const d7 = r7 ? pct(price, r7.close) : null;
+      const d30 = r30 ? pct(price, r30.close) : null;
+      const lastDaily = Array.isArray(it.daily) && it.daily.length ? it.daily[it.daily.length - 1][0] : null;
+      if (lastDaily && (!histAsOf || lastDaily < histAsOf)) histAsOf = lastDaily;
+      const srcName = useLive && live.name ? live.name : it.source_name;
+      const sub = it.id === "dxy" ? "ICE 美元指数" : macroContractLabel(srcName);
+      const dec = it.decimals || 2;
+      const t = macroTimeHK(qTime);
+      const refs = [r7 ? `7日前 ${r7.date} 收盘 ${macroPrice(r7.close, dec)}` : "", r30 ? `30日前 ${r30.date} 收盘 ${macroPrice(r30.close, dec)}` : ""].filter(Boolean).join("；");
+      return `<article class="macro-card" data-macro="${escapeHtml(it.id)}" title="${escapeHtml(refs)}">
+        <div class="sym">${escapeHtml(it.name_cn)}</div>
+        <div class="macro-sub">${escapeHtml(sub)}</div>
+        <div class="macro-price">${macroPrice(price, dec)}</div>
+        <div class="macro-pcts">
+          <span class="pct ${pctClass(d1)}"><span class="lbl">1日</span><span>${fmtPct(d1)}</span></span>
+          <span class="pct ${pctClass(d7)}"><span class="lbl">7日</span><span>${fmtPct(d7)}</span></span>
+          <span class="pct ${pctClass(d30)}"><span class="lbl">30日</span><span>${fmtPct(d30)}</span></span>
+        </div>
+        <div class="macro-time">${useLive ? "" : "快照 "}${escapeHtml(t)}</div>
+      </article>`;
+    }).join("");
+    const notes = [];
+    if (anyLive && !anyFallback) notes.push("价格与 1 日涨跌来自 CNBC 报价，随页面定时更新。原油期货报价约延迟 10 分钟。");
+    else if (anyLive && anyFallback) notes.push("部分价格来自 CNBC 报价，其余为随页面发布的快照（卡片标注「快照」及数据时间）。原油期货报价约延迟 10 分钟。");
+    else notes.push("CNBC 报价暂不可用，价格与 1 日涨跌为随页面发布的快照，卡片标注数据时间。");
+    notes.push("原油为近月期货价格，单位美元/桶。");
+    notes.push(`7 日、30 日为当前价相对 7、30 个交易日前收盘的涨跌，基于快照日线${histAsOf ? "，日线截至 " + histAsOf : ""}。`);
+    notes.push("仅供参考，不构成投资建议。");
+    if (note) note.textContent = notes.join("");
+  }
+
   async function initialLoad() {
     loadUsStocks().then(paintAndReview).catch((e) => console.warn(e));
+    loadMacroSnapshot().catch((e) => console.warn(e));
+    refreshMacroQuotes().catch((e) => console.warn(e));
     loadMvrv().then(paintAndReview).catch((e) => console.warn(e));
     loadXFeed().then(paint).catch((e) => console.warn(e));
     state.sanzuanLoading = true;
@@ -5652,6 +5823,7 @@
     setInterval(() => { refreshFunding().then(paintAndReview).catch(() => {}); }, 60000);
     setInterval(() => { refreshOpenInterest().then(paint).catch(() => {}); }, 60000);
     setInterval(() => { refreshFng().then(paintAndReview).catch(() => {}); }, 180000);
+    setInterval(() => { refreshMacroQuotes().catch(() => {}); }, 60000);
     setInterval(() => {
       if (!state.live) refreshTickers().then(paint).catch(() => {});
     }, 3000);
@@ -7757,6 +7929,7 @@
       bust("./us-stocks.json"),
       bust("./mvrv-zscore.json"),
       bust("./x-feed.json"),
+      bust("./macro-quotes.json"),
     ]).finally(go);
   }
   const pageRefreshBtn = $("page-refresh");
