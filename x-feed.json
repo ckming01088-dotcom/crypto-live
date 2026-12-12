@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-12T10:02:53+08:00",
+  "asOf": "2026-12-12T11:07:55+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,20 @@
   ],
   "posts": [
     {
+      "id": "2131583150673322473",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Boring Company adds two more stations in Vegas! https://t.co/KFtIoNlxTi",
+      "createdAt": "2026-12-12T02:53:20.000Z",
+      "url": "https://x.com/elonmusk/status/2131583150673322473",
+      "kind": "quote",
+      "likes": 1791,
+      "reposts": 202,
+      "textZh": "Boring Company 在拉斯维加斯又新增了两座车站！ https://t.co/KFtIoNlxTi"
+    },
+    {
       "id": "2131564147037114842",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -168,20 +182,6 @@
       "likes": 11751,
       "reposts": 893,
       "textZh": "有史以来最好的游戏之一 https://t.co/9oGx7k66X6"
-    },
-    {
-      "id": "2131416110457389448",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Grok Build https://t.co/NG7htmsuIY",
-      "createdAt": "2026-12-11T15:49:35.000Z",
-      "url": "https://x.com/elonmusk/status/2131416110457389448",
-      "kind": "quote",
-      "likes": 6298,
-      "reposts": 707,
-      "textZh": "Grok Build https://t.co/NG7htmsuIY"
     },
     {
       "id": "2131282627336511760",
