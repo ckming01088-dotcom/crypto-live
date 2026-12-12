@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-12T09:08:06+08:00",
+  "asOf": "2026-12-12T10:02:53+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,20 @@
   ],
   "posts": [
     {
+      "id": "2131564147037114842",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Starlink Mini 2 gives you incredible Internet anywhere, powered by its built-in battery! https://t.co/LsBVmL9nMt",
+      "createdAt": "2026-12-12T01:37:49.000Z",
+      "url": "https://x.com/elonmusk/status/2131564147037114842",
+      "kind": "quote",
+      "likes": 2456,
+      "reposts": 309,
+      "textZh": "Starlink Mini 2 让你在任何地方都能获得出色的互联网，由内置电池供电！ https://t.co/LsBVmL9nMt"
+    },
+    {
       "id": "2131494613324120068",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -168,20 +182,6 @@
       "likes": 6298,
       "reposts": 707,
       "textZh": "Grok Build https://t.co/NG7htmsuIY"
-    },
-    {
-      "id": "2131301200020848782",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Tesla has superhuman vision https://t.co/KLRvmghfo0",
-      "createdAt": "2026-12-11T08:12:58.000Z",
-      "url": "https://x.com/elonmusk/status/2131301200020848782",
-      "kind": "quote",
-      "likes": 3299,
-      "reposts": 436,
-      "textZh": "特斯拉拥有超人的视觉 https://t.co/KLRvmghfo0"
     },
     {
       "id": "2131282627336511760",
@@ -296,6 +296,34 @@
       "textZh": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement…"
     },
     {
+      "id": "2131563119998861635",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": ".@BitTorrent is the new Hugging Face of AI https://t.co/Rw0F7x9nrP",
+      "createdAt": "2026-12-12T01:33:44.000Z",
+      "url": "https://x.com/justinsuntron/status/2131563119998861635",
+      "kind": "quote",
+      "likes": 46,
+      "reposts": 9,
+      "textZh": ".@BitTorrent 是 AI 领域新的 Hugging Face https://t.co/Rw0F7x9nrP"
+    },
+    {
+      "id": "2131560662111539612",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "love from @BitTorrent https://t.co/RUwUhmHSs0",
+      "createdAt": "2026-12-12T01:23:58.000Z",
+      "url": "https://x.com/justinsuntron/status/2131560662111539612",
+      "kind": "quote",
+      "likes": 49,
+      "reposts": 5,
+      "textZh": "来自 @BitTorrent 的爱 https://t.co/RUwUhmHSs0"
+    },
+    {
       "id": "2131305489514549420",
       "name": "H.E. Justin Sun 👨‍🚀 🌞",
       "zh": "孙宇晨",
@@ -364,34 +392,6 @@
       "likes": 95,
       "reposts": 9,
       "textZh": "从2018年坚持在全球做公益与慈善已经有八年时间了。 https://t.co/jz6Q8IpyEA"
-    },
-    {
-      "id": "2130946873343324448",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "Stablecoins on TRON. 🔻 https://t.co/R9IUaPvhjz",
-      "createdAt": "2026-12-10T08:45:00.000Z",
-      "url": "https://x.com/justinsuntron/status/2130946873343324448",
-      "kind": "quote",
-      "likes": 57,
-      "reposts": 5,
-      "textZh": "TRON 上的稳定币。🔻 https://t.co/R9IUaPvhjz"
-    },
-    {
-      "id": "2130881588183580982",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "419 million accounts. 🔻 https://t.co/5TvQhRYXAz",
-      "createdAt": "2026-12-10T04:25:35.000Z",
-      "url": "https://x.com/justinsuntron/status/2130881588183580982",
-      "kind": "quote",
-      "likes": 65,
-      "reposts": 8,
-      "textZh": "4.19 亿个账户。🔻 https://t.co/5TvQhRYXAz"
     },
     {
       "id": "2131387588422291860",
