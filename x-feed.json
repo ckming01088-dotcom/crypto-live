@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-13T11:06:50+08:00",
+  "asOf": "2026-12-13T13:01:06+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -184,6 +184,20 @@
       "textZh": "是的 https://t.co/wK2T4NxbSk"
     },
     {
+      "id": "2131973487019589902",
+      "name": "CZ 🔶 BNB",
+      "zh": "赵长鹏",
+      "username": "cz_binance",
+      "accountId": "cz_binance",
+      "text": "BNB Chain's moving to post-quantum. \n\nBaby steps, demo is ready, testnet soon. It's gonna be a working Xmas... 🤣 https://t.co/SNDPz4eWdJ",
+      "createdAt": "2026-12-13T04:44:24.000Z",
+      "url": "https://x.com/cz_binance/status/2131973487019589902",
+      "kind": "quote",
+      "likes": 390,
+      "reposts": 44,
+      "textZh": "BNB Chain 正在转向后量子。\n\n一步一步来，演示已经就绪，测试网很快推出。这个圣诞节要忙起来了…… 🤣 https://t.co/SNDPz4eWdJ"
+    },
+    {
       "id": "2131745293591040186",
       "name": "CZ 🔶 BNB",
       "zh": "赵长鹏",
@@ -266,20 +280,6 @@
       "likes": 317,
       "reposts": 43,
       "textZh": "去中心化，但团结一致。 https://t.co/IXu23JKq3F"
-    },
-    {
-      "id": "2131248450809528627",
-      "name": "CZ 🔶 BNB",
-      "zh": "赵长鹏",
-      "username": "cz_binance",
-      "accountId": "cz_binance",
-      "text": "2,500,000 kids study with @GiggleAcademy.\n\nFree education. No ads, No premium features. No charges. Accessible to all. https://t.co/1agNG7MMKf",
-      "createdAt": "2026-12-11T04:43:22.000Z",
-      "url": "https://x.com/cz_binance/status/2131248450809528627",
-      "kind": "quote",
-      "likes": 320,
-      "reposts": 44,
-      "textZh": "250 万名孩子在 @GiggleAcademy 学习。\n\n免费教育。没有广告，没有高级功能。不收费。所有人都能使用。 https://t.co/1agNG7MMKf"
     },
     {
       "id": "2117719664008851609",
