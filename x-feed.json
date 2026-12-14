@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-14T18:08:21+08:00",
+  "asOf": "2026-12-14T19:04:24+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -184,6 +184,34 @@
       "textZh": "壮丽的量级 https://t.co/SS6MGqpjzm"
     },
     {
+      "id": "2132418915561283850",
+      "name": "CZ 🔶 BNB",
+      "zh": "赵长鹏",
+      "username": "cz_binance",
+      "accountId": "cz_binance",
+      "text": "We were suppose to cure cancer and explore the galaxy...",
+      "createdAt": "2026-12-14T10:14:22.000Z",
+      "url": "https://x.com/cz_binance/status/2132418915561283850",
+      "kind": "original",
+      "likes": 2052,
+      "reposts": 158,
+      "textZh": "我们本该治愈癌症、探索银河……"
+    },
+    {
+      "id": "2132417765940314564",
+      "name": "CZ 🔶 BNB",
+      "zh": "赵长鹏",
+      "username": "cz_binance",
+      "accountId": "cz_binance",
+      "text": "That feeling... https://t.co/ds1HDFqP5U https://t.co/eYjOwqKXBW",
+      "createdAt": "2026-12-14T10:09:48.000Z",
+      "url": "https://x.com/cz_binance/status/2132417765940314564",
+      "kind": "quote",
+      "likes": 1709,
+      "reposts": 141,
+      "textZh": "那种感觉…… https://t.co/ds1HDFqP5U https://t.co/eYjOwqKXBW"
+    },
+    {
       "id": "2131973487019589902",
       "name": "CZ 🔶 BNB",
       "zh": "赵长鹏",
@@ -252,34 +280,6 @@
       "likes": 575,
       "reposts": 40,
       "textZh": "看到有几处提到 Ray Youssef 的推文，被引用的那条帖 👇 概括了这件事。再补充几点：\n\n我从未承诺向 Ray Youssef 的慈善机构捐款，我也不记得他把团队借给我。\n\nRay 和我讨论过对 Paxful（非洲的一个点对点平台）的可能投资或收购。我们在估值上差距太大，所以放弃了。币安后来推出了自己的点对点服务，并在非洲和全球迅速增长。此后 Ray 多次发帖攻击。\n\n另外，Ray 在 2023 年与联合创始人发生纠纷后离开了 Paxful。2026 年 2 月，在 Paxful 认罪并被判 400 万美元罚款后，联邦检察官起诉了 Ray。Ray 称这些指控是“捏造的”，并表示会抗争。\nhttps://t.co/GiGzhJ5amF\n\n回到我们这边，币安慈善基金会（BCF）在 2018–2020 年前后独立出资并建成了非洲 100 多所学校。\n\n还有正事要做，比如研究区块链的后量子密码准备情况。🙏"
-    },
-    {
-      "id": "2131703291218415725",
-      "name": "CZ 🔶 BNB",
-      "zh": "赵长鹏",
-      "username": "cz_binance",
-      "accountId": "cz_binance",
-      "text": "If you use Ledger, update your firmware and apps. https://t.co/ISW8pWruAJ",
-      "createdAt": "2026-12-12T10:50:44.000Z",
-      "url": "https://x.com/cz_binance/status/2131703291218415725",
-      "kind": "quote",
-      "likes": 472,
-      "reposts": 51,
-      "textZh": "如果你使用 Ledger，请更新你的固件和应用程序。 https://t.co/ISW8pWruAJ"
-    },
-    {
-      "id": "2131282627336511760",
-      "name": "CZ 🔶 BNB",
-      "zh": "赵长鹏",
-      "username": "cz_binance",
-      "accountId": "cz_binance",
-      "text": "Decentralized but united. https://t.co/IXu23JKq3F",
-      "createdAt": "2026-12-11T06:59:10.000Z",
-      "url": "https://x.com/cz_binance/status/2131282627336511760",
-      "kind": "quote",
-      "likes": 317,
-      "reposts": 43,
-      "textZh": "去中心化，但团结一致。 https://t.co/IXu23JKq3F"
     },
     {
       "id": "2117719664008851609",
