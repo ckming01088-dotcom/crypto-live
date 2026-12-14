@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-14T10:03:49+08:00",
+  "asOf": "2026-12-14T12:06:56+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,34 @@
   ],
   "posts": [
     {
+      "id": "2132323382628884840",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Simulations all the way down until you reach the 1 bit universe https://t.co/8oM35XXEME",
+      "createdAt": "2026-12-14T03:54:45.000Z",
+      "url": "https://x.com/elonmusk/status/2132323382628884840",
+      "kind": "quote",
+      "likes": 1107,
+      "reposts": 154,
+      "textZh": "模拟一层套一层，直到抵达 1 bit 宇宙 https://t.co/8oM35XXEME"
+    },
+    {
+      "id": "2132311336210035130",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Access your Grok Bots from your Tesla! https://t.co/fwIZw3oAEx",
+      "createdAt": "2026-12-14T03:06:53.000Z",
+      "url": "https://x.com/elonmusk/status/2132311336210035130",
+      "kind": "quote",
+      "likes": 2937,
+      "reposts": 332,
+      "textZh": "在你的 Tesla 上使用你的 Grok Bots！ https://t.co/fwIZw3oAEx"
+    },
+    {
       "id": "2132279060260642980",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -154,34 +182,6 @@
       "likes": 3408,
       "reposts": 329,
       "textZh": "💯😂 https://t.co/hBdK9hAMpC"
-    },
-    {
-      "id": "2132265538122297585",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Starship’s Super Heavy booster has arrived at the Cape https://t.co/YjAPAVlHn4",
-      "createdAt": "2026-12-14T00:04:54.000Z",
-      "url": "https://x.com/elonmusk/status/2132265538122297585",
-      "kind": "quote",
-      "likes": 7779,
-      "reposts": 774,
-      "textZh": "Starship 的 Super Heavy 助推器已抵达卡纳维拉尔角 https://t.co/YjAPAVlHn4"
-    },
-    {
-      "id": "2132225010202738769",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Humans love mining https://t.co/RB01pMb7Tj",
-      "createdAt": "2026-12-13T21:23:51.000Z",
-      "url": "https://x.com/elonmusk/status/2132225010202738769",
-      "kind": "quote",
-      "likes": 6087,
-      "reposts": 528,
-      "textZh": "人类热爱挖矿 https://t.co/RB01pMb7Tj"
     },
     {
       "id": "2131973487019589902",
