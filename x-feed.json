@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-14T13:02:30+08:00",
+  "asOf": "2026-12-14T15:03:55+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,34 @@
   ],
   "posts": [
     {
+      "id": "2132360079894528453",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "We are in the Singularity https://t.co/LGeO6Kc7RB",
+      "createdAt": "2026-12-14T06:20:35.000Z",
+      "url": "https://x.com/elonmusk/status/2132360079894528453",
+      "kind": "quote",
+      "likes": 4145,
+      "reposts": 624,
+      "textZh": "我们正处于奇点之中 https://t.co/LGeO6Kc7RB"
+    },
+    {
+      "id": "2132359523713376745",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Tesla Christmas/Holiday Update https://t.co/aqDtExIyKp",
+      "createdAt": "2026-12-14T06:18:22.000Z",
+      "url": "https://x.com/elonmusk/status/2132359523713376745",
+      "kind": "quote",
+      "likes": 1844,
+      "reposts": 250,
+      "textZh": "Tesla 圣诞/节日更新 https://t.co/aqDtExIyKp"
+    },
+    {
       "id": "2132333253755609523",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -154,34 +182,6 @@
       "likes": 11046,
       "reposts": 938,
       "textZh": "壮丽的量级 https://t.co/SS6MGqpjzm"
-    },
-    {
-      "id": "2132275169418952805",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Cyber Miami https://t.co/7hcTNhn8mK",
-      "createdAt": "2026-12-14T00:43:10.000Z",
-      "url": "https://x.com/elonmusk/status/2132275169418952805",
-      "kind": "quote",
-      "likes": 5510,
-      "reposts": 495,
-      "textZh": "赛博迈阿密 https://t.co/7hcTNhn8mK"
-    },
-    {
-      "id": "2132270276008153198",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Well said! https://t.co/s63OoZ3imj",
-      "createdAt": "2026-12-14T00:23:44.000Z",
-      "url": "https://x.com/elonmusk/status/2132270276008153198",
-      "kind": "quote",
-      "likes": 12991,
-      "reposts": 1430,
-      "textZh": "说得好！ https://t.co/s63OoZ3imj"
     },
     {
       "id": "2131973487019589902",
