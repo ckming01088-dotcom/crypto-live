@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-14T21:07:00+08:00",
+  "asOf": "2026-12-15T08:09:00+08:00",
   "disclaimer": "1 至 10 级观察读数，10 为最高。由公开市场与宏观序列加权得出，不是买卖建议，也不确认金融危机已经发生。",
   "level": 4,
   "levelMax": 10,
-  "scoreRaw": 4.3008,
+  "scoreRaw": 4.4277,
   "formula": "各分项先按给定折点线性插值得到 0–10 分（超出两端的先外推再裁剪到 0–10；股指/科技回撤在 0% 时为 1 分；10 年实际利率为负时为 1 分；美元指数为 0.4×水平分 + 0.6×近 3 个月/60 个交易日涨跌分；联邦基金与实际利率为 0.5×政策分 + 0.5×10 年实际利率分，政策分为 0.5×当前有效利率分 + 0.5×12 个月变动分；科技与 AI 回撤为 0.6×最大回撤分 + 0.4×相对标普宽度分；收益率曲线若近 12 个月最低值低于 -0.30 且最新值已回到 0 以上，则记 7 分，否则按最新利差插值）。总分为现存分项按权重加权平均，缺项剔除并重标定权重；level = clamp(round(scoreRaw), 1, 10)。",
   "weights": {
     "hyoas": 0.18,
@@ -20,16 +20,16 @@
     {
       "id": "dxy",
       "name": "美元指数",
-      "value": 105.76,
+      "value": 105.93,
       "unit": "点",
       "asOf": "2026-12-14",
-      "score": 7.13,
+      "score": 7.23,
       "weight": 0.1,
       "sourceName": "Yahoo Finance DX-Y.NYB ICE 美元指数，近 3 个月按 60 个交易日涨跌",
       "sourceUrl": "https://finance.yahoo.com/quote/DX-Y.NYB",
-      "valueText": "105.76",
-      "sub": "60 个交易日 +5.5%",
-      "change60d": 5.53,
+      "valueText": "105.93",
+      "sub": "60 个交易日 +5.7%",
+      "change60d": 5.7,
       "change60dFrom": "2026-09-18"
     },
     {
@@ -37,13 +37,13 @@
       "name": "联邦基金与实际利率",
       "value": 4.14,
       "unit": "%",
-      "asOf": "2026-12-11",
-      "score": 6.24,
+      "asOf": "2026-12-14",
+      "score": 6.35,
       "weight": 0.08,
       "sourceName": "纽约联储有效联邦基金利率（EFFR）；美国财政部 10 年期 TIPS 实际收益率",
       "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/effr",
       "valueText": "4.14%",
-      "sub": "10 年实际利率 2.79%",
+      "sub": "10 年实际利率 2.78%",
       "parts": [
         {
           "id": "fed_effr",
@@ -51,19 +51,19 @@
           "value": 4.14,
           "unit": "%",
           "valueText": "4.14%",
-          "asOf": "2026-12-10",
+          "asOf": "2026-12-11",
           "sourceName": "纽约联储有效联邦基金利率（EFFR）",
           "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/effr",
-          "change12m": 0.25,
-          "change12mFrom": "2025-12-10"
+          "change12m": 0.5,
+          "change12mFrom": "2025-12-11"
         },
         {
           "id": "real10y",
           "name": "10年实际利率",
-          "value": 2.79,
+          "value": 2.78,
           "unit": "%",
-          "valueText": "2.79%",
-          "asOf": "2026-12-11",
+          "valueText": "2.78%",
+          "asOf": "2026-12-14",
           "sourceName": "美国财政部 10 年期 TIPS 实际收益率",
           "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026"
         }
@@ -72,14 +72,14 @@
     {
       "id": "hyoas",
       "name": "高收益债利差",
-      "value": 376.0,
+      "value": 380.0,
       "unit": "基点",
-      "asOf": "2026-12-10",
-      "score": 2.52,
+      "asOf": "2026-12-11",
+      "score": 2.6,
       "weight": 0.18,
       "sourceName": "FRED ICE BofA 美国高收益债 OAS（BAMLH0A0HYM2）",
       "sourceUrl": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "valueText": "376.0 基点"
+      "valueText": "380.0 基点"
     },
     {
       "id": "nfci",
@@ -96,21 +96,21 @@
     {
       "id": "vix",
       "name": "波动率 VIX",
-      "value": 23.59,
+      "value": 24.61,
       "unit": "点",
       "asOf": "2026-12-14",
-      "score": 5.44,
+      "score": 5.84,
       "weight": 0.14,
       "sourceName": "Yahoo Finance ^VIX",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EVIX",
-      "valueText": "23.59"
+      "valueText": "24.61"
     },
     {
       "id": "curve",
       "name": "收益率曲线",
       "value": 0.14,
       "unit": "百分点",
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-14",
       "score": 3.65,
       "weight": 0.04,
       "sourceName": "美国财政部每日国债收益率曲线（10 年减 2 年）",
@@ -135,29 +135,29 @@
     {
       "id": "equity_dd",
       "name": "股指回撤",
-      "value": 16.1,
+      "value": 17.25,
       "unit": "%",
-      "asOf": "2026-12-11",
-      "score": 6.22,
+      "asOf": "2026-12-14",
+      "score": 6.45,
       "weight": 0.12,
       "sourceName": "Yahoo Finance ^NDX 与对照指数的 52 周高点回撤，取较大者",
       "sourceUrl": "https://finance.yahoo.com/quote/%5ENDX",
-      "valueText": "16.1%",
-      "sub": "纳指100 16.1%，标普500 9.9%"
+      "valueText": "17.2%",
+      "sub": "纳指100 17.2%，标普500 11.0%"
     },
     {
       "id": "ai_tech",
       "name": "科技与AI回撤",
-      "value": 47.6,
+      "value": 49.2,
       "unit": "%",
-      "asOf": "2026-12-11",
-      "score": 8.43,
+      "asOf": "2026-12-14",
+      "score": 8.55,
       "weight": 0.08,
       "sourceName": "Yahoo NVDA / SMH / QQQ（或 ^NDX）52 周回撤取最大，并与标普500回撤相比",
       "sourceUrl": "https://finance.yahoo.com/quote/NVDA",
-      "valueText": "47.6%",
-      "sub": "NVDA；QQQ相对标普 +6.1 个百分点",
-      "breadth": 6.11,
+      "valueText": "49.2%",
+      "sub": "NVDA；QQQ相对标普 +6.2 个百分点",
+      "breadth": 6.22,
       "worstTicker": "NVDA"
     }
   ]
