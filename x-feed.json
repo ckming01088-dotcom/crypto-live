@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-15T14:04:30+08:00",
+  "asOf": "2026-12-15T15:08:59+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,20 @@
   ],
   "posts": [
     {
+      "id": "2132729718835425443",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Make and manage apps with Grok @Bot https://t.co/qsUL7YQaLt",
+      "createdAt": "2026-12-15T06:49:23.000Z",
+      "url": "https://x.com/elonmusk/status/2132729718835425443",
+      "kind": "quote",
+      "likes": 1146,
+      "reposts": 122,
+      "textZh": "用 Grok @Bot 制作和管理应用 https://t.co/qsUL7YQaLt"
+    },
+    {
       "id": "2132716968897634747",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -168,20 +182,6 @@
       "likes": 9539,
       "reposts": 680,
       "textZh": "有意思 https://t.co/R7CZi2umLQ"
-    },
-    {
-      "id": "2132503881372356832",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "This is why SpaceX had to rescue the astronauts https://t.co/D6uZTEcM0v",
-      "createdAt": "2026-12-14T15:51:59.000Z",
-      "url": "https://x.com/elonmusk/status/2132503881372356832",
-      "kind": "quote",
-      "likes": 30232,
-      "reposts": 4023,
-      "textZh": "这就是 SpaceX 不得不去营救那些宇航员的原因 https://t.co/D6uZTEcM0v"
     },
     {
       "id": "2132418915561283850",
@@ -296,6 +296,34 @@
       "textZh": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement…"
     },
     {
+      "id": "2132724684345205133",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "📢 DeepSeek-V4.1-Flash-1214 Is Now Live on https://t.co/Id9VsXTy4C https://t.co/gXwef7tvw7",
+      "createdAt": "2026-12-15T06:29:23.000Z",
+      "url": "https://x.com/justinsuntron/status/2132724684345205133",
+      "kind": "quote",
+      "likes": 41,
+      "reposts": 3,
+      "textZh": "📢 DeepSeek-V4.1-Flash-1214 现已上线 https://t.co/Id9VsXTy4C https://t.co/gXwef7tvw7"
+    },
+    {
+      "id": "2132724220883021841",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "DeepSeek 也来了 https://t.co/cWSDKM5ta2",
+      "createdAt": "2026-12-15T06:27:33.000Z",
+      "url": "https://x.com/justinsuntron/status/2132724220883021841",
+      "kind": "quote",
+      "likes": 54,
+      "reposts": 3,
+      "textZh": "DeepSeek 也来了 https://t.co/cWSDKM5ta2"
+    },
+    {
       "id": "2132702681211048275",
       "name": "H.E. Justin Sun 👨‍🚀 🌞",
       "zh": "孙宇晨",
@@ -364,34 +392,6 @@
       "likes": 81,
       "reposts": 12,
       "textZh": "AI 协助。由委员会决定。#JustinSunPrize https://t.co/wXxDx5GuQT"
-    },
-    {
-      "id": "2131935989064978834",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "今晚，我的团队与各地民众一同来到 Fort Hamilton Parkway 地铁站，向 Jacky Liang 致敬，缅怀他。\n\nJacky 是一个勤劳的厨师，是一个孝顺的儿子，也是一个慈爱的父亲。他有深爱他的家人，也有本该继续走下去的人生与光明的未来。\n\n他本该平安回家。\n\n现场每一份真挚的悼念、每一次彼此守望，都深深触动了我们。在悲痛中，我们更应携手站在一起，彼此关怀，也在不公发生时勇敢发声。\n\n此刻，我们牵挂着 Jacky 的家人、亲友，以及所有为他悲伤的人。\n\n愿 Jacky 被世人铭记。愿他的故事提醒我们以更多善意、理解与团结相待，让这份温暖穿过悲伤，继续传递下去。\n\n#JusticeForJacky #JackyLiangDay",
-      "createdAt": "2026-12-13T02:15:23.000Z",
-      "url": "https://x.com/justinsuntron/status/2131935989064978834",
-      "kind": "original",
-      "likes": 6014,
-      "reposts": 290,
-      "textZh": "今晚，我的团队与各地民众一同来到 Fort Hamilton Parkway 地铁站，向 Jacky Liang 致敬，缅怀他。\n\nJacky 是一个勤劳的厨师，是一个孝顺的儿子，也是一个慈爱的父亲。他有深爱他的家人，也有本该继续走下去的人生与光明的未来。\n\n他本该平安回家。\n\n现场每一份真挚的悼念、每一次彼此守望，都深深触动了我们。在悲痛中，我们更应携手站在一起，彼此关怀，也在不公发生时勇敢发声。\n\n此刻，我们牵挂着 Jacky 的家人、亲友，以及所有为他悲伤的人。\n\n愿 Jacky 被世人铭记。愿他的故事提醒我们以更多善意、理解与团结相待，让这份温暖穿过悲伤，继续传递下去。\n\n#JusticeForJacky #JackyLiangDay"
-    },
-    {
-      "id": "2131935921562132673",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "Tonight, my team joined the community at Fort Hamilton Parkway station to honor and remember Jacky Liang.\n\nJacky was a chef, a son, and a father. He had a family who loved him and a future ahead of him.\n\nHe deserved to make it home.\n\nWe were deeply moved by the compassion, and solidarity of everyone who came to pay their respects. As we mourn Jacky’s loss, may we stand together, care for one another, and find the courage to speak up in the face of injustice.\n\nOur thoughts are with Jacky’s family, his loved ones, and all those mourning his loss.\n\nMay his memory inspire us to meet one another with greater kindness, understanding, and unity.\n\n#JusticeForJacky #JackyLiangDay",
-      "createdAt": "2026-12-13T02:15:07.000Z",
-      "url": "https://x.com/justinsuntron/status/2131935921562132673",
-      "kind": "original",
-      "likes": 1031,
-      "reposts": 79,
-      "textZh": "今晚，我的团队与社区民众一同来到 Fort Hamilton Parkway 站，向 Jacky Liang 致敬并缅怀他。\n\nJacky 是一位厨师，是儿子，也是父亲。他有爱他的家人，前方还有未来。\n\n他本该平安回家。\n\n我们被前来悼念的每一个人的同情与团结深深打动。在我们哀悼 Jacky 的离去时，愿我们站在一起，彼此关怀，并在面对不公时勇敢发声。\n\n我们牵挂着 Jacky 的家人、亲友，以及所有哀悼他的人。\n\n愿他的记忆激励我们以更多善意、理解与团结彼此相待。\n\n#JusticeForJacky #JackyLiangDay"
     },
     {
       "id": "2132556639240888677",
