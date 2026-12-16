@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-16T17:06:16+08:00",
+  "asOf": "2026-12-16T18:02:52+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,34 @@
   ],
   "posts": [
     {
+      "id": "2133139671651864708",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "An injustice https://t.co/TDHPcEALfa",
+      "createdAt": "2026-12-16T09:58:24.000Z",
+      "url": "https://x.com/elonmusk/status/2133139671651864708",
+      "kind": "quote",
+      "likes": 601,
+      "reposts": 95,
+      "textZh": "一桩不公 https://t.co/TDHPcEALfa"
+    },
+    {
+      "id": "2133131124851524000",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Yeah https://t.co/sOXyyXX0Zc",
+      "createdAt": "2026-12-16T09:24:26.000Z",
+      "url": "https://x.com/elonmusk/status/2133131124851524000",
+      "kind": "quote",
+      "likes": 1439,
+      "reposts": 202,
+      "textZh": "是的 https://t.co/sOXyyXX0Zc"
+    },
+    {
       "id": "2132980224761688469",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -154,34 +182,6 @@
       "likes": 46800,
       "reposts": 5202,
       "textZh": "希望本周开始向美国的孩子们分发 @SpaceX 股票。\n\n请务必尽快为您的孩子报名！\n\nhttps://t.co/imnop8x2Mr"
-    },
-    {
-      "id": "2132945397379375451",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "The growth rate of solar electricity production in China means that will exceed coal in 3 or 4 years https://t.co/rE0xkda2Qr",
-      "createdAt": "2026-12-15T21:06:25.000Z",
-      "url": "https://x.com/elonmusk/status/2132945397379375451",
-      "kind": "quote",
-      "likes": 5161,
-      "reposts": 717,
-      "textZh": "中国太阳能发电量的增长速度意味着，它将在 3 到 4 年内超过煤炭 https://t.co/rE0xkda2Qr"
-    },
-    {
-      "id": "2132887295749722169",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "https://t.co/0eWNVhsVfC",
-      "createdAt": "2026-12-15T17:15:33.000Z",
-      "url": "https://x.com/elonmusk/status/2132887295749722169",
-      "kind": "original",
-      "likes": 73046,
-      "reposts": 6553,
-      "textZh": "https://t.co/0eWNVhsVfC"
     },
     {
       "id": "2132829398978216054",
@@ -296,6 +296,34 @@
       "textZh": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement…"
     },
     {
+      "id": "2133130684579643842",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "波场稳定币仍然呈现出高速增长态势 https://t.co/lHWMLHHAoO",
+      "createdAt": "2026-12-16T09:22:41.000Z",
+      "url": "https://x.com/justinsuntron/status/2133130684579643842",
+      "kind": "quote",
+      "likes": 53,
+      "reposts": 5,
+      "textZh": "波场稳定币仍然呈现出高速增长态势 https://t.co/lHWMLHHAoO"
+    },
+    {
+      "id": "2133128397807387117",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "BitTorrent powered with https://t.co/Id9VsXTy4C https://t.co/WYFUL5OmSd",
+      "createdAt": "2026-12-16T09:13:36.000Z",
+      "url": "https://x.com/justinsuntron/status/2133128397807387117",
+      "kind": "quote",
+      "likes": 40,
+      "reposts": 3,
+      "textZh": "BitTorrent 由 https://t.co/Id9VsXTy4C 提供支持 https://t.co/WYFUL5OmSd"
+    },
+    {
       "id": "2133121009536667677",
       "name": "H.E. Justin Sun 👨‍🚀 🌞",
       "zh": "孙宇晨",
@@ -364,34 +392,6 @@
       "likes": 34,
       "reposts": 1,
       "textZh": "1/ @ZachWitkoff 请阅读庭审记录。Donato 法官对 WLF 的披露表示：“你们两次违反了本地规则，而且已经造成了实质性后果。”还说：“这不只是一个小小的技术性错误。你们搞出了一大堆麻烦。”\n\n2/ “我们同意了”？法官对 WLF 的律师说：“你们不能就这样什么都不承担地走出这里……鉴于此事性质恶劣，这是不可能发生的。”然后说：“我会就此下令。”那是法院命令，不是出于客气。\n\n3/ “小事”？法院命令 WLF 一方赔偿我的团队“因你们而不该花的钱”，因为 WLF 及其律师没有“理解本地规则”，也没有“告知我们可能存在问题”。\n\n4/ 关于 WLF 律师签署的那份披露，法院说：“你们作出这一陈述时，并没有阅读或理解……本地规则 3-15……这是鲁莽的。”WLF 自己的律师也承认：“我们确实……搞砸得很厉害。”\n\n5/ 法院对我的案件是否进入私人仲裁表示怀疑之后六天，WLF 更改了披露。法院的原话是：“正如原告方同事所指出的，这个时间点很可疑。所以，在我告诉你们我对强制仲裁有严重怀疑之后仅仅六天，你们突然发来一封电子邮件……说：‘哦，看来我们这里没有管辖权。’”\n\n6/ “要被驳回了”？之所以如此，只是因为 WLF 更正后的披露暴露出其有阿联酋的外国成员，这使得案件必须在州法院而不是联邦法院提起。驳回将基于双方共同请求，且不影响再次起诉。我针对 WLF 的诉讼请求已经在加州州法院重新提起。这场较量还在继续。"
-    },
-    {
-      "id": "2133058577527108076",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "DeepSeek 最强模型全网最低价 https://t.co/3YpcMGnUGQ",
-      "createdAt": "2026-12-16T04:36:09.000Z",
-      "url": "https://x.com/justinsuntron/status/2133058577527108076",
-      "kind": "quote",
-      "likes": 34,
-      "reposts": 3,
-      "textZh": "DeepSeek 最强模型全网最低价 https://t.co/3YpcMGnUGQ"
-    },
-    {
-      "id": "2133031545439220097",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "Early USDT days. https://t.co/swrBpeBr6U",
-      "createdAt": "2026-12-16T02:48:44.000Z",
-      "url": "https://x.com/justinsuntron/status/2133031545439220097",
-      "kind": "quote",
-      "likes": 23,
-      "reposts": 3,
-      "textZh": "USDT 早期的日子。 https://t.co/swrBpeBr6U"
     },
     {
       "id": "2132908607687872788",
