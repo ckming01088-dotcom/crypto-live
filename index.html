@@ -65,8 +65,9 @@
       scrollbar-width: none;
     }
     .main-tabs::-webkit-scrollbar { display: none; }
+    .main-tabs.tf-tabs { flex-wrap: nowrap; }
     .main-tabs .tf-tab {
-      flex: 1 1 0; min-width: 0; font-size: 13px; padding: 7px 4px; white-space: nowrap;
+      flex: 1 0 auto; min-width: max-content; font-size: 13px; padding: 7px 8px; white-space: nowrap;
       position: relative;
     }
     .main-tabs .tab-dot {
@@ -832,6 +833,91 @@
     .sz-rules-body ol { margin: 0; padding-left: 1.25em; }
     .sz-rules-body li { margin: 0 0 6px; }
     footer { margin-top: 18px; color: var(--muted); font-size: 12px; text-align: center; line-height: 1.6; }
+  
+    /* 趋势变色 K 线（美股栏） */
+    .tc-wrap { display: flex; flex-direction: column; gap: 14px; }
+    .tc-card {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--card);
+      padding: 12px 12px 10px;
+    }
+    .tc-head {
+      display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
+      gap: 6px 12px; margin-bottom: 8px;
+    }
+    .tc-title { font-size: 15px; font-weight: 750; color: var(--text); }
+    .tc-meta { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .tc-badge {
+      display: inline-block; padding: 2px 8px; border-radius: 999px;
+      font-size: 12px; font-weight: 700; border: 1px solid var(--line);
+    }
+    .tc-badge.green { background: color-mix(in srgb, #2EC9B3 22%, var(--card)); color: #2EC9B3; border-color: color-mix(in srgb, #2EC9B3 45%, var(--line)); }
+    .tc-badge.black { background: color-mix(in srgb, #C1121F 30%, var(--card)); color: #FF6B76; border-color: color-mix(in srgb, #C1121F 60%, var(--line)); }
+    .tc-badge.gray { background: color-mix(in srgb, #9aa3b2 22%, var(--card)); color: #c5ccd8; border-color: #6f7888; }
+    .tc-chart-wrap { position: relative; height: 280px; width: 100%; }
+    .tc-chart-wrap canvas { width: 100%; height: 100%; display: block; touch-action: none; }
+    .tc-legend {
+      display: flex; flex-wrap: wrap; gap: 8px 12px; margin-top: 8px;
+      font-size: 11px; color: var(--muted); line-height: 1.4;
+    }
+    .tc-legend span { white-space: nowrap; }
+    .tc-swatch { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; border: 1px solid transparent; }
+    .tc-swatch.green { background: #2EC9B3; }
+    .tc-swatch.black { background: #C1121F; }
+    .tc-swatch.gray { background: #8B95A5; }
+    .tc-swatch.ema20 { background: #6b7280; }
+    .tc-swatch.ma20 { background: #b0b7c3; }
+    .tc-swatch.ema60 { background: #e25555; }
+    .tc-swatch.ma60 { background: #f0a0a0; }
+    .tc-swatch.ema120 { background: #4c7cff; }
+    .tc-swatch.ma120 { background: #9db6ff; }
+    .tc-swatch.yellow { background: #F5C542; border-radius: 50%; }
+    @media (min-width: 720px) {
+      .tc-chart-wrap { height: 320px; }
+    }
+    .tc-tf-tabs { margin: 8px 0 12px; }
+
+    /* 趋势变色 K 线：横版 */
+    .tc-head-side { display: flex; align-items: center; gap: 8px; flex: 0 0 auto; }
+    .tc-land-btn, .tc-land-exit {
+      min-height: 32px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 10px;
+      background: #1A2030; color: var(--text); font: inherit; font-size: 13px; font-weight: 650;
+      cursor: pointer; touch-action: manipulation; white-space: nowrap;
+    }
+    .tc-land-exit { display: none; }
+    html.tc-land-on, html.tc-land-on body { overflow: hidden; height: 100%; overscroll-behavior: none; }
+    html.tc-land-on body { padding: 0; }
+    html.tc-land-on body > *:not(#panel-us) { display: none !important; }
+    html.tc-land-on #panel-us.main-panel {
+      position: fixed; z-index: 90; inset: 0;
+      width: 100dvw; height: 100dvh; max-width: none;
+      background: var(--bg);
+      padding: max(8px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) max(8px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+      display: flex; flex-direction: column; overflow: hidden; box-sizing: border-box;
+    }
+    html.tc-land-on #panel-us > *:not(#trend-candles) { display: none; }
+    html.tc-land-on #trend-candles { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
+    html.tc-land-on #trend-candles > .tc-card:not(.tc-land) { display: none; }
+    .tc-card.tc-land {
+      flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column;
+      border-radius: 12px;
+    }
+    .tc-card.tc-land .tc-head { flex: 0 0 auto; margin-bottom: 6px; }
+    .tc-card.tc-land .tc-chart-wrap { flex: 1 1 auto; height: auto; min-height: 0; }
+    .tc-card.tc-land .tc-legend { flex: 0 0 auto; margin-top: 6px; }
+    .tc-card.tc-land .tc-land-btn { display: none; }
+    .tc-card.tc-land .tc-land-exit { display: inline-flex; align-items: center; }
+    @media (orientation: portrait) {
+      html.tc-land-on #panel-us.main-panel {
+        top: 0; left: 100dvw; right: auto; bottom: auto;
+        width: 100dvh; height: 100dvw;
+        transform: rotate(90deg);
+        transform-origin: top left;
+        padding: max(8px, env(safe-area-inset-right)) max(12px, env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left)) max(12px, env(safe-area-inset-top));
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -848,6 +934,7 @@
     </div>
     <nav class="main-tabs tf-tabs" id="main-tabs" role="tablist" aria-label="主要栏目">
       <button type="button" class="tf-tab on" data-main-tab="market" aria-pressed="true">行情</button>
+      <button type="button" class="tf-tab" data-main-tab="us" aria-pressed="false">美股</button>
       <button type="button" class="tf-tab" data-main-tab="cycle" aria-pressed="false">顶底<span class="tab-dot" hidden></span></button>
       <button type="button" class="tf-tab" data-main-tab="sanzuan" aria-pressed="false">策略库<span class="tab-dot" hidden></span></button>
       <button type="button" class="tf-tab" data-main-tab="xfeed" aria-pressed="false">X关注<span class="tab-dot" hidden></span></button>
@@ -877,6 +964,19 @@
   <section class="block" id="eth-tech"></section>
   <h2>牛熊分界</h2>
   <section class="block" id="lines"></section>
+
+  </div>
+  <div id="panel-us" class="main-panel" data-main-panel="us">
+  <h2>趋势变色 K 线</h2>
+  <p class="cycle-note" id="tc-lead">按 20 根双均线方向给 K 线上色（不是按当根涨跌；1D/3D/1W 各自用该周期的 K 线）。绿色：两条都向上，趋势对做多有利；红色：两条都向下，对做多不利；灰色：一上一下，趋势不明确。对照公开图还原，不能保证与 TradingView TOC 内部公式完全相同。仅供观察，不是买卖建议。</p>
+  <div class="tf-tabs tc-tf-tabs" id="tc-tf-tabs" role="tablist" aria-label="趋势变色周期">
+    <button type="button" class="tf-tab on" data-tc-tf="1d" aria-pressed="true">1D</button>
+    <button type="button" class="tf-tab" data-tc-tf="3d" aria-pressed="false">3D</button>
+    <button type="button" class="tf-tab" data-tc-tf="1w" aria-pressed="false">1W</button>
+  </div>
+  <section class="block tc-wrap" id="trend-candles" aria-label="趋势变色K线">
+    <p class="cycle-note" id="tc-status">正在加载趋势变色 K 线…</p>
+  </section>
   </div>
   <div id="panel-cycle" class="main-panel" data-main-panel="cycle">
   <h2>顶底指标</h2>
@@ -1007,6 +1107,7 @@
     事件日程另参考美联储 FOMC 日历、美国劳工统计局（BLS）、经济分析局（BEA）与 Polymarket，事件观察不构成投资建议。<br>
     危机观察为 1 至 10 级公开序列读数，10 为最高，不是买卖建议，也不确认金融危机已经发生。<br>
     X 关注栏为所列账号的公开帖快照，正文为中文译文，点开可查看原文；内容由发帖人发布，可能有延迟，不是投资建议。<br>
+    趋势变色 K 线可切换 1D/3D/1W，按该周期 20 根 EMA/MA 方向上色；BTC 来自币安 BTCUSDT 对应周期，纳斯达克100（^NDX）与标普500（^GSPC）日线来自公开行情快照（3D 由连续 3 根已收盘日线合成，1W 按周五收周），未收盘的当根不计入。对照公开图还原，不能保证与 TradingView TOC 内部公式逐项相同；仅供观察，不是买卖建议。<br>
     仅供参考，不构成投资建议。<br>
     顶部选项卡可切换主要栏目；有更新时会在对应选项卡显示红点，点开后消失。行情为实时价格，不会为此亮红点。<br>
     右上角「刷新」会重新加载本页最新内容，不必关掉再打开。<br>
@@ -1188,7 +1289,7 @@
     const savedXTab = localStorage.getItem("crypto-live-x-feed-tab");
     if (savedXTab) state.xFeedTab = savedXTab;
     const savedMain = localStorage.getItem("crypto-live-main-tab");
-    if (savedMain === "market" || savedMain === "cycle" || savedMain === "sanzuan" || savedMain === "xfeed" || savedMain === "sth" || savedMain === "events") state.mainTab = savedMain;
+    if (savedMain === "market" || savedMain === "us" || savedMain === "cycle" || savedMain === "sanzuan" || savedMain === "xfeed" || savedMain === "sth" || savedMain === "events") state.mainTab = savedMain;
     const savedSzTf = localStorage.getItem(SZ_TF_KEY);
     if (SZ_TFS.some((t) => t.id === savedSzTf)) state.szTf = savedSzTf;
     try {
@@ -5109,7 +5210,7 @@
   }
   const MAIN_TAB_KEY = "crypto-live-main-tab";
   const TAB_SEEN_KEY = "crypto-live-tab-seen";
-  const MAIN_TABS = ["market", "cycle", "sanzuan", "xfeed", "sth", "events"];
+  const MAIN_TABS = ["market", "us", "cycle", "sanzuan", "xfeed", "sth", "events"];
   function loadTabSeen() {
     try { return JSON.parse(localStorage.getItem(TAB_SEEN_KEY) || "{}") || {}; } catch (e) { return {}; }
   }
@@ -5227,6 +5328,7 @@
     if (regimeEl) regimeEl.hidden = hideMktStrip;
     if (chipsEl) chipsEl.hidden = hideMktStrip;
     if (id === "sth") requestAnimationFrame(() => { try { drawSthChart(); } catch (e) {} try { drawHldCharts(); } catch (e) {} });
+    if (id === "us") requestAnimationFrame(() => { try { if (typeof window.__tcRepaint === "function") window.__tcRepaint(); } catch (e) {} });
     if (id !== "market") clearTabDot(id);
     if (id === "cycle" && state.cycleFlashPending && state.cycleFlashPending.length) {
       const pending = state.cycleFlashPending;
@@ -5765,6 +5867,361 @@
   async function initialLoad() {
     loadUsStocks().then(paintAndReview).catch((e) => console.warn(e));
     loadMacroSnapshot().catch((e) => console.warn(e));
+  /* ===== 趋势变色 K 线（美股栏） ===== */
+  const TC_COLORS = {
+    green: "#2EC9B3",
+    black: "#C1121F",
+    gray: "#8B95A5",
+    blackStroke: "#C5CCD8",
+    ema20: "#6B7280",
+    ma20: "#B0B7C3",
+    ema60: "#E25555",
+    ma60: "#F0A0A0",
+    ema120: "#4C7CFF",
+    ma120: "#9DB6FF",
+    yellow: "#F5C542",
+    grid: "#232A38",
+    axis: "#8B95A5",
+  };
+  const TC_KEYS = [
+    { key: "BTCUSDT", short: "BTC" },
+    { key: "NDX", short: "NDX" },
+    { key: "GSPC", short: "GSPC" },
+  ];
+  const TC_TFS = [
+    { id: "1d", label: "1D" },
+    { id: "3d", label: "3D" },
+    { id: "1w", label: "1W" },
+  ];
+  const TC_TF_KEY = "crypto-live-tc-tf";
+  const tcState = { data: null, error: "", loading: false, tf: "1d", land: "", landScroll: 0 };
+  try {
+    const saved = localStorage.getItem(TC_TF_KEY);
+    if (TC_TFS.some((t) => t.id === saved)) tcState.tf = saved;
+  } catch (e) {}
+
+  function tcColorLabel(c) {
+    if (c === "green") return "绿色 · 做多有利";
+    if (c === "black") return "红色 · 做多不利";
+    return "灰色 · 趋势不明";
+  }
+  function tcFmtPrice(v) {
+    if (v == null || !Number.isFinite(v)) return "—";
+    return v.toLocaleString("en-US", { maximumFractionDigits: 2 });
+  }
+  function tcFmtDate(d) {
+    if (!d) return "";
+    const p = String(d).slice(0, 10).split("-");
+    if (p.length !== 3) return d;
+    return p[0].slice(2) + "-" + p[1] + "-" + p[2];
+  }
+  function tcCurrentTf() {
+    return TC_TFS.some((t) => t.id === tcState.tf) ? tcState.tf : "1d";
+  }
+  function tcGetTfSeries(series, tf) {
+    if (!series) return null;
+    if (series.tfs && series.tfs[tf]) return series.tfs[tf];
+    // backward compatible with old single-tf snapshot
+    if (series.bars) return series;
+    return null;
+  }
+  function tcDisplayBars(tfSeries) {
+    if (!tfSeries || !tfSeries.bars || !tfSeries.bars.length) return [];
+    const end = tfSeries.displayEnd || tfSeries.bars[tfSeries.bars.length - 1].d;
+    const start = tfSeries.displayStart || tfSeries.bars[0].d;
+    return tfSeries.bars.filter((b) => b.d >= start && b.d <= end);
+  }
+  function tcSyncTfTabs() {
+    const tf = tcCurrentTf();
+    document.querySelectorAll("[data-tc-tf]").forEach((btn) => {
+      const on = btn.getAttribute("data-tc-tf") === tf;
+      btn.classList.toggle("on", on);
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+  }
+  function tcEnsureCard(host, key, title) {
+    let card = host.querySelector('[data-tc="' + key + '"]');
+    if (card) return card;
+    card = document.createElement("div");
+    card.className = "tc-card";
+    card.dataset.tc = key;
+    card.innerHTML =
+      '<div class="tc-head">' +
+        '<div><div class="tc-title">' + title + '</div><div class="tc-meta" data-tc-meta></div></div>' +
+        '<div class="tc-head-side">' +
+          '<span class="tc-badge gray" data-tc-badge>—</span>' +
+          '<button type="button" class="tc-land-btn" data-tc-land="' + key + '">横版</button>' +
+          '<button type="button" class="tc-land-exit" data-tc-land-exit>退出横版</button>' +
+        '</div>' +
+      '</div>' +
+      '<div class="tc-chart-wrap"><canvas data-tc-canvas width="600" height="280"></canvas></div>' +
+      '<div class="tc-legend">' +
+        '<span><i class="tc-swatch green"></i>绿=双向上</span>' +
+        '<span><i class="tc-swatch black"></i>红=双向下</span>' +
+        '<span><i class="tc-swatch gray"></i>灰=分歧</span>' +
+        '<span><i class="tc-swatch ema20"></i>EMA20</span>' +
+        '<span><i class="tc-swatch ma20"></i>MA20</span>' +
+        '<span><i class="tc-swatch ema60"></i>EMA60</span>' +
+        '<span><i class="tc-swatch ma60"></i>MA60</span>' +
+        '<span><i class="tc-swatch ema120"></i>EMA120</span>' +
+        '<span><i class="tc-swatch ma120"></i>MA120</span>' +
+        '<span><i class="tc-swatch yellow"></i>抵扣价</span>' +
+      '</div>';
+    host.appendChild(card);
+    return card;
+  }
+  function tcDrawOne(canvas, bars, key, latest) {
+    if (!canvas) return;
+    const wrap = canvas.parentElement;
+    const cssW = Math.max(1, (wrap && wrap.clientWidth) || canvas.clientWidth || 300);
+    const cssH = Math.max(1, (wrap && wrap.clientHeight) || 280);
+    const dpr = Math.max(1, window.devicePixelRatio || 1);
+    const bw = Math.round(cssW * dpr), bh = Math.round(cssH * dpr);
+    if (canvas.width !== bw || canvas.height !== bh) {
+      canvas.width = bw; canvas.height = bh;
+    }
+    const ctx = canvas.getContext("2d");
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, cssW, cssH);
+    if (!bars.length) {
+      ctx.fillStyle = TC_COLORS.axis;
+      ctx.font = "12px -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText("暂无数据", cssW / 2, cssH / 2);
+      return;
+    }
+    const left = 8, right = 52, top = 10, bottom = 22;
+    const plot = { x: left, y: top, w: Math.max(10, cssW - left - right), h: Math.max(10, cssH - top - bottom) };
+    let lo = Infinity, hi = -Infinity;
+    for (const b of bars) {
+      lo = Math.min(lo, b.l);
+      hi = Math.max(hi, b.h);
+      for (const k of ["ma20","ma60","ma120","ema20","ema60","ema120"]) {
+        const v = b[k];
+        if (v != null && Number.isFinite(v)) { lo = Math.min(lo, v); hi = Math.max(hi, v); }
+      }
+    }
+    const ded = (latest && latest.deduct) || {};
+    for (const k of ["20","60","120"]) {
+      const v = ded[k];
+      if (v != null && Number.isFinite(v)) { lo = Math.min(lo, v); hi = Math.max(hi, v); }
+    }
+    if (!(hi > lo)) { hi = lo + 1; }
+    const pad = (hi - lo) * 0.04;
+    lo -= pad; hi += pad;
+    const n = bars.length;
+    const slot = plot.w / n;
+    const bodyW = Math.max(1, Math.min(7, slot * 0.62));
+    const yAt = (v) => plot.y + plot.h * (1 - (v - lo) / (hi - lo));
+    const xAt = (i) => plot.x + slot * (i + 0.5);
+    ctx.font = "11px -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif";
+    ctx.lineWidth = 1;
+    ctx.textAlign = "left";
+    ctx.textBaseline = "middle";
+    for (let i = 0; i <= 4; i++) {
+      const v = lo + (hi - lo) * (1 - i / 4);
+      const y = Math.round(yAt(v)) + 0.5;
+      ctx.strokeStyle = TC_COLORS.grid;
+      ctx.beginPath(); ctx.moveTo(plot.x, y); ctx.lineTo(plot.x + plot.w, y); ctx.stroke();
+      ctx.fillStyle = TC_COLORS.axis;
+      ctx.fillText(tcFmtPrice(v), plot.x + plot.w + 6, y);
+    }
+    const labelN = Math.max(3, Math.min(6, Math.floor(plot.w / 56)));
+    ctx.textBaseline = "top";
+    ctx.fillStyle = TC_COLORS.axis;
+    let lastLabel = "";
+    for (let i = 0; i < labelN; i++) {
+      const idx = labelN === 1 ? 0 : Math.round(i * (n - 1) / (labelN - 1));
+      const label = tcFmtDate(bars[idx].d);
+      if (label === lastLabel) continue;
+      lastLabel = label;
+      const x = xAt(idx);
+      ctx.textAlign = i === 0 ? "left" : i === labelN - 1 ? "right" : "center";
+      ctx.fillText(label, x, plot.y + plot.h + 6);
+    }
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(plot.x, plot.y, plot.w, plot.h);
+    ctx.clip();
+    for (let i = 0; i < n; i++) {
+      const b = bars[i];
+      const x = xAt(i);
+      const yO = yAt(b.o), yC = yAt(b.c), yH = yAt(b.h), yL = yAt(b.l);
+      const color = TC_COLORS[b.color] || TC_COLORS.gray;
+      ctx.strokeStyle = color;
+      ctx.beginPath();
+      ctx.moveTo(x, yH);
+      ctx.lineTo(x, yL);
+      ctx.stroke();
+      const topY = Math.min(yO, yC);
+      const botY = Math.max(yO, yC);
+      const bhgt = Math.max(1, botY - topY);
+      ctx.fillStyle = color;
+      ctx.fillRect(x - bodyW / 2, topY, bodyW, bhgt);
+    }
+    function strokeMA(field, color, width) {
+      ctx.strokeStyle = color;
+      ctx.lineWidth = width;
+      ctx.beginPath();
+      let started = false;
+      for (let i = 0; i < n; i++) {
+        const v = bars[i][field];
+        if (v == null || !Number.isFinite(v)) { started = false; continue; }
+        const x = xAt(i), y = yAt(v);
+        if (!started) { ctx.moveTo(x, y); started = true; }
+        else ctx.lineTo(x, y);
+      }
+      ctx.stroke();
+    }
+    strokeMA("ma120", TC_COLORS.ma120, 1.15);
+    strokeMA("ema120", TC_COLORS.ema120, 1.35);
+    strokeMA("ma60", TC_COLORS.ma60, 1.15);
+    strokeMA("ema60", TC_COLORS.ema60, 1.35);
+    strokeMA("ma20", TC_COLORS.ma20, 1.15);
+    strokeMA("ema20", TC_COLORS.ema20, 1.35);
+    const lastIdx = n - 1;
+    const lx = xAt(lastIdx);
+    for (const k of ["20","60","120"]) {
+      const v = ded[k];
+      if (v == null || !Number.isFinite(v)) continue;
+      const y = yAt(v);
+      ctx.beginPath();
+      ctx.fillStyle = TC_COLORS.yellow;
+      ctx.arc(lx, y, 3.2, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.strokeStyle = "#3a2f10";
+      ctx.lineWidth = 1;
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+  function paintTrendCandles() {
+    const host = $("trend-candles");
+    const status = $("tc-status");
+    if (!host) return;
+    tcSyncTfTabs();
+    if (tcState.loading && !tcState.data) {
+      if (status) status.textContent = "正在加载趋势变色 K 线…";
+      return;
+    }
+    if (tcState.error && !tcState.data) {
+      if (status) status.textContent = "趋势变色 K 线加载失败：" + tcState.error;
+      return;
+    }
+    if (!tcState.data) return;
+    if (status) status.remove();
+    const tf = tcCurrentTf();
+    const asOf = tcState.data.asOf || {};
+    const lead = $("tc-lead");
+    const asOfBits = TC_KEYS.map((item) => {
+      const a = asOf[item.key];
+      const d = (a && typeof a === "object") ? (a[tf] || a["1d"]) : a;
+      return item.short + " " + (d || "—");
+    }).join("，");
+    if (lead) {
+      lead.textContent = "按该周期 20 根双均线方向给 K 线上色（不是按当根涨跌）。当前周期 " + tf.toUpperCase() + "。绿色：两条都向上；红色：两条都向下；灰色：一上一下。数据截至已收盘（" + asOfBits + "）。对照公开图还原，不能保证与 TradingView TOC 内部公式完全相同。仅供观察，不是买卖建议。";
+    }
+    for (const item of TC_KEYS) {
+      const series = (tcState.data.series || {})[item.key];
+      const tfSeries = tcGetTfSeries(series, tf);
+      if (!tfSeries) continue;
+      const card = tcEnsureCard(host, item.key, (series && series.title) || item.short);
+      const bars = tcDisplayBars(tfSeries);
+      const latest = tfSeries.latest || (bars.length ? { d: bars[bars.length-1].d, c: bars[bars.length-1].c, color: bars[bars.length-1].color, deduct: {} } : null);
+      const meta = card.querySelector("[data-tc-meta]");
+      const badge = card.querySelector("[data-tc-badge]");
+      if (latest && meta) {
+        meta.textContent = tf.toUpperCase() + " · 截至 " + latest.d + " 收盘 " + tcFmtPrice(latest.c) + " · 显示 " + (tfSeries.displayStart || "") + " 至 " + (tfSeries.displayEnd || "");
+      }
+      if (latest && badge) {
+        badge.className = "tc-badge " + (latest.color || "gray");
+        badge.textContent = tcColorLabel(latest.color || "gray");
+      }
+      const canvas = card.querySelector("[data-tc-canvas]");
+      tcDrawOne(canvas, bars, item.key, latest);
+    }
+  }
+  window.__tcRepaint = paintTrendCandles;
+  function setTrendCandleTf(tf) {
+    if (!TC_TFS.some((t) => t.id === tf)) return;
+    tcState.tf = tf;
+    try { localStorage.setItem(TC_TF_KEY, tf); } catch (e) {}
+    paintTrendCandles();
+  }
+  async function loadTrendCandles() {
+    if (tcState.loading) return;
+    tcState.loading = true;
+    try {
+      const bust = (u) => u + (u.includes("?") ? "&" : "?") + "t=" + Date.now();
+      const payload = await fetchJson(bust("./trend-candles.json"));
+      tcState.data = payload;
+      tcState.error = "";
+      if (payload && payload.defaultTf && TC_TFS.some((t) => t.id === payload.defaultTf) && !localStorage.getItem(TC_TF_KEY)) {
+        tcState.tf = payload.defaultTf;
+      }
+      paintTrendCandles();
+    } catch (e) {
+      tcState.error = (e && e.message) ? e.message : String(e);
+      paintTrendCandles();
+    } finally {
+      tcState.loading = false;
+    }
+  }
+  function tcRedrawSoon() {
+    requestAnimationFrame(() => { try { paintTrendCandles(); } catch (e) {} });
+    setTimeout(() => { try { paintTrendCandles(); } catch (e) {} }, 350);
+  }
+  async function enterTcLandscape(key) {
+    if (tcState.land) return;
+    const host = $("trend-candles");
+    const card = host && host.querySelector('[data-tc="' + key + '"]');
+    if (!card) return;
+    tcState.land = key;
+    tcState.landScroll = window.scrollY || window.pageYOffset || 0;
+    card.classList.add("tc-land");
+    document.documentElement.classList.add("tc-land-on");
+    try {
+      const root = document.documentElement;
+      if (root.requestFullscreen) await root.requestFullscreen();
+      else if (root.webkitRequestFullscreen) root.webkitRequestFullscreen();
+    } catch (e) {}
+    try {
+      if (screen.orientation && screen.orientation.lock) await screen.orientation.lock("landscape");
+    } catch (e) {}
+    tcRedrawSoon();
+  }
+  async function exitTcLandscape() {
+    if (!tcState.land) return;
+    const host = $("trend-candles");
+    const card = host && host.querySelector('[data-tc="' + tcState.land + '"]');
+    tcState.land = "";
+    if (card) card.classList.remove("tc-land");
+    document.documentElement.classList.remove("tc-land-on");
+    try { if (document.fullscreenElement || document.webkitFullscreenElement) await (document.exitFullscreen ? document.exitFullscreen() : document.webkitExitFullscreen()); } catch (e) {}
+    try { if (screen.orientation && screen.orientation.unlock) screen.orientation.unlock(); } catch (e) {}
+    if (state.mainTab !== "us") showMainTab("us");
+    const y = tcState.landScroll || 0;
+    tcRedrawSoon();
+    setTimeout(() => { try { window.scrollTo(0, y); } catch (e) {} }, 60);
+  }
+  document.addEventListener("click", (ev) => {
+    const openBtn = ev.target && ev.target.closest && ev.target.closest("[data-tc-land]");
+    if (openBtn) { enterTcLandscape(openBtn.getAttribute("data-tc-land")); return; }
+    const exitBtn = ev.target && ev.target.closest && ev.target.closest("[data-tc-land-exit]");
+    if (exitBtn) { exitTcLandscape(); return; }
+    const btn = ev.target && ev.target.closest && ev.target.closest("[data-tc-tf]");
+    if (!btn) return;
+    setTrendCandleTf(btn.getAttribute("data-tc-tf"));
+  });
+  loadTrendCandles().catch((e) => console.warn(e));
+  window.addEventListener("resize", () => { try { paintTrendCandles(); } catch (e) {} });
+  window.addEventListener("orientationchange", () => { setTimeout(() => { try { paintTrendCandles(); } catch (e) {} }, 300); });
+  document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && tcState.land) exitTcLandscape(); });
+  document.addEventListener("fullscreenchange", () => {
+    if (tcState.land && !document.fullscreenElement && tcState.landFs) { tcState.landFs = false; exitTcLandscape(); return; }
+    if (tcState.land) tcState.landFs = !!document.fullscreenElement;
+  });
+
     refreshMacroQuotes().catch((e) => console.warn(e));
     loadMvrv().then(paintAndReview).catch((e) => console.warn(e));
     loadXFeed().then(paint).catch((e) => console.warn(e));
@@ -7930,6 +8387,7 @@
       bust("./mvrv-zscore.json"),
       bust("./x-feed.json"),
       bust("./macro-quotes.json"),
+      bust("./trend-candles.json"),
     ]).finally(go);
   }
   const pageRefreshBtn = $("page-refresh");
