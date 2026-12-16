@@ -876,7 +876,13 @@
     @media (min-width: 720px) {
       .tc-chart-wrap { height: 320px; }
     }
-    .tc-tf-tabs { margin: 8px 0 12px; }
+    .tc-tf-tabs { margin: 8px 0 8px; }
+    .tc-range-tabs { margin: 0 0 12px; align-items: center; }
+    .tc-range-label { flex: 0 0 auto; font-size: 12px; color: var(--muted); padding: 0 2px; }
+    .tc-range-tabs .tf-tab { flex: 1 1 0; min-height: 36px; font-size: 13px; padding: 6px 2px; }
+    @media (max-width: 380px) {
+      .tc-range-tabs .tf-tab { font-size: 12px; padding: 6px 1px; }
+    }
 
     /* 趋势变色 K 线：横版 */
     .tc-head-side { display: flex; align-items: center; gap: 8px; flex: 0 0 auto; }
@@ -973,6 +979,15 @@
     <button type="button" class="tf-tab on" data-tc-tf="1d" aria-pressed="true">1D</button>
     <button type="button" class="tf-tab" data-tc-tf="3d" aria-pressed="false">3D</button>
     <button type="button" class="tf-tab" data-tc-tf="1w" aria-pressed="false">1W</button>
+  </div>
+  <div class="tf-tabs tc-range-tabs" id="tc-range-tabs" role="tablist" aria-label="趋势变色时间范围">
+    <span class="tc-range-label">时间</span>
+    <button type="button" class="tf-tab" data-tc-range="1y" aria-pressed="false">1年</button>
+    <button type="button" class="tf-tab on" data-tc-range="2y" aria-pressed="true">2年</button>
+    <button type="button" class="tf-tab" data-tc-range="3y" aria-pressed="false">3年</button>
+    <button type="button" class="tf-tab" data-tc-range="4y" aria-pressed="false">4年</button>
+    <button type="button" class="tf-tab" data-tc-range="5y" aria-pressed="false">5年</button>
+    <button type="button" class="tf-tab" data-tc-range="all" aria-pressed="false">全部</button>
   </div>
   <section class="block tc-wrap" id="trend-candles" aria-label="趋势变色K线">
     <p class="cycle-note" id="tc-status">正在加载趋势变色 K 线…</p>
@@ -5894,10 +5909,24 @@
     { id: "1w", label: "1W" },
   ];
   const TC_TF_KEY = "crypto-live-tc-tf";
-  const tcState = { data: null, error: "", loading: false, tf: "1d", land: "", landScroll: 0 };
+  const TC_RANGES = [
+    { id: "1y", label: "1年", years: 1 },
+    { id: "2y", label: "2年", years: 2 },
+    { id: "3y", label: "3年", years: 3 },
+    { id: "4y", label: "4年", years: 4 },
+    { id: "5y", label: "5年", years: 5 },
+    { id: "all", label: "全部", years: 8 },
+  ];
+  const TC_RANGE_KEY = "crypto-live-tc-range";
+  const TC_DEFAULT_RANGE = "2y";
+  const tcState = { data: null, error: "", loading: false, tf: "1d", range: TC_DEFAULT_RANGE, land: "", landScroll: 0 };
   try {
     const saved = localStorage.getItem(TC_TF_KEY);
     if (TC_TFS.some((t) => t.id === saved)) tcState.tf = saved;
+  } catch (e) {}
+  try {
+    const savedRange = localStorage.getItem(TC_RANGE_KEY);
+    if (TC_RANGES.some((r) => r.id === savedRange)) tcState.range = savedRange;
   } catch (e) {}
 
   function tcColorLabel(c) {
@@ -5925,16 +5954,53 @@
     if (series.bars) return series;
     return null;
   }
+  function tcCurrentRange() {
+    return TC_RANGES.some((r) => r.id === tcState.range) ? tcState.range : TC_DEFAULT_RANGE;
+  }
+  function tcRangeInfo(id) {
+    return TC_RANGES.find((r) => r.id === id) || TC_RANGES.find((r) => r.id === TC_DEFAULT_RANGE);
+  }
+  function tcAddDays(d, n) {
+    const p = String(d).slice(0, 10).split("-").map(Number);
+    const t = new Date(Date.UTC(p[0], p[1] - 1, p[2] + n));
+    return t.toISOString().slice(0, 10);
+  }
+  function tcMinusYears(d, years) {
+    const p = String(d).slice(0, 10).split("-").map(Number);
+    const y = p[0] - years;
+    const lastDay = new Date(Date.UTC(y, p[1], 0)).getUTCDate();
+    const t = new Date(Date.UTC(y, p[1] - 1, Math.min(p[2], lastDay)));
+    return t.toISOString().slice(0, 10);
+  }
+  // 时间范围起点：以最新已收盘日的下一天往前推 N 年（2年 => 2024-12-16，全部 8 年 => 2018-12-16）
+  function tcRangeStart(id) {
+    const data = tcState.data || {};
+    const fromFile = Array.isArray(data.ranges) ? data.ranges.find((r) => r && r.id === id) : null;
+    if (fromFile && fromFile.start) return String(fromFile.start).slice(0, 10);
+    const anchorEnd = data.rangeAnchorEnd || "2026-12-15";
+    return tcMinusYears(tcAddDays(anchorEnd, 1), tcRangeInfo(id).years);
+  }
+  // 某根 K 线覆盖的最后一天：文件里有 end 就用 end；否则按 d 算
+  function tcBarEnd(b) {
+    return (b && (b.end || b.d)) || "";
+  }
   function tcDisplayBars(tfSeries) {
     if (!tfSeries || !tfSeries.bars || !tfSeries.bars.length) return [];
     const end = tfSeries.displayEnd || tfSeries.bars[tfSeries.bars.length - 1].d;
-    const start = tfSeries.displayStart || tfSeries.bars[0].d;
-    return tfSeries.bars.filter((b) => b.d >= start && b.d <= end);
+    const start = tcRangeStart(tcCurrentRange());
+    // 只显示覆盖到起点当天或之后的 K 线；起点之前的预热 K 线留在文件里但不显示
+    return tfSeries.bars.filter((b) => tcBarEnd(b) >= start && b.d <= end);
   }
   function tcSyncTfTabs() {
     const tf = tcCurrentTf();
     document.querySelectorAll("[data-tc-tf]").forEach((btn) => {
       const on = btn.getAttribute("data-tc-tf") === tf;
+      btn.classList.toggle("on", on);
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    const rg = tcCurrentRange();
+    document.querySelectorAll("[data-tc-range]").forEach((btn) => {
+      const on = btn.getAttribute("data-tc-range") === rg;
       btn.classList.toggle("on", on);
       btn.setAttribute("aria-pressed", on ? "true" : "false");
     });
@@ -6119,7 +6185,7 @@
       return item.short + " " + (d || "—");
     }).join("，");
     if (lead) {
-      lead.textContent = "按该周期 20 根双均线方向给 K 线上色（不是按当根涨跌）。当前周期 " + tf.toUpperCase() + "。绿色：两条都向上；红色：两条都向下；灰色：一上一下。数据截至已收盘（" + asOfBits + "）。对照公开图还原，不能保证与 TradingView TOC 内部公式完全相同。仅供观察，不是买卖建议。";
+      lead.textContent = "按该周期 20 根双均线方向给 K 线上色（不是按当根涨跌）。当前周期 " + tf.toUpperCase() + "，时间范围 " + tcRangeInfo(tcCurrentRange()).label + (tcCurrentRange() === "all" ? "（最近 8 年）" : "") + "。绿色：两条都向上；红色：两条都向下；灰色：一上一下。数据截至已收盘（" + asOfBits + "）。对照公开图还原，不能保证与 TradingView TOC 内部公式完全相同。仅供观察，不是买卖建议。";
     }
     for (const item of TC_KEYS) {
       const series = (tcState.data.series || {})[item.key];
@@ -6131,7 +6197,9 @@
       const meta = card.querySelector("[data-tc-meta]");
       const badge = card.querySelector("[data-tc-badge]");
       if (latest && meta) {
-        meta.textContent = tf.toUpperCase() + " · 截至 " + latest.d + " 收盘 " + tcFmtPrice(latest.c) + " · 显示 " + (tfSeries.displayStart || "") + " 至 " + (tfSeries.displayEnd || "");
+        const shownFrom = bars.length ? bars[0].d : "";
+        const shownTo = bars.length ? bars[bars.length - 1].d : "";
+        meta.textContent = tf.toUpperCase() + " · " + tcRangeInfo(tcCurrentRange()).label + " · 截至 " + latest.d + " 收盘 " + tcFmtPrice(latest.c) + " · 显示 " + shownFrom + " 至 " + shownTo;
       }
       if (latest && badge) {
         badge.className = "tc-badge " + (latest.color || "gray");
@@ -6146,6 +6214,12 @@
     if (!TC_TFS.some((t) => t.id === tf)) return;
     tcState.tf = tf;
     try { localStorage.setItem(TC_TF_KEY, tf); } catch (e) {}
+    paintTrendCandles();
+  }
+  function setTrendCandleRange(rg) {
+    if (!TC_RANGES.some((r) => r.id === rg)) return;
+    tcState.range = rg;
+    try { localStorage.setItem(TC_RANGE_KEY, rg); } catch (e) {}
     paintTrendCandles();
   }
   async function loadTrendCandles() {
@@ -6209,6 +6283,8 @@
     if (openBtn) { enterTcLandscape(openBtn.getAttribute("data-tc-land")); return; }
     const exitBtn = ev.target && ev.target.closest && ev.target.closest("[data-tc-land-exit]");
     if (exitBtn) { exitTcLandscape(); return; }
+    const rangeBtn = ev.target && ev.target.closest && ev.target.closest("[data-tc-range]");
+    if (rangeBtn) { setTrendCandleRange(rangeBtn.getAttribute("data-tc-range")); return; }
     const btn = ev.target && ev.target.closest && ev.target.closest("[data-tc-tf]");
     if (!btn) return;
     setTrendCandleTf(btn.getAttribute("data-tc-tf"));
