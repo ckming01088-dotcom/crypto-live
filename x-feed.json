@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-17T09:10:54+08:00",
+  "asOf": "2026-12-17T10:08:58+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,20 @@
   ],
   "posts": [
     {
+      "id": "2133371382042120486",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Bureaucracy is essentially entropy https://t.co/RiwB3OmkUN",
+      "createdAt": "2026-12-17T01:19:08.000Z",
+      "url": "https://x.com/elonmusk/status/2133371382042120486",
+      "kind": "quote",
+      "likes": 3846,
+      "reposts": 0,
+      "textZh": "官僚体制本质上就是熵 https://t.co/RiwB3OmkUN"
+    },
+    {
       "id": "2133363037746966872",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -168,20 +182,6 @@
       "likes": 5212,
       "reposts": 0,
       "textZh": "关于 Neuralink https://t.co/mg0wwHKwlq"
-    },
-    {
-      "id": "2133234026949595541",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "I first met Charlie Munger around 2009, when he invited me to lunch at in LA with two other CEOs. \n\nAt the time, I really admired Charlie. He spent the whole lunch telling me that Tesla would fail and it was a dumb idea. I told him he was probably right, as we were barely surviving from one week to another. Made me very sad. \n\nHe didn’t mention then that he had already invested in BYD.",
-      "createdAt": "2026-12-16T16:13:20.000Z",
-      "url": "https://x.com/elonmusk/status/2133234026949595541",
-      "kind": "quote",
-      "likes": 34776,
-      "reposts": 0,
-      "textZh": "我大约在 2009 年第一次见到查理·芒格，当时他邀请我到洛杉矶共进午餐，还有另外两位 CEO。\n\n那时我非常钦佩查理。整顿午餐他都在告诉我，特斯拉会失败，而且这是个愚蠢的想法。我告诉他他可能是对的，因为我们当时几乎是一周接一周地勉强撑着。这让我很难过。\n\n他当时没有提到，他已经投资了比亚迪。"
     },
     {
       "id": "2132829398978216054",
