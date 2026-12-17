@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-17T19:03:13+08:00",
+  "asOf": "2026-12-17T21:07:27+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -184,6 +184,20 @@
       "textZh": "Neuralink https://t.co/KznPBG9xpC"
     },
     {
+      "id": "2133544109201903781",
+      "name": "CZ 🔶 BNB",
+      "zh": "赵长鹏",
+      "username": "cz_binance",
+      "accountId": "cz_binance",
+      "text": "TLDR: \"BNB ... post-quantum ... testnet Dec 21\" https://t.co/dj7vAXD5Z3",
+      "createdAt": "2026-12-17T12:45:29.000Z",
+      "url": "https://x.com/cz_binance/status/2133544109201903781",
+      "kind": "quote",
+      "likes": 479,
+      "reposts": 52,
+      "textZh": "TLDR：\"BNB ... 后量子 ... 测试网 12 月 21 日\" https://t.co/dj7vAXD5Z3"
+    },
+    {
       "id": "2132829398978216054",
       "name": "CZ 🔶 BNB",
       "zh": "赵长鹏",
@@ -266,20 +280,6 @@
       "likes": 15158,
       "reposts": 991,
       "textZh": "我们本该治愈癌症、探索银河……"
-    },
-    {
-      "id": "2132417765940314564",
-      "name": "CZ 🔶 BNB",
-      "zh": "赵长鹏",
-      "username": "cz_binance",
-      "accountId": "cz_binance",
-      "text": "That feeling... https://t.co/ds1HDFqP5U https://t.co/eYjOwqKXBW",
-      "createdAt": "2026-12-14T10:09:48.000Z",
-      "url": "https://x.com/cz_binance/status/2132417765940314564",
-      "kind": "quote",
-      "likes": 8881,
-      "reposts": 540,
-      "textZh": "那种感觉…… https://t.co/ds1HDFqP5U https://t.co/eYjOwqKXBW"
     },
     {
       "id": "2117719664008851609",
