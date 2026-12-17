@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-17T12:05:53+08:00",
+  "asOf": "2026-12-17T13:09:15+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,34 @@
   ],
   "posts": [
     {
+      "id": "2133421375905992822",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "💯 https://t.co/woclqTRl15",
+      "createdAt": "2026-12-17T04:37:47.000Z",
+      "url": "https://x.com/elonmusk/status/2133421375905992822",
+      "kind": "quote",
+      "likes": 1368,
+      "reposts": 0,
+      "textZh": "💯 https://t.co/woclqTRl15"
+    },
+    {
+      "id": "2133420759271997677",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Looks like @USTreasury will most likely distribute the shares on Tuesday https://t.co/tXDLIbIihi",
+      "createdAt": "2026-12-17T04:35:20.000Z",
+      "url": "https://x.com/elonmusk/status/2133420759271997677",
+      "kind": "quote",
+      "likes": 3433,
+      "reposts": 0,
+      "textZh": "看起来 @USTreasury 很可能在周二发放这些股票 https://t.co/tXDLIbIihi"
+    },
+    {
       "id": "2133371382042120486",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -154,34 +182,6 @@
       "likes": 3160,
       "reposts": 0,
       "textZh": "那段从未播出的 SNL 小品 😂\nhttps://t.co/cyo2lKKr4o"
-    },
-    {
-      "id": "2133257002264740287",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Grok @Bot upgrades https://t.co/UVBTBNcNwS",
-      "createdAt": "2026-12-16T17:44:37.000Z",
-      "url": "https://x.com/elonmusk/status/2133257002264740287",
-      "kind": "quote",
-      "likes": 4502,
-      "reposts": 0,
-      "textZh": "Grok @Bot 升级 https://t.co/UVBTBNcNwS"
-    },
-    {
-      "id": "2133235475754500318",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "About Neuralink https://t.co/mg0wwHKwlq",
-      "createdAt": "2026-12-16T16:19:05.000Z",
-      "url": "https://x.com/elonmusk/status/2133235475754500318",
-      "kind": "quote",
-      "likes": 5212,
-      "reposts": 0,
-      "textZh": "关于 Neuralink https://t.co/mg0wwHKwlq"
     },
     {
       "id": "2132829398978216054",
@@ -296,32 +296,32 @@
       "textZh": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement…"
     },
     {
-      "id": "2133408710638932265",
+      "id": "2133428676423548959",
       "name": "H.E. Justin Sun 👨‍🚀 🌞",
       "zh": "孙宇晨",
       "username": "justinsuntron",
       "accountId": "justinsuntron",
-      "text": "谢谢你愿意了解一个不一样的我，也谢谢你对团队的认可。很喜欢文末画家的故事。\n\n同一幅画，有人看到瑕疵，有人看到美好。我们无法决定别人怎么看自己，但可以决定自己做什么事。坚持做对的事。 https://t.co/TXiWytWlfl",
-      "createdAt": "2026-12-17T03:47:28.000Z",
-      "url": "https://x.com/justinsuntron/status/2133408710638932265",
+      "text": "我觉得做到 100 亿没有什么太大问题 https://t.co/R6A8LEryt2",
+      "createdAt": "2026-12-17T05:06:48.000Z",
+      "url": "https://x.com/justinsuntron/status/2133428676423548959",
       "kind": "quote",
-      "likes": 33,
-      "reposts": 3,
-      "textZh": "谢谢你愿意了解一个不一样的我，也谢谢你对团队的认可。很喜欢文末画家的故事。\n\n同一幅画，有人看到瑕疵，有人看到美好。我们无法决定别人怎么看自己，但可以决定自己做什么事。坚持做对的事。 https://t.co/TXiWytWlfl"
+      "likes": 3,
+      "reposts": 1,
+      "textZh": "我觉得做到 100 亿没有什么太大问题 https://t.co/R6A8LEryt2"
     },
     {
-      "id": "2133408666737095089",
+      "id": "2133418127677673762",
       "name": "H.E. Justin Sun 👨‍🚀 🌞",
       "zh": "孙宇晨",
       "username": "justinsuntron",
       "accountId": "justinsuntron",
-      "text": "Thank you for taking the time to see another side of me, and for the kind words about my team. I really liked the painter story at the end.\n\nThe same painting can be marked for its flaws or its beauty. We can't control how others see us, only what we choose to do. Keep doing what's right. https://t.co/TXiWytWlfl",
-      "createdAt": "2026-12-17T03:47:17.000Z",
-      "url": "https://x.com/justinsuntron/status/2133408666737095089",
+      "text": "谢谢你愿意了解一个不一样的我，也谢谢你对团队的认可。很喜欢文末画家的故事。\n\n同一幅画，有人看到瑕疵，有人看到美好。我们无法决定别人怎么看自己，但可以决定自己做什么事。坚持做对的事。\n\nThank you for taking the time to see another side of me, and for the kind words about my team. I really liked the painter story at the end.\n\nThe same painting can be marked for its flaws or its beauty. We can't control how others see us, only what we choose to do. Keep doing what's right. https://t.co/TXiWytWlfl",
+      "createdAt": "2026-12-17T04:24:53.000Z",
+      "url": "https://x.com/justinsuntron/status/2133418127677673762",
       "kind": "quote",
-      "likes": 19,
-      "reposts": 1,
-      "textZh": "感谢你花时间看到我的另一面，也感谢你对我团队的认可。我很喜欢文末那个画家的故事。\n\n同一幅画，有人看到的是瑕疵，有人看到的是美好。我们无法决定别人如何看待我们，但可以决定自己选择做什么。坚持做正确的事。 https://t.co/TXiWytWlfl"
+      "likes": 48,
+      "reposts": 2,
+      "textZh": "谢谢你愿意了解一个不一样的我，也谢谢你对团队的认可。很喜欢文末画家的故事。\n\n同一幅画，有人看到瑕疵，有人看到美好。我们无法决定别人怎么看自己，但可以决定自己做什么事。坚持做对的事。\n\n感谢你花时间看到我的另一面，也感谢你对我团队的认可。我很喜欢文末那个画家的故事。\n\n同一幅画，有人看到的是瑕疵，有人看到的是美好。我们无法决定别人如何看待我们，但可以决定自己选择做什么。坚持做正确的事。 https://t.co/TXiWytWlfl"
     },
     {
       "id": "2133233439901921765",
