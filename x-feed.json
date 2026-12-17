@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-17T13:09:15+08:00",
+  "asOf": "2026-12-17T16:02:06+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,20 @@
   ],
   "posts": [
     {
+      "id": "2133467204968669661",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "https://t.co/4R5w2el9vl",
+      "createdAt": "2026-12-17T07:39:54.000Z",
+      "url": "https://x.com/elonmusk/status/2133467204968669661",
+      "kind": "original",
+      "likes": 2680,
+      "reposts": 0,
+      "textZh": "https://t.co/4R5w2el9vl"
+    },
+    {
       "id": "2133421375905992822",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -168,20 +182,6 @@
       "likes": 3170,
       "reposts": 0,
       "textZh": "Neuralink https://t.co/KznPBG9xpC"
-    },
-    {
-      "id": "2133261160518738018",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "The SNL sketch that never happened 😂\nhttps://t.co/cyo2lKKr4o",
-      "createdAt": "2026-12-16T18:01:09.000Z",
-      "url": "https://x.com/elonmusk/status/2133261160518738018",
-      "kind": "original",
-      "likes": 3160,
-      "reposts": 0,
-      "textZh": "那段从未播出的 SNL 小品 😂\nhttps://t.co/cyo2lKKr4o"
     },
     {
       "id": "2132829398978216054",
