@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-17T08:09:35+08:00",
+  "asOf": "2026-12-17T09:10:54+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,20 @@
   ],
   "posts": [
     {
+      "id": "2133363037746966872",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Interesting analysis. \n\nBut one should always assume failure is the default outcome, in order to avoid complacency and entitlement. https://t.co/gft1CWUAvu",
+      "createdAt": "2026-12-17T00:45:58.000Z",
+      "url": "https://x.com/elonmusk/status/2133363037746966872",
+      "kind": "quote",
+      "likes": 1963,
+      "reposts": 0,
+      "textZh": "有意思的分析。\n\n但人应当始终假定失败才是默认结果，以免陷入自满和理所当然。https://t.co/gft1CWUAvu"
+    },
+    {
       "id": "2133269709105860750",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -168,20 +182,6 @@
       "likes": 34776,
       "reposts": 0,
       "textZh": "我大约在 2009 年第一次见到查理·芒格，当时他邀请我到洛杉矶共进午餐，还有另外两位 CEO。\n\n那时我非常钦佩查理。整顿午餐他都在告诉我，特斯拉会失败，而且这是个愚蠢的想法。我告诉他他可能是对的，因为我们当时几乎是一周接一周地勉强撑着。这让我很难过。\n\n他当时没有提到，他已经投资了比亚迪。"
-    },
-    {
-      "id": "2133231427001167943",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "True https://t.co/YkAnfZKf7v",
-      "createdAt": "2026-12-16T16:03:00.000Z",
-      "url": "https://x.com/elonmusk/status/2133231427001167943",
-      "kind": "quote",
-      "likes": 6142,
-      "reposts": 0,
-      "textZh": "没错 https://t.co/YkAnfZKf7v"
     },
     {
       "id": "2132829398978216054",
