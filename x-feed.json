@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-18T11:11:35+08:00",
+  "asOf": "2026-12-18T12:02:09+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,20 @@
   ],
   "posts": [
     {
+      "id": "2133763730282536970",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "https://t.co/oT0uiPONQa",
+      "createdAt": "2026-12-18T03:18:11.000Z",
+      "url": "https://x.com/elonmusk/status/2133763730282536970",
+      "kind": "original",
+      "likes": 7215,
+      "reposts": 0,
+      "textZh": "https://t.co/oT0uiPONQa"
+    },
+    {
       "id": "2133749787044540649",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -168,20 +182,6 @@
       "likes": 17849,
       "reposts": 0,
       "textZh": "SpaceX 股票将在圣诞节前几天发放 https://t.co/fJQVaTIPTn"
-    },
-    {
-      "id": "2133467204968669661",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "https://t.co/4R5w2el9vl",
-      "createdAt": "2026-12-17T07:39:54.000Z",
-      "url": "https://x.com/elonmusk/status/2133467204968669661",
-      "kind": "original",
-      "likes": 2680,
-      "reposts": 0,
-      "textZh": "https://t.co/4R5w2el9vl"
     },
     {
       "id": "2133727648056840367",
@@ -296,6 +296,62 @@
       "textZh": "转发 @realDonaldTrump：致伟大的阿拉巴马州人民，请出去投票支持这些伟大的爱国者！他们获得了我完全而彻底的支持……"
     },
     {
+      "id": "2133768693616386265",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "在普通老百姓眼中，他们最信任的肯定是招商银行。\n但是在 AI 眼中，他们信任的肯定是波场，w远远超过招商银行，因为招商银行是一家中性化闭源的 APP，没有任何被信任的基础。\n这就是这个时代变化的最大差别。没有任何被信任的基础，这就是这个时代变化的最大差别",
+      "createdAt": "2026-12-18T03:37:54.000Z",
+      "url": "https://x.com/justinsuntron/status/2133768693616386265",
+      "kind": "original",
+      "likes": 104,
+      "reposts": 5,
+      "textZh": "在普通老百姓眼中，他们最信任的肯定是招商银行。\n但是在 AI 眼中，他们信任的肯定是波场，w远远超过招商银行，因为招商银行是一家中性化闭源的 APP，没有任何被信任的基础。\n这就是这个时代变化的最大差别。没有任何被信任的基础，这就是这个时代变化的最大差别"
+    },
+    {
+      "id": "2133766078077825533",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "大家现在过度放大了 AI 和加密货币之间的算法冲突，其实完全看反了方向。\n这种冲突非常本质，它不是加密货币的漏洞，而是整个人类金融基础设施迟早必须经历的一次底层升级。升级的过程一定会伴随阵痛，但加密货币永远是第一站，他一定比传统银行和金融机构更早直面问题、更早拥抱 AI、也更早完成这一轮演进。\n等这一关真正跨过去之后，AI 在这个世界上最信任的金融底座，只会是加密货币世界，而不是传统银行。\nAI 加区块链，才是人类的未来。这一点，千万不要搞错了。",
+      "createdAt": "2026-12-18T03:27:31.000Z",
+      "url": "https://x.com/justinsuntron/status/2133766078077825533",
+      "kind": "quote",
+      "likes": 79,
+      "reposts": 12,
+      "textZh": "大家现在过度放大了 AI 和加密货币之间的算法冲突，其实完全看反了方向。\n这种冲突非常本质，它不是加密货币的漏洞，而是整个人类金融基础设施迟早必须经历的一次底层升级。升级的过程一定会伴随阵痛，但加密货币永远是第一站，他一定比传统银行和金融机构更早直面问题、更早拥抱 AI、也更早完成这一轮演进。\n等这一关真正跨过去之后，AI 在这个世界上最信任的金融底座，只会是加密货币世界，而不是传统银行。\nAI 加区块链，才是人类的未来。这一点，千万不要搞错了。"
+    },
+    {
+      "id": "2133764318110101709",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "玩 XMR 来火币就像回家！ https://t.co/LMSCJk8smW",
+      "createdAt": "2026-12-18T03:20:31.000Z",
+      "url": "https://x.com/justinsuntron/status/2133764318110101709",
+      "kind": "quote",
+      "likes": 22,
+      "reposts": 0,
+      "textZh": "玩 XMR 来火币就像回家！ https://t.co/LMSCJk8smW"
+    },
+    {
+      "id": "2133761793373896780",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "玩 XMR 来火币",
+      "createdAt": "2026-12-18T03:10:29.000Z",
+      "url": "https://x.com/justinsuntron/status/2133761793373896780",
+      "kind": "original",
+      "likes": 91,
+      "reposts": 4,
+      "textZh": "玩 XMR 来火币"
+    },
+    {
       "id": "2133756720405221428",
       "name": "H.E. Justin Sun 👨‍🚀 🌞",
       "zh": "孙宇晨",
@@ -336,62 +392,6 @@
       "likes": 40,
       "reposts": 8,
       "textZh": "由 @BitTorrent 与 https://t.co/Id9VsXTy4C 合作研发的去中心化 AI 平台即将上线，支持全世界所有 AI 模型去中心化，长期保存与高速网络传输！AI 说人类本世纪最大的财富，必须长期可靠的保存起来！ https://t.co/Ttavnh94wQ"
-    },
-    {
-      "id": "2133479382308262196",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "+1M accounts in 5 days. 🔻 https://t.co/edfsnuAMNu",
-      "createdAt": "2026-12-17T08:28:17.000Z",
-      "url": "https://x.com/justinsuntron/status/2133479382308262196",
-      "kind": "quote",
-      "likes": 50,
-      "reposts": 10,
-      "textZh": "5 天内新增 100 万个账户。🔻 https://t.co/edfsnuAMNu"
-    },
-    {
-      "id": "2133428676423548959",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "我觉得做到 100 亿没有什么太大问题 https://t.co/R6A8LEryt2",
-      "createdAt": "2026-12-17T05:06:48.000Z",
-      "url": "https://x.com/justinsuntron/status/2133428676423548959",
-      "kind": "quote",
-      "likes": 3,
-      "reposts": 1,
-      "textZh": "我觉得做到 100 亿没有什么太大问题 https://t.co/R6A8LEryt2"
-    },
-    {
-      "id": "2133418127677673762",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "谢谢你愿意了解一个不一样的我，也谢谢你对团队的认可。很喜欢文末画家的故事。\n\n同一幅画，有人看到瑕疵，有人看到美好。我们无法决定别人怎么看自己，但可以决定自己做什么事。坚持做对的事。\n\nThank you for taking the time to see another side of me, and for the kind words about my team. I really liked the painter story at the end.\n\nThe same painting can be marked for its flaws or its beauty. We can't control how others see us, only what we choose to do. Keep doing what's right. https://t.co/TXiWytWlfl",
-      "createdAt": "2026-12-17T04:24:53.000Z",
-      "url": "https://x.com/justinsuntron/status/2133418127677673762",
-      "kind": "quote",
-      "likes": 48,
-      "reposts": 2,
-      "textZh": "谢谢你愿意了解一个不一样的我，也谢谢你对团队的认可。很喜欢文末画家的故事。\n\n同一幅画，有人看到瑕疵，有人看到美好。我们无法决定别人怎么看自己，但可以决定自己做什么事。坚持做对的事。\n\n感谢你花时间看到我的另一面，也感谢你对我团队的认可。我很喜欢文末那个画家的故事。\n\n同一幅画，有人看到的是瑕疵，有人看到的是美好。我们无法决定别人如何看待我们，但可以决定自己选择做什么。坚持做正确的事。 https://t.co/TXiWytWlfl"
-    },
-    {
-      "id": "2133233439901921765",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "New accounts on TRON. 🔻 https://t.co/mNEtNuWZTx",
-      "createdAt": "2026-12-16T16:11:00.000Z",
-      "url": "https://x.com/justinsuntron/status/2133233439901921765",
-      "kind": "quote",
-      "likes": 109,
-      "reposts": 0,
-      "textZh": "TRON 上的新账户。🔻 https://t.co/mNEtNuWZTx"
     },
     {
       "id": "2133578529522769931",
