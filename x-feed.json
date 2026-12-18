@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-18T10:06:08+08:00",
+  "asOf": "2026-12-18T11:11:35+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,20 @@
   ],
   "posts": [
     {
+      "id": "2133749787044540649",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "SpaceX and I will donate incremental shares every month as more parents activate their kids’ accounts https://t.co/kmXTqadRHo",
+      "createdAt": "2026-12-18T02:22:47.000Z",
+      "url": "https://x.com/elonmusk/status/2133749787044540649",
+      "kind": "quote",
+      "likes": 6314,
+      "reposts": 0,
+      "textZh": "随着越来越多的父母激活孩子的账户，SpaceX 和我将每月捐出新增的股份 https://t.co/kmXTqadRHo"
+    },
+    {
       "id": "2133743674165182500",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -168,20 +182,6 @@
       "likes": 2680,
       "reposts": 0,
       "textZh": "https://t.co/4R5w2el9vl"
-    },
-    {
-      "id": "2133421375905992822",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "💯 https://t.co/woclqTRl15",
-      "createdAt": "2026-12-17T04:37:47.000Z",
-      "url": "https://x.com/elonmusk/status/2133421375905992822",
-      "kind": "quote",
-      "likes": 1368,
-      "reposts": 0,
-      "textZh": "💯 https://t.co/woclqTRl15"
     },
     {
       "id": "2133727648056840367",
@@ -296,6 +296,20 @@
       "textZh": "转发 @realDonaldTrump：致伟大的阿拉巴马州人民，请出去投票支持这些伟大的爱国者！他们获得了我完全而彻底的支持……"
     },
     {
+      "id": "2133756720405221428",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "完全同意 https://t.co/EMdWzCIDNu",
+      "createdAt": "2026-12-18T02:50:20.000Z",
+      "url": "https://x.com/justinsuntron/status/2133756720405221428",
+      "kind": "quote",
+      "likes": 21,
+      "reposts": 0,
+      "textZh": "完全同意 https://t.co/EMdWzCIDNu"
+    },
+    {
       "id": "2133729122702807528",
       "name": "H.E. Justin Sun 👨‍🚀 🌞",
       "zh": "孙宇晨",
@@ -378,20 +392,6 @@
       "likes": 109,
       "reposts": 0,
       "textZh": "TRON 上的新账户。🔻 https://t.co/mNEtNuWZTx"
-    },
-    {
-      "id": "2133183859768570300",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "Open-weight models, peer to peer. https://t.co/bCvbPUul4t",
-      "createdAt": "2026-12-16T12:53:59.000Z",
-      "url": "https://x.com/justinsuntron/status/2133183859768570300",
-      "kind": "quote",
-      "likes": 30,
-      "reposts": 5,
-      "textZh": "开源权重模型，点对点。 https://t.co/bCvbPUul4t"
     },
     {
       "id": "2133578529522769931",
