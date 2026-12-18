@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-18T12:02:09+08:00",
+  "asOf": "2026-12-18T13:03:59+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,34 @@
   ],
   "posts": [
     {
+      "id": "2133784622580527429",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Try it out! @Bot https://t.co/fehAutk03N",
+      "createdAt": "2026-12-18T04:41:12.000Z",
+      "url": "https://x.com/elonmusk/status/2133784622580527429",
+      "kind": "quote",
+      "likes": 870,
+      "reposts": 0,
+      "textZh": "试试看！@Bot https://t.co/fehAutk03N"
+    },
+    {
+      "id": "2133783773720330638",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "At the G20 https://t.co/lWW60tIGok",
+      "createdAt": "2026-12-18T04:37:50.000Z",
+      "url": "https://x.com/elonmusk/status/2133783773720330638",
+      "kind": "quote",
+      "likes": 2435,
+      "reposts": 0,
+      "textZh": "在 G20 峰会 https://t.co/lWW60tIGok"
+    },
+    {
       "id": "2133763730282536970",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -154,34 +182,6 @@
       "likes": 2500,
       "reposts": 0,
       "textZh": "是的 https://t.co/aR9rbpfpTN"
-    },
-    {
-      "id": "2133699885652447513",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Congratulations, Tesla Megapack team! https://t.co/u4Oy9RkQLc",
-      "createdAt": "2026-12-17T23:04:29.000Z",
-      "url": "https://x.com/elonmusk/status/2133699885652447513",
-      "kind": "quote",
-      "likes": 3577,
-      "reposts": 0,
-      "textZh": "祝贺 Tesla Megapack 团队！ https://t.co/u4Oy9RkQLc"
-    },
-    {
-      "id": "2133653537037099196",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "SpaceX shares will be distributed a few days before Christmas https://t.co/fJQVaTIPTn",
-      "createdAt": "2026-12-17T20:00:19.000Z",
-      "url": "https://x.com/elonmusk/status/2133653537037099196",
-      "kind": "quote",
-      "likes": 17849,
-      "reposts": 0,
-      "textZh": "SpaceX 股票将在圣诞节前几天发放 https://t.co/fJQVaTIPTn"
     },
     {
       "id": "2133727648056840367",
@@ -688,6 +688,20 @@
       "textZh": "据我粗浅的认知，我认为 $ANT 不像 $GOOGL $META 有自己的生态和应用场景。所以在 to C 的层面，它无法与这两家科技巨头竞争。它的主要场景还是 to B，或是与政府合作。因此，Anthropic 的生意是有天花板的。\n\n在我看来，AI 未来会像水电煤一样成为一种公用事业，不同厂商模型之间的差距微乎其微，甚至有可能完全免费。Anthropic 或 OpenAI 此时享受着高科技的估值，可能在 10 年以后像电力公司一样，将不再有人问津。\n\n我的看法，如果要投 AI 方面的公司，还是应该投像 Google、Meta 这类有深厚的用户基础、有自己完整生态链的企业。对于普通投资者来说，我们不一定搞得清楚其中的奥妙，所以投 $QQQ 是最简单的方式。"
     },
     {
+      "id": "2133774793975685617",
+      "name": "JackYi",
+      "zh": "JackYi",
+      "username": "Jackyi_ld",
+      "accountId": "Jackyi_ld",
+      "text": "比特币最终涨到多少很难预测，下一轮牛市行情涨到20万左右问题不大，所以熊市阶梯式往下抄底定投，收益回报风险比是非常不错的，同时牛市来临的时刻，右侧做点操作还是最佳投资资产之一，但是已经不合适再All IN加密资产了，现在全球资产都在链上交易，还有很多火箭式增长的AI股机会。",
+      "createdAt": "2026-12-18T04:02:09.000Z",
+      "url": "https://x.com/Jackyi_ld/status/2133774793975685617",
+      "kind": "original",
+      "likes": 38,
+      "reposts": 2,
+      "textZh": "比特币最终涨到多少很难预测，下一轮牛市行情涨到20万左右问题不大，所以熊市阶梯式往下抄底定投，收益回报风险比是非常不错的，同时牛市来临的时刻，右侧做点操作还是最佳投资资产之一，但是已经不合适再All IN加密资产了，现在全球资产都在链上交易，还有很多火箭式增长的AI股机会。"
+    },
+    {
       "id": "2133553025335890113",
       "name": "JackYi",
       "zh": "JackYi",
@@ -770,20 +784,6 @@
       "likes": 83,
       "reposts": 3,
       "textZh": "加息落地后，预期还有2到3次加息，并且2028年才可能降息，就像我们说的，加息周期下的流动性危机，坚持现金策略➕跌多做短反弹。其实现在已经失去了技术分析的意义，目前的流动性盘面下，市场随时可能被操纵，首要原则是不亏钱。我们在86反复喊回调，以及6万多喊现金策略，现在看就像是一场生死逃脱的劫后余生。同时还是建议大家一半资金和精力配置在AI领域，选择大于努力，一个ANT市值相当于BTC，虽然我们依旧看好新一轮牛市20万左右，但是单一资产风险过大，并且机会远不如AI。AI安全机构GCSA曾对宇树科技发现漏洞并且得到宇树响应修复，AI和具身领域的安全，数据是核心。"
-    },
-    {
-      "id": "2129245305447305670",
-      "name": "JackYi",
-      "zh": "JackYi",
-      "username": "Jackyi_ld",
-      "accountId": "Jackyi_ld",
-      "text": "最近一直说现金策略，核心是判定美股未回调完成，远没想到BTC在AI恐慌前这么大快速跌幅，虽然是一场近期不会发生的事，但是BTC的价值在于共识和信心，现在AI攻破的不是密码学，是共识和信心。至于抄底，原本预计的3万6～4万1底部区间，问题是后面有：美股进一步回调，民主党1月上台，AI继续挤泡沫和去杠杆，加息周期还在继续，美债风险持续增大。所以我们还是认为保持现金策略，顶多做超跌反弹。不需要去预测底部，我们相信会有确定性的时机，以及依旧看好新一轮牛市BTC创新高，这次和312，FTX倒闭那2次熊市没太大区别，加密也会在AI危机到来之前彻底升级解决这个隐患。",
-      "createdAt": "2026-12-05T16:03:34.000Z",
-      "url": "https://x.com/Jackyi_ld/status/2129245305447305670",
-      "kind": "original",
-      "likes": 189,
-      "reposts": 10,
-      "textZh": "最近一直说现金策略，核心是判定美股未回调完成，远没想到BTC在AI恐慌前这么大快速跌幅，虽然是一场近期不会发生的事，但是BTC的价值在于共识和信心，现在AI攻破的不是密码学，是共识和信心。至于抄底，原本预计的3万6～4万1底部区间，问题是后面有：美股进一步回调，民主党1月上台，AI继续挤泡沫和去杠杆，加息周期还在继续，美债风险持续增大。所以我们还是认为保持现金策略，顶多做超跌反弹。不需要去预测底部，我们相信会有确定性的时机，以及依旧看好新一轮牛市BTC创新高，这次和312，FTX倒闭那2次熊市没太大区别，加密也会在AI危机到来之前彻底升级解决这个隐患。"
     }
   ]
 }
