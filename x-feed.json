@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-18T16:08:58+08:00",
+  "asOf": "2026-12-18T18:05:09+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -296,6 +296,20 @@
       "textZh": "转发 @realDonaldTrump：致伟大的阿拉巴马州人民，请出去投票支持这些伟大的爱国者！他们获得了我完全而彻底的支持……"
     },
     {
+      "id": "2133863612620083401",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": ".@deepseek_ai is No.1 https://t.co/85kDWYPXa4",
+      "createdAt": "2026-12-18T09:55:05.000Z",
+      "url": "https://x.com/justinsuntron/status/2133863612620083401",
+      "kind": "quote",
+      "likes": 16,
+      "reposts": 1,
+      "textZh": ".@deepseek_ai 是第一名 https://t.co/85kDWYPXa4"
+    },
+    {
       "id": "2133820904513909095",
       "name": "H.E. Justin Sun 👨‍🚀 🌞",
       "zh": "孙宇晨",
@@ -378,20 +392,6 @@
       "likes": 22,
       "reposts": 0,
       "textZh": "玩 XMR 来火币就像回家！ https://t.co/LMSCJk8smW"
-    },
-    {
-      "id": "2133761793373896780",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "玩 XMR 来火币",
-      "createdAt": "2026-12-18T03:10:29.000Z",
-      "url": "https://x.com/justinsuntron/status/2133761793373896780",
-      "kind": "original",
-      "likes": 91,
-      "reposts": 4,
-      "textZh": "玩 XMR 来火币"
     },
     {
       "id": "2133578529522769931",
