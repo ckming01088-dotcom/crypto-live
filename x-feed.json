@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-18T09:07:43+08:00",
+  "asOf": "2026-12-18T10:06:08+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,34 @@
   ],
   "posts": [
     {
+      "id": "2133743674165182500",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Starship Super Heavy on the new launchpad at the Cape in Florida https://t.co/3ZJ0yNaCBx",
+      "createdAt": "2026-12-18T01:58:29.000Z",
+      "url": "https://x.com/elonmusk/status/2133743674165182500",
+      "kind": "quote",
+      "likes": 1353,
+      "reposts": 0,
+      "textZh": "Starship 超重型助推器位于佛罗里达州卡纳维拉尔角的新发射台上 https://t.co/3ZJ0yNaCBx"
+    },
+    {
+      "id": "2133743338071212488",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Grok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet a leading model.\n\nGrok 1.8T, which is looped and has much improved data, finishes training next week, then moves to RL and releases in about 3 or 4 weeks as Grok 4.9. All signs suggest it will be strong. \n\nGrok 3.6T (looped) starts training on Christmas Eve. I would be surprised if it is not frontier competitive.\n\nOur C++ stack is driving the model production line well.",
+      "createdAt": "2026-12-18T01:57:09.000Z",
+      "url": "https://x.com/elonmusk/status/2133743338071212488",
+      "kind": "original",
+      "likes": 1236,
+      "reposts": 0,
+      "textZh": "Grok 1.7T 正在进行强化学习，下周将以 Grok 4.8 的名称发布。相比 Grok 4.7 有重大提升，但还不是领先的模型。\n\nGrok 1.8T 采用了循环结构，数据也有很大改进，下周完成训练，随后进入强化学习，大约 3 到 4 周后以 Grok 4.9 的名称发布。种种迹象表明它会很强。\n\nGrok 3.6T（循环结构）将在平安夜开始训练。如果它不能在前沿水平上具备竞争力，我会很惊讶。\n\n我们的 C++ 技术栈很好地支撑着模型生产线。"
+    },
+    {
       "id": "2133719528102383956",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -154,34 +182,6 @@
       "likes": 1368,
       "reposts": 0,
       "textZh": "💯 https://t.co/woclqTRl15"
-    },
-    {
-      "id": "2133420759271997677",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Looks like @USTreasury will most likely distribute the shares on Tuesday https://t.co/tXDLIbIihi",
-      "createdAt": "2026-12-17T04:35:20.000Z",
-      "url": "https://x.com/elonmusk/status/2133420759271997677",
-      "kind": "quote",
-      "likes": 3433,
-      "reposts": 0,
-      "textZh": "看起来 @USTreasury 很可能在周二发放这些股票 https://t.co/tXDLIbIihi"
-    },
-    {
-      "id": "2133371382042120486",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Bureaucracy is essentially entropy https://t.co/RiwB3OmkUN",
-      "createdAt": "2026-12-17T01:19:08.000Z",
-      "url": "https://x.com/elonmusk/status/2133371382042120486",
-      "kind": "quote",
-      "likes": 3846,
-      "reposts": 0,
-      "textZh": "官僚体制本质上就是熵 https://t.co/RiwB3OmkUN"
     },
     {
       "id": "2133727648056840367",
