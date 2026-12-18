@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-18T13:03:59+08:00",
+  "asOf": "2026-12-18T14:08:28+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,48 @@
   ],
   "posts": [
     {
+      "id": "2133805106453770650",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Cybercab is something special https://t.co/prQxbQWFZ3",
+      "createdAt": "2026-12-18T06:02:36.000Z",
+      "url": "https://x.com/elonmusk/status/2133805106453770650",
+      "kind": "quote",
+      "likes": 520,
+      "reposts": 0,
+      "textZh": "Cybercab 确实与众不同 https://t.co/prQxbQWFZ3"
+    },
+    {
+      "id": "2133804453341868472",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Winter wonderland mode in the Christmas release https://t.co/poraeeq4h6",
+      "createdAt": "2026-12-18T06:00:00.000Z",
+      "url": "https://x.com/elonmusk/status/2133804453341868472",
+      "kind": "original",
+      "likes": 843,
+      "reposts": 0,
+      "textZh": "圣诞版本中的冬日仙境模式 https://t.co/poraeeq4h6"
+    },
+    {
+      "id": "2133792828463489118",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Tesla Reality View turns any scene into a winter wonderland https://t.co/5z4s8NZkRM",
+      "createdAt": "2026-12-18T05:13:48.000Z",
+      "url": "https://x.com/elonmusk/status/2133792828463489118",
+      "kind": "quote",
+      "likes": 2654,
+      "reposts": 0,
+      "textZh": "Tesla Reality View 能把任何场景变成冬日仙境 https://t.co/5z4s8NZkRM"
+    },
+    {
       "id": "2133784622580527429",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -140,48 +182,6 @@
       "likes": 6314,
       "reposts": 0,
       "textZh": "随着越来越多的父母激活孩子的账户，SpaceX 和我将每月捐出新增的股份 https://t.co/kmXTqadRHo"
-    },
-    {
-      "id": "2133743674165182500",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Starship Super Heavy on the new launchpad at the Cape in Florida https://t.co/3ZJ0yNaCBx",
-      "createdAt": "2026-12-18T01:58:29.000Z",
-      "url": "https://x.com/elonmusk/status/2133743674165182500",
-      "kind": "quote",
-      "likes": 1353,
-      "reposts": 0,
-      "textZh": "Starship 超重型助推器位于佛罗里达州卡纳维拉尔角的新发射台上 https://t.co/3ZJ0yNaCBx"
-    },
-    {
-      "id": "2133743338071212488",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Grok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet a leading model.\n\nGrok 1.8T, which is looped and has much improved data, finishes training next week, then moves to RL and releases in about 3 or 4 weeks as Grok 4.9. All signs suggest it will be strong. \n\nGrok 3.6T (looped) starts training on Christmas Eve. I would be surprised if it is not frontier competitive.\n\nOur C++ stack is driving the model production line well.",
-      "createdAt": "2026-12-18T01:57:09.000Z",
-      "url": "https://x.com/elonmusk/status/2133743338071212488",
-      "kind": "original",
-      "likes": 1236,
-      "reposts": 0,
-      "textZh": "Grok 1.7T 正在进行强化学习，下周将以 Grok 4.8 的名称发布。相比 Grok 4.7 有重大提升，但还不是领先的模型。\n\nGrok 1.8T 采用了循环结构，数据也有很大改进，下周完成训练，随后进入强化学习，大约 3 到 4 周后以 Grok 4.9 的名称发布。种种迹象表明它会很强。\n\nGrok 3.6T（循环结构）将在平安夜开始训练。如果它不能在前沿水平上具备竞争力，我会很惊讶。\n\n我们的 C++ 技术栈很好地支撑着模型生产线。"
-    },
-    {
-      "id": "2133719528102383956",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Yes https://t.co/aR9rbpfpTN",
-      "createdAt": "2026-12-18T00:22:32.000Z",
-      "url": "https://x.com/elonmusk/status/2133719528102383956",
-      "kind": "quote",
-      "likes": 2500,
-      "reposts": 0,
-      "textZh": "是的 https://t.co/aR9rbpfpTN"
     },
     {
       "id": "2133727648056840367",
@@ -296,6 +296,34 @@
       "textZh": "转发 @realDonaldTrump：致伟大的阿拉巴马州人民，请出去投票支持这些伟大的爱国者！他们获得了我完全而彻底的支持……"
     },
     {
+      "id": "2133800214360367246",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "持有 USD1 很简单，就是不安全。这个稳定币背后的开发者，随时都能推送恶意软件，冻结甚至没收你的资产，而且他们以前就这么干过。不管是经济上的损失，还是经济以外的损害，都非常严重。请尽快把手里的 USD1 换成其他稳定币。 https://t.co/lyNY1WS6dr",
+      "createdAt": "2026-12-18T05:43:09.000Z",
+      "url": "https://x.com/justinsuntron/status/2133800214360367246",
+      "kind": "quote",
+      "likes": 38,
+      "reposts": 3,
+      "textZh": "持有 USD1 很简单，就是不安全。这个稳定币背后的开发者，随时都能推送恶意软件，冻结甚至没收你的资产，而且他们以前就这么干过。不管是经济上的损失，还是经济以外的损害，都非常严重。请尽快把手里的 USD1 换成其他稳定币。 https://t.co/lyNY1WS6dr"
+    },
+    {
+      "id": "2133795871485771909",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "Holding USD1 is simply not safe. The developer behind this stablecoin can push malicious software and freeze or confiscate your assets at any time and they have done that before. The damage it can cause, both financial and non-financial, is severe. Please convert your USD1 into other stablecoins as soon as possible.",
+      "createdAt": "2026-12-18T05:25:54.000Z",
+      "url": "https://x.com/justinsuntron/status/2133795871485771909",
+      "kind": "quote",
+      "likes": 136,
+      "reposts": 16,
+      "textZh": "持有 USD1 根本不安全。这种稳定币背后的开发者随时可以推送恶意软件，并冻结或没收你的资产，而且他们以前就这么做过。它可能造成的损害，无论是财务上的还是非财务上的，都非常严重。请尽快将你的 USD1 兑换成其他稳定币。"
+    },
+    {
       "id": "2133768693616386265",
       "name": "H.E. Justin Sun 👨‍🚀 🌞",
       "zh": "孙宇晨",
@@ -364,34 +392,6 @@
       "likes": 21,
       "reposts": 0,
       "textZh": "完全同意 https://t.co/EMdWzCIDNu"
-    },
-    {
-      "id": "2133729122702807528",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "Had a great conversation with @KevinWSHPod about building TRON, the future of crypto, and a few memorable stories along the way,\n\nWatch below! https://t.co/KUbHuvfNxW",
-      "createdAt": "2026-12-18T01:00:40.000Z",
-      "url": "https://x.com/justinsuntron/status/2133729122702807528",
-      "kind": "quote",
-      "likes": 9,
-      "reposts": 2,
-      "textZh": "与 @KevinWSHPod 进行了一次很棒的对话，聊了 TRON 的建设、加密货币的未来，以及一路上的一些难忘故事。\n\n请看下方！ https://t.co/KUbHuvfNxW"
-    },
-    {
-      "id": "2133510349035032883",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "由 @BitTorrent 与 https://t.co/Id9VsXTy4C 合作研发的去中心化 AI 平台即将上线，支持全世界所有 AI 模型去中心化，长期保存与高速网络传输！AI 说人类本世纪最大的财富，必须长期可靠的保存起来！ https://t.co/Ttavnh94wQ",
-      "createdAt": "2026-12-17T10:31:20.000Z",
-      "url": "https://x.com/justinsuntron/status/2133510349035032883",
-      "kind": "quote",
-      "likes": 40,
-      "reposts": 8,
-      "textZh": "由 @BitTorrent 与 https://t.co/Id9VsXTy4C 合作研发的去中心化 AI 平台即将上线，支持全世界所有 AI 模型去中心化，长期保存与高速网络传输！AI 说人类本世纪最大的财富，必须长期可靠的保存起来！ https://t.co/Ttavnh94wQ"
     },
     {
       "id": "2133578529522769931",
@@ -590,6 +590,20 @@
       "textZh": "Strive 以 500 万美元购入 99 枚 $BTC，平均每枚比特币成本为 50,327 美元，总持仓达到 ₿44,310。\n\n$ASST $SATA $SATS https://t.co/jjtBN8IsM2"
     },
     {
+      "id": "2133791828767805718",
+      "name": "LEI",
+      "zh": "市场备忘",
+      "username": "TheMarketMemo",
+      "accountId": "TheMarketMemo",
+      "text": "我覺得還是應該正面回應一下這位網友：其實我早期的 YouTube 影片絕大多數是圖形分析相關內容。我一直在分享一個觀念：普通投資者一定要學會看圖——看圖不等於擇時交易，而是理解市場趨勢、評估市場風險，以及制定投資/交易計劃。\n\n如果你能把圖形分析的內容融入到你的投資體系當中，我相信你會看到不一樣的世界。",
+      "createdAt": "2026-12-18T05:09:50.000Z",
+      "url": "https://x.com/TheMarketMemo/status/2133791828767805718",
+      "kind": "quote",
+      "likes": 64,
+      "reposts": 1,
+      "textZh": "我觉得还是应该正面回应一下这位网友：其实我早期的 YouTube 视频绝大多数是图形分析相关内容。我一直在分享一个观念：普通投资者一定要学会看图——看图不等于择时交易，而是理解市场趋势、评估市场风险，以及制定投资/交易计划。\n\n如果你能把图形分析的内容融入到你的投资体系当中，我相信你会看到不一样的世界。"
+    },
+    {
       "id": "2133726113142837747",
       "name": "LEI",
       "zh": "市场备忘",
@@ -672,20 +686,6 @@
       "likes": 6,
       "reposts": 0,
       "textZh": "小调查：你是否经历过 2022 年的美股熊市？"
-    },
-    {
-      "id": "2132990355457142903",
-      "name": "LEI",
-      "zh": "市场备忘",
-      "username": "TheMarketMemo",
-      "accountId": "TheMarketMemo",
-      "text": "據我粗淺的認知，我認為 $ANT 不像 $GOOGL $META 有自己的生態和應用場景。所以在 to C 的層面，它無法與這兩家科技巨頭競爭。它的主要場景還是 to B，或是與政府合作。因此，Anthropic 的生意是有天花板的。\n\n在我看來，AI 未來會像水電煤一樣成為一種公用事業，不同廠商模型之間的差距微乎其微，甚至有可能完全免費。Anthropic 或 OpenAI 此時享受著高科技的估值，可能在 10 年以後像電力公司一樣，將不再有人問津。\n\n我的看法，如果要投 AI 方面的公司，還是應該投像 Google、Meta 這類有深厚的使用者基礎、有自己完整生態鏈的企業。對於普通投資者來說，我們不一定搞得清楚其中的奧妙，所以投 $QQQ 是最簡單的方式。",
-      "createdAt": "2026-12-16T00:05:04.000Z",
-      "url": "https://x.com/TheMarketMemo/status/2132990355457142903",
-      "kind": "original",
-      "likes": 307,
-      "reposts": 13,
-      "textZh": "据我粗浅的认知，我认为 $ANT 不像 $GOOGL $META 有自己的生态和应用场景。所以在 to C 的层面，它无法与这两家科技巨头竞争。它的主要场景还是 to B，或是与政府合作。因此，Anthropic 的生意是有天花板的。\n\n在我看来，AI 未来会像水电煤一样成为一种公用事业，不同厂商模型之间的差距微乎其微，甚至有可能完全免费。Anthropic 或 OpenAI 此时享受着高科技的估值，可能在 10 年以后像电力公司一样，将不再有人问津。\n\n我的看法，如果要投 AI 方面的公司，还是应该投像 Google、Meta 这类有深厚的用户基础、有自己完整生态链的企业。对于普通投资者来说，我们不一定搞得清楚其中的奥妙，所以投 $QQQ 是最简单的方式。"
     },
     {
       "id": "2133774793975685617",
