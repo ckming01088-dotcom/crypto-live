@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-17T21:07:27+08:00",
+  "asOf": "2026-12-18T08:07:22+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,34 @@
   ],
   "posts": [
     {
+      "id": "2133699885652447513",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Congratulations, Tesla Megapack team! https://t.co/u4Oy9RkQLc",
+      "createdAt": "2026-12-17T23:04:29.000Z",
+      "url": "https://x.com/elonmusk/status/2133699885652447513",
+      "kind": "quote",
+      "likes": 3577,
+      "reposts": 0,
+      "textZh": "祝贺 Tesla Megapack 团队！ https://t.co/u4Oy9RkQLc"
+    },
+    {
+      "id": "2133653537037099196",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "SpaceX shares will be distributed a few days before Christmas https://t.co/fJQVaTIPTn",
+      "createdAt": "2026-12-17T20:00:19.000Z",
+      "url": "https://x.com/elonmusk/status/2133653537037099196",
+      "kind": "quote",
+      "likes": 17849,
+      "reposts": 0,
+      "textZh": "SpaceX 股票将在圣诞节前几天发放 https://t.co/fJQVaTIPTn"
+    },
+    {
       "id": "2133467204968669661",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -154,34 +182,6 @@
       "likes": 1963,
       "reposts": 0,
       "textZh": "有意思的分析。\n\n但人应当始终假定失败才是默认结果，以免陷入自满和理所当然。https://t.co/gft1CWUAvu"
-    },
-    {
-      "id": "2133269709105860750",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "The world in 2027 will be even wilder https://t.co/wi1detm56c",
-      "createdAt": "2026-12-16T18:35:07.000Z",
-      "url": "https://x.com/elonmusk/status/2133269709105860750",
-      "kind": "quote",
-      "likes": 15346,
-      "reposts": 0,
-      "textZh": "2027 年的世界会更加疯狂 https://t.co/wi1detm56c"
-    },
-    {
-      "id": "2133264056345878737",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Neuralink https://t.co/KznPBG9xpC",
-      "createdAt": "2026-12-16T18:12:39.000Z",
-      "url": "https://x.com/elonmusk/status/2133264056345878737",
-      "kind": "quote",
-      "likes": 3170,
-      "reposts": 0,
-      "textZh": "Neuralink https://t.co/KznPBG9xpC"
     },
     {
       "id": "2133544109201903781",
@@ -394,6 +394,20 @@
       "textZh": "波场稳定币仍然呈现出高速增长态势 https://t.co/lHWMLHHAoO"
     },
     {
+      "id": "2133578529522769931",
+      "name": "Michael Saylor",
+      "zh": "Saylor",
+      "username": "saylor",
+      "accountId": "saylor",
+      "text": "They’ll remember who stayed. https://t.co/7OnLDWOun8",
+      "createdAt": "2026-12-17T15:02:16.000Z",
+      "url": "https://x.com/saylor/status/2133578529522769931",
+      "kind": "original",
+      "likes": 3577,
+      "reposts": 362,
+      "textZh": "他们会记住谁留下了。 https://t.co/7OnLDWOun8"
+    },
+    {
       "id": "2133190497514754405",
       "name": "Michael Saylor",
       "zh": "Saylor",
@@ -478,18 +492,18 @@
       "textZh": "那些圆点不会恐慌。https://t.co/GqnjlMSt6T"
     },
     {
-      "id": "2131785263076483517",
-      "name": "Michael Saylor",
-      "zh": "Saylor",
-      "username": "saylor",
-      "accountId": "saylor",
-      "text": "Bitcoin’s elliptic curve cryptography is secure. Continued security is the rational expectation: a break would take an extraordinary leap in capability. The legacy of the Quantum Panic will be new cryptographic options, better security practices, and a stronger Bitcoin network.",
-      "createdAt": "2026-12-12T16:16:28.000Z",
-      "url": "https://x.com/saylor/status/2131785263076483517",
+      "id": "2133613908007243831",
+      "name": "Matt Cole",
+      "zh": "Cole",
+      "username": "ColeMacro",
+      "accountId": "ColeMacro",
+      "text": "Bigger-picture conversation with @bramk on the global economy, the future of the financial system, Bitcoin’s role in that future, AI, open source, and much more.\n\nTIMESTAMPS\n00:00 - Bitcoin drawdown & macro outlook\n06:48 - Quantum fear: COVID 2.0 on steroids\n13:05 - How Strive modeled $40K Bitcoin\n17:56 - Why digital credit is under pressure\n22:03 - A retirement giant offline for 12 days\n23:02 - Declining trust in traditional finance\n27:30 - What is true in a bank database?\n30:51 - Building on sand vs. bedrock\n35:40 - Building a financial system on Bitcoin\n44:02 - The dollar, euro & France\n47:09 - The fiatization of Bitcoin?\n52:00 - Building in public during a bear market\n54:42 - What to do with a massive Bitcoin stack\n58:30 - AI, open source & the stock market\n1:02:29 - Quantum resistance & the coin freeze debate\n1:09:44 - The US government & Satoshi’s coins\n\n$ASST $SATA $SATS https://t.co/ub5MkcvMjp",
+      "createdAt": "2026-12-17T17:22:50.000Z",
+      "url": "https://x.com/ColeMacro/status/2133613908007243831",
       "kind": "original",
-      "likes": 13958,
-      "reposts": 1254,
-      "textZh": "比特币的椭圆曲线密码学是安全的。继续保持安全是合理的预期：要攻破它，需要能力上的非凡飞跃。量子恐慌留下的将是新的密码学选项、更好的安全实践，以及一个更强大的比特币网络。"
+      "likes": 103,
+      "reposts": 19,
+      "textZh": "与 @bramk 进行的一场更宏观的对话，讨论全球经济、金融体系的未来、Bitcoin 在这一未来中的角色、AI、开源等等。\n\n时间轴\n00:00 - Bitcoin 回撤与宏观展望\n06:48 - 量子恐慌：加强版的 COVID 2.0\n13:05 - Strive 如何推演 4 万美元的 Bitcoin\n17:56 - 数字信贷为何承压\n22:03 - 一家退休金巨头离线 12 天\n23:02 - 对传统金融的信任下降\n27:30 - 银行数据库里什么才是真的？\n30:51 - 建在沙地上还是基岩上\n35:40 - 在 Bitcoin 上构建金融体系\n44:02 - 美元、欧元与法国\n47:09 - Bitcoin 的法币化？\n52:00 - 在熊市中公开建设\n54:42 - 如何处置巨量 Bitcoin 持仓\n58:30 - AI、开源与股市\n1:02:29 - 抗量子与冻结币争论\n1:09:44 - 美国政府与中本聪的币\n\n$ASST $SATA $SATS https://t.co/ub5MkcvMjp"
     },
     {
       "id": "2133262953503981777",
@@ -574,20 +588,6 @@
       "likes": 1955,
       "reposts": 226,
       "textZh": "Strive 以 500 万美元购入 99 枚 $BTC，平均每枚比特币成本为 50,327 美元，总持仓达到 ₿44,310。\n\n$ASST $SATA $SATS https://t.co/jjtBN8IsM2"
-    },
-    {
-      "id": "2132143248949051674",
-      "name": "Matt Cole",
-      "zh": "Cole",
-      "username": "ColeMacro",
-      "accountId": "ColeMacro",
-      "text": "Seven effective ways to fight for liberty by protecting open-source AI:\n\n1. Speak up. Make your voice heard, educate people and motivate them to get involved.\n2. Amplify information. Share important reporting, research, and public records.\n3. Use and share open-source models.\n4. Contact elected officials and regulators. Write, call, or visit.\n5. File FOIA or public-records requests about proposed restrictions and related meetings or communications. Share what you find.\n6. Donate to groups defending open source like @joinFinney.\n7. Vote for leaders who defend it. https://t.co/B3BXnRdBS5",
-      "createdAt": "2026-12-13T15:58:58.000Z",
-      "url": "https://x.com/ColeMacro/status/2132143248949051674",
-      "kind": "quote",
-      "likes": 291,
-      "reposts": 38,
-      "textZh": "通过保护开源 AI 来为自由而战的七种有效方法：\n\n1. 发声。让你的声音被听到，教育人们并激励他们参与。\n2. 传播信息。分享重要的报道、研究和公共记录。\n3. 使用并分享开源模型。\n4. 联系民选官员和监管机构。写信、打电话或登门拜访。\n5. 就拟议的限制措施以及相关会议或沟通，提交信息自由或公共记录请求。分享你的发现。\n6. 向捍卫开源的团体捐款，例如 @joinFinney。\n7. 投票给捍卫开源的领导人。 https://t.co/B3BXnRdBS5"
     },
     {
       "id": "2133278570005094887",
@@ -688,6 +688,20 @@
       "textZh": "做投资最重要的一点，就是不投自己不懂的生意。你不懂，就不知道它的风险在哪里。当市场出现风险、股价开始下跌的时候，因为你不懂，还以为下跌是一个买入的机会，这是很可笑的。这样的故事每天都在发生。\n\n老观众都知道，我的教育背景是艺术设计，我自认为我什么行业都不懂，所以我什么股票都不投，我只投 ETF。\n\n承认自己不懂、学会看图，掌握这两样，就可以在股市里立于不败之地。先确保自己不败，然后再去找有胜算的投资机会。\n\n孙子曰：「昔之善战者，先为不可胜，以待敌之可胜。不可胜在己，可胜在敌。」 https://t.co/YrYn9gS583"
     },
     {
+      "id": "2133553025335890113",
+      "name": "JackYi",
+      "zh": "JackYi",
+      "username": "Jackyi_ld",
+      "accountId": "Jackyi_ld",
+      "text": "美股到了下跌趋势中的反弹段，下跌和上涨都不会是一根直线，做反弹段也要保持U本位策略，不指望抄最低点和逃最高点，反弹段不超过1月民主党上台时，到时不管AI和加密都面临各种利空因素，加密更是川普的软肋环节。真正的大抄底投资是某一个极度绝望时刻，目前比特币是一个交易资产而不是投资资产。",
+      "createdAt": "2026-12-17T13:20:55.000Z",
+      "url": "https://x.com/Jackyi_ld/status/2133553025335890113",
+      "kind": "original",
+      "likes": 88,
+      "reposts": 7,
+      "textZh": "美股到了下跌趋势中的反弹段，下跌和上涨都不会是一根直线，做反弹段也要保持U本位策略，不指望抄最低点和逃最高点，反弹段不超过1月民主党上台时，到时不管AI和加密都面临各种利空因素，加密更是川普的软肋环节。真正的大抄底投资是某一个极度绝望时刻，目前比特币是一个交易资产而不是投资资产。"
+    },
+    {
       "id": "2133224997565223331",
       "name": "JackYi",
       "zh": "JackYi",
@@ -770,20 +784,6 @@
       "likes": 189,
       "reposts": 10,
       "textZh": "最近一直说现金策略，核心是判定美股未回调完成，远没想到BTC在AI恐慌前这么大快速跌幅，虽然是一场近期不会发生的事，但是BTC的价值在于共识和信心，现在AI攻破的不是密码学，是共识和信心。至于抄底，原本预计的3万6～4万1底部区间，问题是后面有：美股进一步回调，民主党1月上台，AI继续挤泡沫和去杠杆，加息周期还在继续，美债风险持续增大。所以我们还是认为保持现金策略，顶多做超跌反弹。不需要去预测底部，我们相信会有确定性的时机，以及依旧看好新一轮牛市BTC创新高，这次和312，FTX倒闭那2次熊市没太大区别，加密也会在AI危机到来之前彻底升级解决这个隐患。"
-    },
-    {
-      "id": "2128492532644647233",
-      "name": "JackYi",
-      "zh": "JackYi",
-      "username": "Jackyi_ld",
-      "accountId": "Jackyi_ld",
-      "text": "显然比特币现在是安全的，但是也为行业敲响了警钟，必须团结尽快找到解决方案，以应对AI不可预测的进化恐惧。就像我们最近反复说的，现在处于金融风险和流动性危机宏观环境下，保持现金策略，尝试跌多做反弹也要及时止盈止损，一周前说我们当下的逃点都可能是未来的高点。今天的fud只是加速了这个下跌速度，下跌趋势中你只需要一次最终抄底。我们依旧需要等美股回调到位，泡沫和杠杆清理完成才会迎来真正的底部和宽松放水。",
-      "createdAt": "2026-12-03T14:12:19.000Z",
-      "url": "https://x.com/Jackyi_ld/status/2128492532644647233",
-      "kind": "original",
-      "likes": 94,
-      "reposts": 2,
-      "textZh": "显然比特币现在是安全的，但是也为行业敲响了警钟，必须团结尽快找到解决方案，以应对AI不可预测的进化恐惧。就像我们最近反复说的，现在处于金融风险和流动性危机宏观环境下，保持现金策略，尝试跌多做反弹也要及时止盈止损，一周前说我们当下的逃点都可能是未来的高点。今天的fud只是加速了这个下跌速度，下跌趋势中你只需要一次最终抄底。我们依旧需要等美股回调到位，泡沫和杠杆清理完成才会迎来真正的底部和宽松放水。"
     }
   ]
 }
