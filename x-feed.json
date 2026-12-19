@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-19T16:05:41+08:00",
+  "asOf": "2026-12-19T18:08:26+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -296,6 +296,20 @@
       "textZh": "转发 @realDonaldTrump：致伟大的阿拉巴马州人民，请出去投票支持这些伟大的爱国者！他们获得了我完全而彻底的支持……"
     },
     {
+      "id": "2134225787876499954",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": ".@BAI_AGI https://t.co/jO7ad2k6wy",
+      "createdAt": "2026-12-19T09:54:14.000Z",
+      "url": "https://x.com/justinsuntron/status/2134225787876499954",
+      "kind": "quote",
+      "likes": 20,
+      "reposts": 0,
+      "textZh": ".@BAI_AGI https://t.co/jO7ad2k6wy"
+    },
+    {
       "id": "2134197318606020924",
       "name": "H.E. Justin Sun 👨‍🚀 🌞",
       "zh": "孙宇晨",
@@ -378,20 +392,6 @@
       "likes": 114,
       "reposts": 9,
       "textZh": "人类 AI 的希望！ https://t.co/8bhsvkkmBl"
-    },
-    {
-      "id": "2133953393001705572",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "Bitface is now live! https://t.co/wklnipbK14",
-      "createdAt": "2026-12-18T15:51:50.000Z",
-      "url": "https://x.com/justinsuntron/status/2133953393001705572",
-      "kind": "quote",
-      "likes": 110,
-      "reposts": 11,
-      "textZh": "Bitface 现已上线！ https://t.co/wklnipbK14"
     },
     {
       "id": "2133578529522769931",
