@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-19T14:09:23+08:00",
+  "asOf": "2026-12-19T16:05:41+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,34 @@
   ],
   "posts": [
     {
+      "id": "2134185595442270462",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Yeah https://t.co/FhV19GaCZG",
+      "createdAt": "2026-12-19T07:14:31.000Z",
+      "url": "https://x.com/elonmusk/status/2134185595442270462",
+      "kind": "quote",
+      "likes": 1636,
+      "reposts": 0,
+      "textZh": "是的 https://t.co/FhV19GaCZG"
+    },
+    {
+      "id": "2134184809169829960",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Yes, this is the way https://t.co/i2AleMLiUi",
+      "createdAt": "2026-12-19T07:11:24.000Z",
+      "url": "https://x.com/elonmusk/status/2134184809169829960",
+      "kind": "quote",
+      "likes": 2073,
+      "reposts": 0,
+      "textZh": "是的，就该这么做 https://t.co/i2AleMLiUi"
+    },
+    {
       "id": "2134101691779686578",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -154,34 +182,6 @@
       "likes": 2540,
       "reposts": 0,
       "textZh": "Tesla 的自动驾驶令人惊叹 https://t.co/Cg3m8fNUv6"
-    },
-    {
-      "id": "2134060384978186638",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Neuralink is helping people who have lost the connection from their mind to their body https://t.co/lXMwNaIA8L",
-      "createdAt": "2026-12-18T22:56:59.000Z",
-      "url": "https://x.com/elonmusk/status/2134060384978186638",
-      "kind": "quote",
-      "likes": 4072,
-      "reposts": 0,
-      "textZh": "Neuralink 正在帮助那些大脑与身体之间失去连接的人 https://t.co/lXMwNaIA8L"
-    },
-    {
-      "id": "2134054864523051380",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Starlink Mini V2 with integrated battery is awesome for any travel or hiking around the world https://t.co/f04KPBqqwr",
-      "createdAt": "2026-12-18T22:35:03.000Z",
-      "url": "https://x.com/elonmusk/status/2134054864523051380",
-      "kind": "quote",
-      "likes": 6082,
-      "reposts": 0,
-      "textZh": "内置电池的 Starlink Mini V2 非常适合在世界各地旅行或徒步 https://t.co/f04KPBqqwr"
     },
     {
       "id": "2134149324074520784",
@@ -296,6 +296,34 @@
       "textZh": "转发 @realDonaldTrump：致伟大的阿拉巴马州人民，请出去投票支持这些伟大的爱国者！他们获得了我完全而彻底的支持……"
     },
     {
+      "id": "2134197318606020924",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "BTT 迎来 AI 新时代！ https://t.co/S0t4aW4dKV",
+      "createdAt": "2026-12-19T08:01:06.000Z",
+      "url": "https://x.com/justinsuntron/status/2134197318606020924",
+      "kind": "quote",
+      "likes": 12,
+      "reposts": 0,
+      "textZh": "BTT 迎来 AI 新时代！ https://t.co/S0t4aW4dKV"
+    },
+    {
+      "id": "2134190600509587556",
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "zh": "孙宇晨",
+      "username": "justinsuntron",
+      "accountId": "justinsuntron",
+      "text": "我同意！ https://t.co/f4yuHHwBbj",
+      "createdAt": "2026-12-19T07:34:25.000Z",
+      "url": "https://x.com/justinsuntron/status/2134190600509587556",
+      "kind": "quote",
+      "likes": 33,
+      "reposts": 4,
+      "textZh": "我同意！ https://t.co/f4yuHHwBbj"
+    },
+    {
       "id": "2134166464840261821",
       "name": "H.E. Justin Sun 👨‍🚀 🌞",
       "zh": "孙宇晨",
@@ -364,34 +392,6 @@
       "likes": 110,
       "reposts": 11,
       "textZh": "Bitface 现已上线！ https://t.co/wklnipbK14"
-    },
-    {
-      "id": "2133948788255711259",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "比特脸重磅上线！ https://t.co/0eTfSewbuF",
-      "createdAt": "2026-12-18T15:33:32.000Z",
-      "url": "https://x.com/justinsuntron/status/2133948788255711259",
-      "kind": "quote",
-      "likes": 95,
-      "reposts": 9,
-      "textZh": "比特脸重磅上线！ https://t.co/0eTfSewbuF"
-    },
-    {
-      "id": "2133948590427173137",
-      "name": "H.E. Justin Sun 👨‍🚀 🌞",
-      "zh": "孙宇晨",
-      "username": "justinsuntron",
-      "accountId": "justinsuntron",
-      "text": "Bit Face is now live! https://t.co/SSFMBQY3Xs",
-      "createdAt": "2026-12-18T15:32:45.000Z",
-      "url": "https://x.com/justinsuntron/status/2133948590427173137",
-      "kind": "quote",
-      "likes": 70,
-      "reposts": 7,
-      "textZh": "Bit Face 现已上线！ https://t.co/SSFMBQY3Xs"
     },
     {
       "id": "2133578529522769931",
