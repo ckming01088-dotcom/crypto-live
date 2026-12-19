@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-19T08:10:18+08:00",
+  "asOf": "2026-12-19T10:04:48+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,76 @@
   ],
   "posts": [
     {
+      "id": "2134101691779686578",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Taxpayer subsidies are not needed for Starlink https://t.co/CPVQqN5H3s",
+      "createdAt": "2026-12-19T01:41:07.000Z",
+      "url": "https://x.com/elonmusk/status/2134101691779686578",
+      "kind": "quote",
+      "likes": 1765,
+      "reposts": 0,
+      "textZh": "Starlink 不需要纳税人的补贴 https://t.co/CPVQqN5H3s"
+    },
+    {
+      "id": "2134101567104294932",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Yeah https://t.co/XzdsgpbiR1",
+      "createdAt": "2026-12-19T01:40:37.000Z",
+      "url": "https://x.com/elonmusk/status/2134101567104294932",
+      "kind": "quote",
+      "likes": 987,
+      "reposts": 0,
+      "textZh": "是的 https://t.co/XzdsgpbiR1"
+    },
+    {
+      "id": "2134101343388229731",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Starlink gigabit connectivity will also be in commercial airliners https://t.co/32COOIBgYt",
+      "createdAt": "2026-12-19T01:39:44.000Z",
+      "url": "https://x.com/elonmusk/status/2134101343388229731",
+      "kind": "quote",
+      "likes": 1255,
+      "reposts": 0,
+      "textZh": "Starlink 的千兆网络连接也将应用于商用客机 https://t.co/32COOIBgYt"
+    },
+    {
+      "id": "2134094308823159053",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Creator monetization is getting better https://t.co/zCWiaPyCqw",
+      "createdAt": "2026-12-19T01:11:47.000Z",
+      "url": "https://x.com/elonmusk/status/2134094308823159053",
+      "kind": "quote",
+      "likes": 4244,
+      "reposts": 0,
+      "textZh": "创作者变现正在变得更好 https://t.co/zCWiaPyCqw"
+    },
+    {
+      "id": "2134094124638928985",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Tesla self-driving is incredible https://t.co/Cg3m8fNUv6",
+      "createdAt": "2026-12-19T01:11:03.000Z",
+      "url": "https://x.com/elonmusk/status/2134094124638928985",
+      "kind": "quote",
+      "likes": 2540,
+      "reposts": 0,
+      "textZh": "Tesla 的自动驾驶令人惊叹 https://t.co/Cg3m8fNUv6"
+    },
+    {
       "id": "2134060384978186638",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -112,76 +182,6 @@
       "likes": 6082,
       "reposts": 0,
       "textZh": "内置电池的 Starlink Mini V2 非常适合在世界各地旅行或徒步 https://t.co/f04KPBqqwr"
-    },
-    {
-      "id": "2134042361693143042",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Prices for used Teslas are rising fast. My guess is that a Model S or X with AI4, since they are no longer in production, will ultimately exceed their original price when they were new. \n\nAn original Tesla Roadster in good condition costs more than it did new. https://t.co/r2vftopUjI",
-      "createdAt": "2026-12-18T21:45:22.000Z",
-      "url": "https://x.com/elonmusk/status/2134042361693143042",
-      "kind": "quote",
-      "likes": 8025,
-      "reposts": 0,
-      "textZh": "二手 Tesla 的价格正在快速上涨。我猜，配备 AI4 的 Model S 或 X 由于已经停产，最终价格会超过它们当年的新车售价。\n\n一辆状况良好的初代 Tesla Roadster，价格已经比当年新车时更高。 https://t.co/r2vftopUjI"
-    },
-    {
-      "id": "2134022440145560008",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Cool https://t.co/xnCEJsDKcv",
-      "createdAt": "2026-12-18T20:26:12.000Z",
-      "url": "https://x.com/elonmusk/status/2134022440145560008",
-      "kind": "quote",
-      "likes": 5460,
-      "reposts": 0,
-      "textZh": "酷 https://t.co/xnCEJsDKcv"
-    },
-    {
-      "id": "2133993902692548961",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "In case you’re wondering why Starship is made of stainless steel, which most people normally think of as too heavy for flying objects https://t.co/Md7mla1Xl1",
-      "createdAt": "2026-12-18T18:32:48.000Z",
-      "url": "https://x.com/elonmusk/status/2133993902692548961",
-      "kind": "quote",
-      "likes": 8357,
-      "reposts": 0,
-      "textZh": "如果你好奇为什么 Starship 要用大多数人通常认为对飞行器来说太重的不锈钢来制造 https://t.co/Md7mla1Xl1"
-    },
-    {
-      "id": "2133976424419852688",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "China is the biggest and toughest market in the world https://t.co/vaoSb8ObAX",
-      "createdAt": "2026-12-18T17:23:21.000Z",
-      "url": "https://x.com/elonmusk/status/2133976424419852688",
-      "kind": "quote",
-      "likes": 12901,
-      "reposts": 0,
-      "textZh": "中国是世界上最大、竞争最激烈的市场 https://t.co/vaoSb8ObAX"
-    },
-    {
-      "id": "2133976209784766717",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "This is the right way to view it https://t.co/pCO5VzpIBt",
-      "createdAt": "2026-12-18T17:22:30.000Z",
-      "url": "https://x.com/elonmusk/status/2133976209784766717",
-      "kind": "quote",
-      "likes": 8788,
-      "reposts": 0,
-      "textZh": "这才是看待这件事的正确方式 https://t.co/pCO5VzpIBt"
     },
     {
       "id": "2134071853442551903",
@@ -688,6 +688,20 @@
       "textZh": "小调查：你是否经历过 2022 年的美股熊市？"
     },
     {
+      "id": "2134099868557971869",
+      "name": "JackYi",
+      "zh": "JackYi",
+      "username": "Jackyi_ld",
+      "accountId": "Jackyi_ld",
+      "text": "ANT短时间内翻倍，作为大模型的绝对龙头，赛道收入份额接近一半，按照目前的AI进化速度，绝对有可能成为地球首个十万亿美金级公司，AI领域机会太多了，趋势大于一切。 https://t.co/sIkv3XMoHO",
+      "createdAt": "2026-12-19T01:33:52.000Z",
+      "url": "https://x.com/Jackyi_ld/status/2134099868557971869",
+      "kind": "quote",
+      "likes": 11,
+      "reposts": 2,
+      "textZh": "ANT短时间内翻倍，作为大模型的绝对龙头，赛道收入份额接近一半，按照目前的AI进化速度，绝对有可能成为地球首个十万亿美金级公司，AI领域机会太多了，趋势大于一切。 https://t.co/sIkv3XMoHO"
+    },
+    {
       "id": "2133774793975685617",
       "name": "JackYi",
       "zh": "JackYi",
@@ -770,20 +784,6 @@
       "likes": 24,
       "reposts": 0,
       "textZh": "休息了十多天不看行情，果然生活幸福指数多几级，只有工作的人生是没有意义的。尤其是在目前的大环境下，保持现金策略，等待美股继续回调，顶多博个跌多反弹，还要及时止盈止损。我们最近心有余悸，从86看回调，本来以为最低71抄底，结果中选大输，美股暴跌，从成本上到下都得清，到了6万多更是坚持现金策略了，没想到突然的密码危机，更是杀到了4万1，这中间任何固守抄底，都要被埋了。最近在上海，杭州见一批AI投资人，这四年AI火箭式增长，而加密原地退步，变成了一个纯博弈波动市场，选择大于努力，合理的配置是必选项了。"
-    },
-    {
-      "id": "2130949526114705752",
-      "name": "JackYi",
-      "zh": "JackYi",
-      "username": "Jackyi_ld",
-      "accountId": "Jackyi_ld",
-      "text": "加息落地后，预期还有2到3次加息，并且2028年才可能降息，就像我们说的，加息周期下的流动性危机，坚持现金策略➕跌多做短反弹。其实现在已经失去了技术分析的意义，目前的流动性盘面下，市场随时可能被操纵，首要原则是不亏钱。我们在86反复喊回调，以及6万多喊现金策略，现在看就像是一场生死逃脱的劫后余生。同时还是建议大家一半资金和精力配置在AI领域，选择大于努力，一个ANT市值相当于BTC，虽然我们依旧看好新一轮牛市20万左右，但是单一资产风险过大，并且机会远不如AI。AI安全机构GCSA曾对宇树科技发现漏洞并且得到宇树响应修复，AI和具身领域的安全，数据是核心。",
-      "createdAt": "2026-12-10T08:55:32.000Z",
-      "url": "https://x.com/Jackyi_ld/status/2130949526114705752",
-      "kind": "quote",
-      "likes": 83,
-      "reposts": 3,
-      "textZh": "加息落地后，预期还有2到3次加息，并且2028年才可能降息，就像我们说的，加息周期下的流动性危机，坚持现金策略➕跌多做短反弹。其实现在已经失去了技术分析的意义，目前的流动性盘面下，市场随时可能被操纵，首要原则是不亏钱。我们在86反复喊回调，以及6万多喊现金策略，现在看就像是一场生死逃脱的劫后余生。同时还是建议大家一半资金和精力配置在AI领域，选择大于努力，一个ANT市值相当于BTC，虽然我们依旧看好新一轮牛市20万左右，但是单一资产风险过大，并且机会远不如AI。AI安全机构GCSA曾对宇树科技发现漏洞并且得到宇树响应修复，AI和具身领域的安全，数据是核心。"
     }
   ]
 }
