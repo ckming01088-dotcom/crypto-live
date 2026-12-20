@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-20T08:05:04+08:00",
+  "asOf": "2026-12-20T10:03:01+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -399,7 +399,7 @@
       "zh": "Saylor",
       "username": "saylor",
       "accountId": "saylor",
-      "text": "Stretch () returned 9% over the past year, including dividends, and outperformed all seven ETFs in this comparison. The next closest was  at 4%. https://t.co/PxT1wNmUkS",
+      "text": "Stretch ($STRC) returned 9% over the past year, including dividends, and outperformed all seven ETFs in this comparison. The next closest was $SGOV at 4%. https://t.co/PxT1wNmUkS",
       "createdAt": "2026-12-19T17:27:27.000Z",
       "url": "https://x.com/saylor/status/2134339841882042787",
       "kind": "original",
@@ -590,6 +590,20 @@
       "textZh": "今天，Strive 将 $SATA 的股息率上调 25 个基点至 13.5%。我们讨论了联邦基金利率、信用利差和比特币价格等变量如何影响这些决定，以及 SATA 的利率可能升至多高。\n\n此外还深入分析了经济状况及其对 BTC 的影响。 https://t.co/WLwQ7xIktg"
     },
     {
+      "id": "2134456538228265271",
+      "name": "LEI",
+      "zh": "市场备忘",
+      "username": "TheMarketMemo",
+      "accountId": "TheMarketMemo",
+      "text": "對於當前美股市場的一些看法，節選自最新的對話節目。 https://t.co/LiLbaX5sXo",
+      "createdAt": "2026-12-20T01:11:09.000Z",
+      "url": "https://x.com/TheMarketMemo/status/2134456538228265271",
+      "kind": "original",
+      "likes": 55,
+      "reposts": 2,
+      "textZh": "对于当前美股市场的一些看法，节选自最新的对话节目。 https://t.co/LiLbaX5sXo"
+    },
+    {
       "id": "2134160030538874956",
       "name": "LEI",
       "zh": "市场备忘",
@@ -672,20 +686,6 @@
       "likes": 2,
       "reposts": 0,
       "textZh": "到目前为止，投票的结果让人大跌眼镜😱 https://t.co/vhViy1HE7S"
-    },
-    {
-      "id": "2133078952218698008",
-      "name": "LEI",
-      "zh": "市场备忘",
-      "username": "TheMarketMemo",
-      "accountId": "TheMarketMemo",
-      "text": "看上去群眾對 $NVDA 的熱情似乎轉移到了 $ANT",
-      "createdAt": "2026-12-16T05:57:07.000Z",
-      "url": "https://x.com/TheMarketMemo/status/2133078952218698008",
-      "kind": "original",
-      "likes": 17,
-      "reposts": 0,
-      "textZh": "看上去群众对 $NVDA 的热情似乎转移到了 $ANT"
     },
     {
       "id": "2134099868557971869",
