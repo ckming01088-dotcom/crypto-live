@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-20T10:03:01+08:00",
+  "asOf": "2026-12-20T11:10:10+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,20 @@
   ],
   "posts": [
     {
+      "id": "2134477091307446503",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "All Teslas made in the last ~5 years can do this https://t.co/AZIqP5Bfj4",
+      "createdAt": "2026-12-20T02:32:49.000Z",
+      "url": "https://x.com/elonmusk/status/2134477091307446503",
+      "kind": "quote",
+      "likes": 3358,
+      "reposts": 0,
+      "textZh": "过去大约 5 年生产的所有特斯拉都能做到这一点 https://t.co/AZIqP5Bfj4"
+    },
+    {
       "id": "2134431236328431993",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -170,18 +184,18 @@
       "textZh": "请把这件事告诉你认识的所有有孩子的人 https://t.co/1McRPh20Ww"
     },
     {
-      "id": "2134415601892540529",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Starship Flight 16 preparing for launch on Monday https://t.co/WNyTAxpnYy",
-      "createdAt": "2026-12-19T22:28:29.000Z",
-      "url": "https://x.com/elonmusk/status/2134415601892540529",
+      "id": "2134481599676690781",
+      "name": "CZ 🔶 BNB",
+      "zh": "赵长鹏",
+      "username": "cz_binance",
+      "accountId": "cz_binance",
+      "text": "Protect users. https://t.co/oF3pfZUymL",
+      "createdAt": "2026-12-20T02:50:44.000Z",
+      "url": "https://x.com/cz_binance/status/2134481599676690781",
       "kind": "quote",
-      "likes": 8092,
-      "reposts": 0,
-      "textZh": "星舰第 16 次飞行正准备于周一发射 https://t.co/WNyTAxpnYy"
+      "likes": 302,
+      "reposts": 29,
+      "textZh": "保护用户。 https://t.co/oF3pfZUymL"
     },
     {
       "id": "2134149324074520784",
@@ -266,20 +280,6 @@
       "likes": 479,
       "reposts": 52,
       "textZh": "TLDR：\"BNB ... 后量子 ... 测试网 12 月 21 日\" https://t.co/dj7vAXD5Z3"
-    },
-    {
-      "id": "2132829398978216054",
-      "name": "CZ 🔶 BNB",
-      "zh": "赵长鹏",
-      "username": "cz_binance",
-      "accountId": "cz_binance",
-      "text": "💯 https://t.co/15Tat4fmGq",
-      "createdAt": "2026-12-15T13:25:29.000Z",
-      "url": "https://x.com/cz_binance/status/2132829398978216054",
-      "kind": "quote",
-      "likes": 949,
-      "reposts": 58,
-      "textZh": "💯 https://t.co/15Tat4fmGq"
     },
     {
       "id": "2117719664008851609",
