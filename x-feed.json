@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-20T11:10:10+08:00",
+  "asOf": "2026-12-20T14:09:36+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,34 @@
   ],
   "posts": [
     {
+      "id": "2134527014333821401",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Treat Grok @Bot like a smart person https://t.co/1tkJgXgAVJ",
+      "createdAt": "2026-12-20T05:51:12.000Z",
+      "url": "https://x.com/elonmusk/status/2134527014333821401",
+      "kind": "quote",
+      "likes": 1368,
+      "reposts": 0,
+      "textZh": "把 Grok @Bot 当作聪明人来对待 https://t.co/1tkJgXgAVJ"
+    },
+    {
+      "id": "2134523494780051622",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Grok https://t.co/PMQ7xOIixU",
+      "createdAt": "2026-12-20T05:37:13.000Z",
+      "url": "https://x.com/elonmusk/status/2134523494780051622",
+      "kind": "quote",
+      "likes": 2231,
+      "reposts": 0,
+      "textZh": "Grok https://t.co/PMQ7xOIixU"
+    },
+    {
       "id": "2134477091307446503",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -154,34 +182,6 @@
       "likes": 2030,
       "reposts": 0,
       "textZh": "特斯拉对得克萨斯州的贡献 https://t.co/DZlyukuFZD"
-    },
-    {
-      "id": "2134417915395055924",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Neuralink https://t.co/pFgJH7TMLc",
-      "createdAt": "2026-12-19T22:37:41.000Z",
-      "url": "https://x.com/elonmusk/status/2134417915395055924",
-      "kind": "quote",
-      "likes": 3033,
-      "reposts": 0,
-      "textZh": "Neuralink https://t.co/pFgJH7TMLc"
-    },
-    {
-      "id": "2134415940406440421",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Please tell anyone you know who has children about this https://t.co/1McRPh20Ww",
-      "createdAt": "2026-12-19T22:29:50.000Z",
-      "url": "https://x.com/elonmusk/status/2134415940406440421",
-      "kind": "quote",
-      "likes": 7916,
-      "reposts": 0,
-      "textZh": "请把这件事告诉你认识的所有有孩子的人 https://t.co/1McRPh20Ww"
     },
     {
       "id": "2134481599676690781",
