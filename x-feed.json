@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-21T15:02:59+08:00",
+  "asOf": "2026-12-21T16:06:33+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,20 @@
   ],
   "posts": [
     {
+      "id": "2134916098726539762",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Yes https://t.co/TINNy6qytG",
+      "createdAt": "2026-12-21T07:37:17.000Z",
+      "url": "https://x.com/elonmusk/status/2134916098726539762",
+      "kind": "quote",
+      "likes": 1369,
+      "reposts": 0,
+      "textZh": "是的 https://t.co/TINNy6qytG"
+    },
+    {
       "id": "2134907144914821386",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -168,20 +182,6 @@
       "likes": 3362,
       "reposts": 0,
       "textZh": "确实如此 https://t.co/vaGymEdTG9"
-    },
-    {
-      "id": "2134706994510532962",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Much appreciated! https://t.co/mHsdYsipOl",
-      "createdAt": "2026-12-20T17:46:23.000Z",
-      "url": "https://x.com/elonmusk/status/2134706994510532962",
-      "kind": "quote",
-      "likes": 6564,
-      "reposts": 0,
-      "textZh": "非常感谢！ https://t.co/mHsdYsipOl"
     },
     {
       "id": "2134481599676690781",
