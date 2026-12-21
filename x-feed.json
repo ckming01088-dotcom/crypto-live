@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-21T08:06:35+08:00",
+  "asOf": "2026-12-21T10:06:39+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,20 @@
   ],
   "posts": [
     {
+      "id": "2134817823499456965",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Grok Bot-to-Bot transfer works https://t.co/C9bZX7d7WB",
+      "createdAt": "2026-12-21T01:06:46.000Z",
+      "url": "https://x.com/elonmusk/status/2134817823499456965",
+      "kind": "quote",
+      "likes": 2646,
+      "reposts": 0,
+      "textZh": "Grok Bot 之间的互传可以用了 https://t.co/C9bZX7d7WB"
+    },
+    {
       "id": "2134756778826990060",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -168,20 +182,6 @@
       "likes": 3029,
       "reposts": 0,
       "textZh": "/btw https://t.co/KjNEvJ1Q78"
-    },
-    {
-      "id": "2134704626389708824",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Interesting https://t.co/lLE9zYQdwD",
-      "createdAt": "2026-12-20T17:36:58.000Z",
-      "url": "https://x.com/elonmusk/status/2134704626389708824",
-      "kind": "quote",
-      "likes": 4322,
-      "reposts": 0,
-      "textZh": "有意思 https://t.co/lLE9zYQdwD"
     },
     {
       "id": "2134481599676690781",
