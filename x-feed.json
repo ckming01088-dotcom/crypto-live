@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-21T19:08:10+08:00",
+  "asOf": "2026-12-21T21:10:32+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -394,6 +394,20 @@
       "textZh": "BTT 迎来 AI 新时代！ https://t.co/S0t4aW4dKV"
     },
     {
+      "id": "2134998301967872127",
+      "name": "Michael Saylor",
+      "zh": "Saylor",
+      "username": "saylor",
+      "accountId": "saylor",
+      "text": "Strategy has acquired 1,500 $BTC and repurchased $328M of $STRC. As of 12/20/26, we hold 855,000 BTC and $4.7B of USD Assets. $MSTR https://t.co/heI2LZW48g",
+      "createdAt": "2026-12-21T13:03:56.000Z",
+      "url": "https://x.com/saylor/status/2134998301967872127",
+      "kind": "original",
+      "likes": 939,
+      "reposts": 148,
+      "textZh": "Strategy 已购入 1,500 枚 $BTC，并回购了 3.28 亿美元的 $STRC。截至 2026 年 12 月 20 日，我们持有 855,000 枚 BTC 和 47 亿美元的美元资产。$MSTR https://t.co/heI2LZW48g"
+    },
+    {
       "id": "2134721059106763048",
       "name": "Michael Saylor",
       "zh": "Saylor",
@@ -478,18 +492,18 @@
       "textZh": "天没有塌下来，Laura。https://t.co/HD3rHhzoGv"
     },
     {
-      "id": "2132908607687872788",
-      "name": "Michael Saylor",
-      "zh": "Saylor",
-      "username": "saylor",
-      "accountId": "saylor",
-      "text": "Pizza for every skeptic. https://t.co/FpNVOfaQ4k",
-      "createdAt": "2026-12-15T18:40:14.000Z",
-      "url": "https://x.com/saylor/status/2132908607687872788",
+      "id": "2134997834009292858",
+      "name": "Matt Cole",
+      "zh": "Cole",
+      "username": "ColeMacro",
+      "accountId": "ColeMacro",
+      "text": "Strive acquired 40 $BTC for $1.8M at an average cost of $45,541 per bitcoin, bringing total holdings to ₿44,350.\n\n$ASST $SATA $SATS https://t.co/1OEfceptjz",
+      "createdAt": "2026-12-21T13:02:04.000Z",
+      "url": "https://x.com/ColeMacro/status/2134997834009292858",
       "kind": "original",
-      "likes": 4848,
-      "reposts": 544,
-      "textZh": "给每个怀疑者的披萨。 https://t.co/FpNVOfaQ4k"
+      "likes": 158,
+      "reposts": 30,
+      "textZh": "Strive 以 180 万美元购入 40 枚 $BTC，平均每枚比特币成本 45,541 美元，总持仓增至 ₿44,350。\n\n$ASST $SATA $SATS https://t.co/1OEfceptjz"
     },
     {
       "id": "2134643508938248591",
@@ -574,20 +588,6 @@
       "likes": 589,
       "reposts": 0,
       "textZh": "2027 年 6 月的基准情形：\n\n1. Bitcoin 网络已成功升级\n2. 美联储已经停止加息，正如市场目前所定价的那样\n3. OpenAI 今年春天 IPO，三大超级 IPO 都已过去\n\n我们目前正处于一代人一次的 BTC 买入机会窗口，这种可能性很高。https://t.co/iOLU9ayymo"
-    },
-    {
-      "id": "2133207848087945585",
-      "name": "Matt Cole",
-      "zh": "Cole",
-      "username": "ColeMacro",
-      "accountId": "ColeMacro",
-      "text": "Strive was designed from first principles:\n\nAmplified Bitcoin ($ASST): The buyer wants the highest Bitcoin beta possible without blowing up.\n\nHigh-income perpetual equity ($SATA & $SATS): The buyer wants the highest annualized income paid for the longest possible time.",
-      "createdAt": "2026-12-16T14:29:18.000Z",
-      "url": "https://x.com/ColeMacro/status/2133207848087945585",
-      "kind": "quote",
-      "likes": 576,
-      "reposts": 59,
-      "textZh": "Strive 是从第一性原理出发设计的：\n\n放大版 Bitcoin（$ASST）：买家希望在不爆仓的前提下获得尽可能高的 Bitcoin 贝塔。\n\n高收益永续股权（$SATA & $SATS）：买家希望在尽可能长的时间里获得尽可能高的年化收入。"
     },
     {
       "id": "2134456538228265271",
