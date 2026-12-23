@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-23T08:05:47+08:00",
+  "asOf": "2026-12-23T10:03:33+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,20 @@
   ],
   "posts": [
     {
+      "id": "2135549533555662937",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "2027 will be super weird https://t.co/kLNZnYLrOG",
+      "createdAt": "2026-12-23T01:34:20.000Z",
+      "url": "https://x.com/elonmusk/status/2135549533555662937",
+      "kind": "quote",
+      "likes": 3200,
+      "reposts": 0,
+      "textZh": "2027 年会超级离奇 https://t.co/kLNZnYLrOG"
+    },
+    {
       "id": "2135517130615595143",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -168,20 +182,6 @@
       "likes": 154297,
       "reposts": 0,
       "textZh": "今天是历史上第一次完整回收一枚入轨火箭！！\n\n飞船和助推器的状态都很好，都将再次飞行。可重复使用是让生命成为多行星物种所需的根本性突破，因为从实际意义上讲，用一次性火箭不可能做到这一点。\n\n祝贺了不起的 SpaceX 团队！史上最棒的火箭工程师。\n\n✨ 飞向群星 ✨"
-    },
-    {
-      "id": "2135458009702666748",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Starship entering the atmosphere  https://t.co/XEhvIlaet7",
-      "createdAt": "2026-12-22T19:30:39.000Z",
-      "url": "https://x.com/elonmusk/status/2135458009702666748",
-      "kind": "original",
-      "likes": 31079,
-      "reposts": 0,
-      "textZh": "星舰正在进入大气层  https://t.co/XEhvIlaet7"
     },
     {
       "id": "2135013597059355062",
