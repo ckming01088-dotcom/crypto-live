@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-23T11:05:20+08:00",
+  "asOf": "2026-12-23T12:05:16+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -184,6 +184,20 @@
       "textZh": "是的 https://t.co/h5X5QJla2B"
     },
     {
+      "id": "2135582093514293688",
+      "name": "CZ 🔶 BNB",
+      "zh": "赵长鹏",
+      "username": "cz_binance",
+      "accountId": "cz_binance",
+      "text": "Now this. 🤷 https://t.co/qxxw1Cx1Qo",
+      "createdAt": "2026-12-23T03:43:42.000Z",
+      "url": "https://x.com/cz_binance/status/2135582093514293688",
+      "kind": "quote",
+      "likes": 523,
+      "reposts": 49,
+      "textZh": "现在又来这个。🤷 https://t.co/qxxw1Cx1Qo"
+    },
+    {
       "id": "2135013597059355062",
       "name": "CZ 🔶 BNB",
       "zh": "赵长鹏",
@@ -266,20 +280,6 @@
       "likes": 405,
       "reposts": 32,
       "textZh": "👀 https://t.co/leWfes8db7"
-    },
-    {
-      "id": "2133727648056840367",
-      "name": "CZ 🔶 BNB",
-      "zh": "赵长鹏",
-      "username": "cz_binance",
-      "accountId": "cz_binance",
-      "text": "Don't fall for narratives. They want your crypto.",
-      "createdAt": "2026-12-18T00:54:48.000Z",
-      "url": "https://x.com/cz_binance/status/2133727648056840367",
-      "kind": "original",
-      "likes": 727,
-      "reposts": 99,
-      "textZh": "不要被各种叙事骗了。他们想要的是你的加密货币。"
     },
     {
       "id": "2134778626931634644",
