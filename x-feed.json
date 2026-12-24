@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-24T08:09:17+08:00",
+  "asOf": "2026-12-24T11:04:52+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,20 @@
   ],
   "posts": [
     {
+      "id": "2135933759795122352",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Grok @Bot rocks https://t.co/sk0u0O4XKQ",
+      "createdAt": "2026-12-24T03:01:06.000Z",
+      "url": "https://x.com/elonmusk/status/2135933759795122352",
+      "kind": "quote",
+      "likes": 508,
+      "reposts": 0,
+      "textZh": "Grok @Bot 太棒了 https://t.co/sk0u0O4XKQ"
+    },
+    {
       "id": "2135807600482742397",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -168,20 +182,6 @@
       "likes": 5418,
       "reposts": 0,
       "textZh": "没错 https://t.co/okE9xKBzza"
-    },
-    {
-      "id": "2135769855626531288",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Truth is the first casualty in war https://t.co/LuVXK3I694",
-      "createdAt": "2026-12-23T16:09:48.000Z",
-      "url": "https://x.com/elonmusk/status/2135769855626531288",
-      "kind": "quote",
-      "likes": 24826,
-      "reposts": 0,
-      "textZh": "战争中，真相是第一个牺牲品 https://t.co/LuVXK3I694"
     },
     {
       "id": "2135582093514293688",
