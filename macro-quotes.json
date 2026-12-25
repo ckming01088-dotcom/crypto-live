@@ -1,5 +1,5 @@
 {
- "generated_at_hk": "2026-12-24T09:18:36+08:00",
+ "generated_at_hk": "2026-12-25T09:20:48+08:00",
  "quote_source": "CNBC quote-html-webservice restQuote",
  "history_source": "CNBC ts-api.cnbc.com harmony charts (日线，按具体合约/指数代码)",
  "items": [
@@ -10,17 +10,13 @@
    "name_cn": "WTI 原油",
    "source_name": "WTI Crude (Feb'27)",
    "decimals": 2,
-   "last": 81.18,
-   "change": -0.11,
-   "change_pct": -0.14,
+   "last": 80.63,
+   "change": -0.66,
+   "change_pct": -0.81,
    "previous_day_closing": 81.29,
-   "last_time": "2026-12-23T20:08:29.000-0500",
+   "last_time": "2026-12-24T19:06:34.000-0500",
    "currency": "USD",
    "daily": [
-    [
-     "2026-09-15",
-     87.36
-    ],
     [
      "2026-09-16",
      85.71
@@ -296,6 +292,10 @@
     [
      "2026-12-22",
      84.34
+    ],
+    [
+     "2026-12-23",
+     81.29
     ]
    ],
    "expiration_date": "2027-01-20"
@@ -307,11 +307,11 @@
    "name_cn": "布伦特原油",
    "source_name": "ICE Brent Crude (Feb'27)",
    "decimals": 2,
-   "last": 90.35,
-   "change": -0.3,
-   "change_pct": -0.33,
+   "last": 90.59,
+   "change": -0.06,
+   "change_pct": -0.07,
    "previous_day_closing": 90.65,
-   "last_time": "2026-12-24T02:08:33.000+0100",
+   "last_time": "2026-12-25T00:55:03.000+0100",
    "currency": "USD",
    "daily": [
     [
@@ -604,17 +604,13 @@
    "name_cn": "美元指数",
    "source_name": "ICE U.S. Dollar Index",
    "decimals": 3,
-   "last": 106.325,
-   "change": -0.04,
-   "change_pct": -0.04,
-   "previous_day_closing": 106.365,
-   "last_time": "2026-12-23T20:18:35.000-0500",
+   "last": 106.064,
+   "change": 0.0,
+   "change_pct": 0.0,
+   "previous_day_closing": 106.064,
+   "last_time": "2026-12-24",
    "currency": "USD",
    "daily": [
-    [
-     "2026-09-24",
-     101.285
-    ],
     [
      "2026-09-25",
      100.971
@@ -890,6 +886,10 @@
     [
      "2026-12-22",
      106.109
+    ],
+    [
+     "2026-12-23",
+     106.365
     ]
    ]
   }
