@@ -1,5 +1,5 @@
 {
- "generated_at_hk": "2026-12-25T09:20:48+08:00",
+ "generated_at_hk": "2026-12-26T09:21:10+08:00",
  "quote_source": "CNBC quote-html-webservice restQuote",
  "history_source": "CNBC ts-api.cnbc.com harmony charts (日线，按具体合约/指数代码)",
  "items": [
@@ -14,7 +14,7 @@
    "change": -0.66,
    "change_pct": -0.81,
    "previous_day_closing": 81.29,
-   "last_time": "2026-12-24T19:06:34.000-0500",
+   "last_time": "2026-12-24",
    "currency": "USD",
    "daily": [
     [
@@ -307,17 +307,13 @@
    "name_cn": "布伦特原油",
    "source_name": "ICE Brent Crude (Feb'27)",
    "decimals": 2,
-   "last": 90.59,
-   "change": -0.06,
-   "change_pct": -0.07,
-   "previous_day_closing": 90.65,
-   "last_time": "2026-12-25T00:55:03.000+0100",
+   "last": 90.8,
+   "change": 0.0,
+   "change_pct": 0.0,
+   "previous_day_closing": 90.8,
+   "last_time": "2026-12-25T06:00:00.000+0100",
    "currency": "USD",
    "daily": [
-    [
-     "2026-09-17",
-     92.97
-    ],
     [
      "2026-09-18",
      93.22
@@ -593,6 +589,10 @@
     [
      "2026-12-23",
      90.65
+    ],
+    [
+     "2026-12-24",
+     90.8
     ]
    ],
    "expiration_date": "2026-12-30"
