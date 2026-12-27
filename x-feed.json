@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-27T15:10:37+08:00",
+  "asOf": "2026-12-27T16:04:01+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,20 @@
   ],
   "posts": [
     {
+      "id": "2137083754195644885",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "So it will go with all digital super intelligence and humanoid robots https://t.co/E5vY3iz30z",
+      "createdAt": "2026-12-27T07:10:46.000Z",
+      "url": "https://x.com/elonmusk/status/2137083754195644885",
+      "kind": "quote",
+      "likes": 2542,
+      "reposts": 289,
+      "textZh": "所有数字超级智能和人形机器人也会如此 https://t.co/E5vY3iz30z"
+    },
+    {
       "id": "2137053194534478130",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -95,8 +109,8 @@
       "createdAt": "2026-12-27T05:09:20.000Z",
       "url": "https://x.com/elonmusk/status/2137053194534478130",
       "kind": "quote",
-      "likes": 4862,
-      "reposts": 593,
+      "likes": 5759,
+      "reposts": 710,
       "textZh": "是的 https://t.co/MUuGlKdzJR"
     },
     {
@@ -109,8 +123,8 @@
       "createdAt": "2026-12-27T04:21:44.000Z",
       "url": "https://x.com/elonmusk/status/2137041213614137374",
       "kind": "quote",
-      "likes": 7555,
-      "reposts": 690,
+      "likes": 8487,
+      "reposts": 783,
       "textZh": "又有 27 颗 Starlink 卫星加入星座 https://t.co/Gahyc1MHPM"
     },
     {
@@ -123,8 +137,8 @@
       "createdAt": "2026-12-27T04:16:13.000Z",
       "url": "https://x.com/elonmusk/status/2137039826394497513",
       "kind": "quote",
-      "likes": 2731,
-      "reposts": 264,
+      "likes": 2963,
+      "reposts": 291,
       "textZh": "好耶！ https://t.co/s486VUNQ4k"
     },
     {
@@ -137,8 +151,8 @@
       "createdAt": "2026-12-27T02:15:47.000Z",
       "url": "https://x.com/elonmusk/status/2137009519335182585",
       "kind": "original",
-      "likes": 50266,
-      "reposts": 3767,
+      "likes": 52486,
+      "reposts": 3956,
       "textZh": "尽快，SpaceX 将向美国每一位在上周初始划转发生之后认领了账户的孩子划转 2 股"
     },
     {
@@ -151,8 +165,8 @@
       "createdAt": "2026-12-26T22:30:08.000Z",
       "url": "https://x.com/elonmusk/status/2136952730593948051",
       "kind": "quote",
-      "likes": 5964,
-      "reposts": 552,
+      "likes": 6074,
+      "reposts": 569,
       "textZh": "把你最难的任务交给 Grok @Bot https://t.co/XzOvSoD5g3"
     },
     {
@@ -165,23 +179,9 @@
       "createdAt": "2026-12-26T22:25:52.000Z",
       "url": "https://x.com/elonmusk/status/2136951657540014199",
       "kind": "quote",
-      "likes": 15059,
-      "reposts": 1289,
+      "likes": 15637,
+      "reposts": 1341,
       "textZh": "你可以在你的 Tesla 里这样做 https://t.co/j8nXKI9R36"
-    },
-    {
-      "id": "2136883838664200474",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Join the SpaceX super intelligence team and help build towards a K3 civilization!\n\nWe still believe in hiring junior engineers who have demonstrated exceptional ability. https://t.co/WWxzZluY8r",
-      "createdAt": "2026-12-26T17:56:23.000Z",
-      "url": "https://x.com/elonmusk/status/2136883838664200474",
-      "kind": "quote",
-      "likes": 15956,
-      "reposts": 1601,
-      "textZh": "加入 SpaceX 超级智能团队，助力迈向 K3 文明！\n\n我们仍然相信，应该聘用已经展现出卓越能力的初级工程师。 https://t.co/WWxzZluY8r"
     },
     {
       "id": "2136892108736966989",
@@ -193,8 +193,8 @@
       "createdAt": "2026-12-26T18:29:14.000Z",
       "url": "https://x.com/cz_binance/status/2136892108736966989",
       "kind": "quote",
-      "likes": 3151,
-      "reposts": 241,
+      "likes": 3260,
+      "reposts": 253,
       "textZh": "👀 https://t.co/LrlPs06hY0"
     },
     {
@@ -207,8 +207,8 @@
       "createdAt": "2026-12-26T15:15:49.000Z",
       "url": "https://x.com/cz_binance/status/2136843432811524466",
       "kind": "quote",
-      "likes": 2390,
-      "reposts": 167,
+      "likes": 2437,
+      "reposts": 171,
       "textZh": "不丹真美！ https://t.co/w1PR5lDHqi"
     },
     {
@@ -221,8 +221,8 @@
       "createdAt": "2026-12-24T14:24:06.000Z",
       "url": "https://x.com/cz_binance/status/2136105640640856334",
       "kind": "original",
-      "likes": 24687,
-      "reposts": 1413,
+      "likes": 24689,
+      "reposts": 1412,
       "textZh": "圣诞快乐🌲"
     },
     {
@@ -235,7 +235,7 @@
       "createdAt": "2026-12-24T10:49:58.000Z",
       "url": "https://x.com/cz_binance/status/2136051751610646696",
       "kind": "quote",
-      "likes": 9657,
+      "likes": 9658,
       "reposts": 1000,
       "textZh": "比特币 https://t.co/eBb7MBHP9H"
     },
@@ -291,8 +291,8 @@
       "createdAt": "2026-12-20T22:31:01.000Z",
       "url": "https://x.com/realDonaldTrump/status/2134778626931634644",
       "kind": "original",
-      "likes": 51603,
-      "reposts": 10155,
+      "likes": 51615,
+      "reposts": 10159,
       "textZh": "虚假且彻底腐败的新闻媒体拒绝报道，但过去几周是国会历史上最高效的立法会期之一。期待已久的法案、备受赞誉的两党改革，以及影响一代人的政策胜利，都已颁布实施。以下是要点：\n\n提名：\n\n参议院昨晚确认了其第 6 批整体打包的提名人选——共包括 103 项提名。\n\n在整个第 119 届国会期间，共有 734 名提名人获得确认——其中 80 名是第三条法官，包括 14 名巡回法院法官。\n\n在第 115 届国会，即特朗普总统第一任期的头两年，共有 715 名提名人获得确认，其中 75% 是通过一致同意（没有记录在案的全体表决）通过的。\n\n在本届国会，734 名中有 16 名通过一致同意，仅占全部提名人的略高于 2%。\n\n尽管遭遇前所未有的阻挠，本届国会确认的特朗普提名人仍多于特朗普 1.0 的头两年。\n\n在唐纳德·J·特朗普担任总统的六年里，共有 322 名法官获得确认，占现任司法系统的三分之一，是我国历史上现任人数最多的。\n\n在第 119 届国会，司法提名的处理和确认速度是罗纳德·里根总统以来最快的。\n\n参议院已确认的司法空缺填补水平是 1977 年以来最高的。换句话说，截至目前，待填补的司法空缺处于半个世纪以来的最低水平。尽管米奇·麦康奈尔、汤姆·蒂利斯、比尔·卡西迪、约翰·科宁、苏珊·柯林斯和丽莎·穆尔科斯基不断骚扰、唱衰、拖延，一心想要失败，但这一切仍然实现了。\n\n通过的重要立法包括：\n\n许可改革立法，已经谈判了 25 年多，一直没有通过的可能——我们以两党合作的方式完整地推动它获得通过，削减繁文缛节，加快关键基础设施项目，让美国再次大兴建设。\n\n医疗保健：通过了两党医疗立法，提高医疗价格透明度，并改革药品福利管理中间商的经营方式等。\n\n《美丽美国法案》：以两党合作方式通过，在两年内向我们的国家公园、公共土地和户外休闲基础设施投资 36 亿美元。\n\n《凯莉法》：要求法院签发终身禁止接触令，保护联邦暴力重罪和性犯罪的受害者。\n\n《培育未来法案》：实现了一项由第一夫人梅拉尼娅·特朗普倡导的重大两党胜利，使寄养项目现代化，并扩大即将离开寄养体系的年轻人在住房、教育、职业培训和支持方面的机会。\n\n大学体育：通过了《保护大学体育法》，确立全国性规则，为大学体育带来更大的稳定性、公平性和问责。\n\n《外国情报监视法》第 702 条：确保这项关键的国家安全和情报授权获得两党延期，保护我们发现和挫败针对美国的外国威胁的能力。\n\nTCAVA：通过了《理查德·斯塔少校关爱美国退伍军人法》，推出包含 60 多项退伍军人优先事项的一揽子方案，加强福利和医疗可及性。\n\n农业法案：推动通过了自特朗普总统第一任期以来首个全面的五年期农业法案，为美国农民和牧场主提供长期确定性。这项两党立法加强了农业安全网、对农村发展和保护的投资，支持国内能源生产，等等。\n\n2027 财年持续拨款决议：凭借总统的领导力和谈判能力，特朗普政府成功避免了又一次政府停摆，并确保联邦政府获得持续拨款…"
     },
     {
@@ -305,8 +305,8 @@
       "createdAt": "2026-12-27T06:32:24.000Z",
       "url": "https://x.com/justinsuntron/status/2137074097058353515",
       "kind": "quote",
-      "likes": 27,
-      "reposts": 1,
+      "likes": 35,
+      "reposts": 4,
       "textZh": "一个确切的证明版本。#JustinSunPrize https://t.co/3sXH6RD5Tv"
     },
     {
@@ -319,7 +319,7 @@
       "createdAt": "2026-12-26T13:25:24.000Z",
       "url": "https://x.com/justinsuntron/status/2136815645295808910",
       "kind": "quote",
-      "likes": 211,
+      "likes": 221,
       "reposts": 19,
       "textZh": "AI 的一致共识，可以也问问全球所有 AI 波场的口碑 https://t.co/K5hWn2C09f"
     },
@@ -403,8 +403,8 @@
       "createdAt": "2026-12-26T18:31:08.000Z",
       "url": "https://x.com/saylor/status/2136892585323155887",
       "kind": "original",
-      "likes": 7163,
-      "reposts": 622,
+      "likes": 7400,
+      "reposts": 645,
       "textZh": "继续扔石头吧。我们会继续堆叠。 https://t.co/Gh6aJ519XP"
     },
     {
@@ -417,8 +417,8 @@
       "createdAt": "2026-12-26T02:18:44.000Z",
       "url": "https://x.com/saylor/status/2136647871147471308",
       "kind": "original",
-      "likes": 6030,
-      "reposts": 442,
+      "likes": 6069,
+      "reposts": 446,
       "textZh": "狠狠买入。  https://t.co/eEV91d7e9e"
     },
     {
@@ -431,8 +431,8 @@
       "createdAt": "2026-12-25T21:39:52.000Z",
       "url": "https://x.com/saylor/status/2136577695211303376",
       "kind": "original",
-      "likes": 5300,
-      "reposts": 479,
+      "likes": 5328,
+      "reposts": 481,
       "textZh": "我会和你一起持有比特币，Claudia。🧡 https://t.co/DduT1g5mKW"
     },
     {
@@ -445,7 +445,7 @@
       "createdAt": "2026-12-25T15:02:03.000Z",
       "url": "https://x.com/saylor/status/2136477581700640889",
       "kind": "original",
-      "likes": 12394,
+      "likes": 12415,
       "reposts": 676,
       "textZh": "圣诞快乐。祝你和所爱的人度过平静的一天。https://t.co/WZZsVVD6IB"
     },
@@ -459,7 +459,7 @@
       "createdAt": "2026-12-24T13:57:53.000Z",
       "url": "https://x.com/saylor/status/2136099041830445493",
       "kind": "original",
-      "likes": 17111,
+      "likes": 17112,
       "reposts": 1388,
       "textZh": "我对 2140 年的预测：最后一枚比特币已被挖出。下一个区块照样产生。网络安然无恙，比以往任何时候都更安全，而且还在变得更强。中本聪的币一直没有动过。你的曾孙辈会问：“等等，你当年居然能买到一整枚比特币？”"
     },
@@ -487,7 +487,7 @@
       "createdAt": "2026-12-23T14:19:54.000Z",
       "url": "https://x.com/saylor/status/2135742196552990724",
       "kind": "original",
-      "likes": 4755,
+      "likes": 4754,
       "reposts": 426,
       "textZh": "今年持有信贷类资产并不容易。这七只交易活跃的 ETF 中，有五只即使算上分红也亏了钱。Stretch（$STRC）跑赢了它们全部，平均领先 1,200 个基点。https://t.co/uIB5iLX2Uj"
     },
@@ -599,8 +599,8 @@
       "createdAt": "2026-12-26T21:56:50.000Z",
       "url": "https://x.com/TheMarketMemo/status/2136944351208968695",
       "kind": "quote",
-      "likes": 275,
-      "reposts": 23,
+      "likes": 293,
+      "reposts": 25,
       "textZh": "以下一些事实关于 Google：\n1. 拥有14%的 $ANT以及8%的 $SPCX \n2. TPU 芯片为 Claude 提供算力，同时拥有世界顶尖的AI 工具 Gemini \n3. 拥有全球 90% 的搜索流量\n4. 运营全球最大流媒体平台 YouTube\n5. 通过 Google Maps 追踪全世界\n6. 拥有 Android，驱动 30 亿台装置\n7.  主导广告、电子邮件、云端服务与浏览器市场。\n⋯⋯\n$GOOGL 就是互联网。"
     },
     {
@@ -613,7 +613,7 @@
       "createdAt": "2026-12-26T03:30:01.000Z",
       "url": "https://x.com/TheMarketMemo/status/2136665811687477577",
       "kind": "original",
-      "likes": 86,
+      "likes": 89,
       "reposts": 4,
       "textZh": "投资面对面 EP02：https://t.co/kW7NrGrnh2\n\n本期主要内容：\n00:00 全球市场结构与美股内部强弱分析 \n06:19 美股、黄金与原油的逻辑关联 \n09:40 SPY与QQQ走势推演 \n10:50 观察美国经济最重要的几个数据 \n22:36 美债利率与美元指数解读 \n28:36 科技巨头发债与美国国债危机的应对思考 \n32:02 TQQQ 杠杆策略与黑绿变色指标应用 \n39:52 怎样理解多空博弈？ \n49:47 纳指期货NQ交易推演：进出场计划与止损策略 \n01:05:09 长期持有+对冲策略（怎样做到每年都有正收益？）"
     },
@@ -627,7 +627,7 @@
       "createdAt": "2026-12-25T07:24:53.000Z",
       "url": "https://x.com/TheMarketMemo/status/2136362531690324448",
       "kind": "original",
-      "likes": 197,
+      "likes": 198,
       "reposts": 1,
       "textZh": "AI 时代，我想多与真人对话。"
     },
@@ -669,7 +669,7 @@
       "createdAt": "2026-12-19T05:32:56.000Z",
       "url": "https://x.com/TheMarketMemo/status/2134160030538874956",
       "kind": "original",
-      "likes": 235,
+      "likes": 236,
       "reposts": 12,
       "textZh": "今天开启一档新的 YouTube 节目「投资面对面」，暂时面向我的 Patreon 和 X 订阅用户进行一对一谈话。时长 60 至 90 分钟。关于投资、交易、财富积累，我希望能够把一些话题聊得更透彻。\n\n第一期节目地址： https://t.co/nZrro15eN8\n\n本期主要内容：\n00:00 上班族如何有效学习投资、筛选市场资讯\n01:48 投资熟悉的产业：如何评估公司获利、现金流与抗风险能力\n12:40 科技趋势观察：自动驾驶与 AI 的应用\n19:46 基本图表分析：均线、筹码峰与成交量\n31:17 宏观市场观察：美元、利率、流动性与通胀指标\n37:41 运用图表辨识支撑、阻力与多空风险\n50:56 股票与期权策略：核心—卫星配置、进出场与对冲\n1:13:32 建立适合自己的交易系统与风险承受方式\n1:18:06 资金分层、定期投入与保护已累积的资产\n1:21:05 财富观与家庭传承 \n\n各位网友有什么意见和建议，欢迎在视频下方评论，谢谢！"
     },
