@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-28T17:10:21+08:00",
+  "asOf": "2026-12-28T20:01:30+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -95,8 +95,8 @@
       "createdAt": "2026-12-28T05:28:52.000Z",
       "url": "https://x.com/elonmusk/status/2137420498883756352",
       "kind": "quote",
-      "likes": 8746,
-      "reposts": 753,
+      "likes": 12116,
+      "reposts": 996,
       "textZh": "Souper Intelligence https://t.co/NLJrZKPenX"
     },
     {
@@ -109,8 +109,8 @@
       "createdAt": "2026-12-28T05:13:35.000Z",
       "url": "https://x.com/elonmusk/status/2137416651914317937",
       "kind": "quote",
-      "likes": 14034,
-      "reposts": 1156,
+      "likes": 15217,
+      "reposts": 1319,
       "textZh": "把最难的工作交给 Grok @Bot，把它当作超级聪明的员工，而不只是一个聊天机器人 https://t.co/7OLZdx0D1n"
     },
     {
@@ -123,8 +123,8 @@
       "createdAt": "2026-12-28T04:06:57.000Z",
       "url": "https://x.com/elonmusk/status/2137399881270530067",
       "kind": "quote",
-      "likes": 14215,
-      "reposts": 1041,
+      "likes": 17125,
+      "reposts": 1233,
       "textZh": "grok https://t.co/XEJd0CGhaP"
     },
     {
@@ -137,8 +137,8 @@
       "createdAt": "2026-12-27T23:55:11.000Z",
       "url": "https://x.com/elonmusk/status/2137336522651414540",
       "kind": "quote",
-      "likes": 14775,
-      "reposts": 2398,
+      "likes": 16322,
+      "reposts": 2692,
       "textZh": "有意思 https://t.co/bEb5i3sM3M"
     },
     {
@@ -151,8 +151,8 @@
       "createdAt": "2026-12-27T17:57:26.000Z",
       "url": "https://x.com/elonmusk/status/2137246492700094800",
       "kind": "quote",
-      "likes": 8890,
-      "reposts": 795,
+      "likes": 9276,
+      "reposts": 845,
       "textZh": "Grok @Bot 可以使用 Grok Build https://t.co/GFibNuk60n"
     },
     {
@@ -165,8 +165,8 @@
       "createdAt": "2026-12-27T16:21:11.000Z",
       "url": "https://x.com/elonmusk/status/2137222271701803141",
       "kind": "quote",
-      "likes": 16184,
-      "reposts": 1728,
+      "likes": 17029,
+      "reposts": 1827,
       "textZh": "Starlink 在地球上最偏远的地区也能为你提供高带宽和最低延迟 https://t.co/et0Hs1xpm3"
     },
     {
@@ -179,9 +179,23 @@
       "createdAt": "2026-12-27T07:10:46.000Z",
       "url": "https://x.com/elonmusk/status/2137083754195644885",
       "kind": "quote",
-      "likes": 22201,
-      "reposts": 1742,
+      "likes": 22421,
+      "reposts": 1770,
       "textZh": "所有数字超级智能和人形机器人也会如此 https://t.co/E5vY3iz30z"
+    },
+    {
+      "id": "2137514705300447650",
+      "name": "CZ 🔶 BNB",
+      "zh": "赵长鹏",
+      "username": "cz_binance",
+      "accountId": "cz_binance",
+      "text": "😱 https://t.co/JkkxRK889Z",
+      "createdAt": "2026-12-28T11:43:13.000Z",
+      "url": "https://x.com/cz_binance/status/2137514705300447650",
+      "kind": "quote",
+      "likes": 481,
+      "reposts": 36,
+      "textZh": "😱 https://t.co/JkkxRK889Z"
     },
     {
       "id": "2136892108736966989",
@@ -193,8 +207,8 @@
       "createdAt": "2026-12-26T18:29:14.000Z",
       "url": "https://x.com/cz_binance/status/2136892108736966989",
       "kind": "quote",
-      "likes": 4792,
-      "reposts": 397,
+      "likes": 4861,
+      "reposts": 406,
       "textZh": "👀 https://t.co/LrlPs06hY0"
     },
     {
@@ -207,8 +221,8 @@
       "createdAt": "2026-12-26T15:15:49.000Z",
       "url": "https://x.com/cz_binance/status/2136843432811524466",
       "kind": "quote",
-      "likes": 3278,
-      "reposts": 229,
+      "likes": 3317,
+      "reposts": 232,
       "textZh": "不丹真美！ https://t.co/w1PR5lDHqi"
     },
     {
@@ -221,7 +235,7 @@
       "createdAt": "2026-12-24T14:24:06.000Z",
       "url": "https://x.com/cz_binance/status/2136105640640856334",
       "kind": "original",
-      "likes": 24729,
+      "likes": 24731,
       "reposts": 1414,
       "textZh": "圣诞快乐🌲"
     },
@@ -235,7 +249,7 @@
       "createdAt": "2026-12-24T10:49:58.000Z",
       "url": "https://x.com/cz_binance/status/2136051751610646696",
       "kind": "quote",
-      "likes": 9688,
+      "likes": 9693,
       "reposts": 1002,
       "textZh": "比特币 https://t.co/eBb7MBHP9H"
     },
@@ -249,7 +263,7 @@
       "createdAt": "2026-12-23T03:43:42.000Z",
       "url": "https://x.com/cz_binance/status/2135582093514293688",
       "kind": "quote",
-      "likes": 5653,
+      "likes": 5655,
       "reposts": 527,
       "textZh": "现在又来这个。🤷 https://t.co/qxxw1Cx1Qo"
     },
@@ -263,23 +277,9 @@
       "createdAt": "2026-12-21T14:04:42.000Z",
       "url": "https://x.com/cz_binance/status/2135013597059355062",
       "kind": "quote",
-      "likes": 2156,
+      "likes": 2158,
       "reposts": 197,
       "textZh": "👀 https://t.co/cm4ishCXnR"
-    },
-    {
-      "id": "2135006851750383796",
-      "name": "CZ 🔶 BNB",
-      "zh": "赵长鹏",
-      "username": "cz_binance",
-      "accountId": "cz_binance",
-      "text": "The messages are real. The last one about the \"regulatory capture\" is also real. https://t.co/WDZTqt1lfM",
-      "createdAt": "2026-12-21T13:37:54.000Z",
-      "url": "https://x.com/cz_binance/status/2135006851750383796",
-      "kind": "quote",
-      "likes": 1554,
-      "reposts": 123,
-      "textZh": "这些消息是真的。最后那条关于“监管俘获”的也是真的。 https://t.co/WDZTqt1lfM"
     },
     {
       "id": "2134778626931634644",
@@ -291,8 +291,8 @@
       "createdAt": "2026-12-20T22:31:01.000Z",
       "url": "https://x.com/realDonaldTrump/status/2134778626931634644",
       "kind": "original",
-      "likes": 52067,
-      "reposts": 10218,
+      "likes": 52192,
+      "reposts": 10227,
       "textZh": "虚假且彻底腐败的新闻媒体拒绝报道，但过去几周是国会历史上最高效的立法会期之一。期待已久的法案、备受赞誉的两党改革，以及影响一代人的政策胜利，都已颁布实施。以下是要点：\n\n提名：\n\n参议院昨晚确认了其第 6 批整体打包的提名人选——共包括 103 项提名。\n\n在整个第 119 届国会期间，共有 734 名提名人获得确认——其中 80 名是第三条法官，包括 14 名巡回法院法官。\n\n在第 115 届国会，即特朗普总统第一任期的头两年，共有 715 名提名人获得确认，其中 75% 是通过一致同意（没有记录在案的全体表决）通过的。\n\n在本届国会，734 名中有 16 名通过一致同意，仅占全部提名人的略高于 2%。\n\n尽管遭遇前所未有的阻挠，本届国会确认的特朗普提名人仍多于特朗普 1.0 的头两年。\n\n在唐纳德·J·特朗普担任总统的六年里，共有 322 名法官获得确认，占现任司法系统的三分之一，是我国历史上现任人数最多的。\n\n在第 119 届国会，司法提名的处理和确认速度是罗纳德·里根总统以来最快的。\n\n参议院已确认的司法空缺填补水平是 1977 年以来最高的。换句话说，截至目前，待填补的司法空缺处于半个世纪以来的最低水平。尽管米奇·麦康奈尔、汤姆·蒂利斯、比尔·卡西迪、约翰·科宁、苏珊·柯林斯和丽莎·穆尔科斯基不断骚扰、唱衰、拖延，一心想要失败，但这一切仍然实现了。\n\n通过的重要立法包括：\n\n许可改革立法，已经谈判了 25 年多，一直没有通过的可能——我们以两党合作的方式完整地推动它获得通过，削减繁文缛节，加快关键基础设施项目，让美国再次大兴建设。\n\n医疗保健：通过了两党医疗立法，提高医疗价格透明度，并改革药品福利管理中间商的经营方式等。\n\n《美丽美国法案》：以两党合作方式通过，在两年内向我们的国家公园、公共土地和户外休闲基础设施投资 36 亿美元。\n\n《凯莉法》：要求法院签发终身禁止接触令，保护联邦暴力重罪和性犯罪的受害者。\n\n《培育未来法案》：实现了一项由第一夫人梅拉尼娅·特朗普倡导的重大两党胜利，使寄养项目现代化，并扩大即将离开寄养体系的年轻人在住房、教育、职业培训和支持方面的机会。\n\n大学体育：通过了《保护大学体育法》，确立全国性规则，为大学体育带来更大的稳定性、公平性和问责。\n\n《外国情报监视法》第 702 条：确保这项关键的国家安全和情报授权获得两党延期，保护我们发现和挫败针对美国的外国威胁的能力。\n\nTCAVA：通过了《理查德·斯塔少校关爱美国退伍军人法》，推出包含 60 多项退伍军人优先事项的一揽子方案，加强福利和医疗可及性。\n\n农业法案：推动通过了自特朗普总统第一任期以来首个全面的五年期农业法案，为美国农民和牧场主提供长期确定性。这项两党立法加强了农业安全网、对农村发展和保护的投资，支持国内能源生产，等等。\n\n2027 财年持续拨款决议：凭借总统的领导力和谈判能力，特朗普政府成功避免了又一次政府停摆，并确保联邦政府获得持续拨款…"
     },
     {
@@ -305,8 +305,8 @@
       "createdAt": "2026-12-28T08:56:54.000Z",
       "url": "https://x.com/justinsuntron/status/2137472850479181938",
       "kind": "quote",
-      "likes": 22,
-      "reposts": 2,
+      "likes": 341,
+      "reposts": 17,
       "textZh": "就冲不让 skydive 操作这一点，微信就长不了 https://t.co/F3g2moLIEt"
     },
     {
@@ -319,8 +319,8 @@
       "createdAt": "2026-12-28T08:39:01.000Z",
       "url": "https://x.com/justinsuntron/status/2137468351006093470",
       "kind": "quote",
-      "likes": 194,
-      "reposts": 11,
+      "likes": 766,
+      "reposts": 57,
       "textZh": "追求金钱本身并没有错，但是要看追求金钱的方式与手段。\n\n孙学指出世界上绝大多数男人创造金钱的手段，都是靠个人奋斗、认知升级来为整个世界创造价值。创造的价值水平有高有低，他们都是在为这个世界创造价值。\n\n而类似于翟欣欣“女性觉醒”，本质上就是靠放弃尊严，通过偷、诈、骗这种吸血的方式和模式，包装成了所谓的“女性觉醒”，来降低她们对于这些违法行为的心理道德成本。\n\n这个世界上女性也在为了世界进步，创业创新做出非常大的贡献。今天讲的内容仅针对于现在类似于要拿大结果，女性觉醒的极端理论。"
     },
     {
@@ -333,8 +333,8 @@
       "createdAt": "2026-12-28T06:55:06.000Z",
       "url": "https://x.com/justinsuntron/status/2137442197025050982",
       "kind": "quote",
-      "likes": 1301,
-      "reposts": 76,
+      "likes": 2072,
+      "reposts": 123,
       "textZh": "女人的觉醒广义上就是放弃尊严，拜金诈骗捞钱，所以我建议暂时不要觉醒。觉醒这套理论，孙学黄毛薄肌靠谱多了，而且没有一个是昧着良心害人的 https://t.co/ehYEvid1Jk"
     },
     {
@@ -347,8 +347,8 @@
       "createdAt": "2026-12-28T06:50:57.000Z",
       "url": "https://x.com/justinsuntron/status/2137441152370606427",
       "kind": "quote",
-      "likes": 54,
-      "reposts": 4,
+      "likes": 77,
+      "reposts": 9,
       "textZh": "说波场全家桶不行，就一个 TRX 的，JST 来了！ https://t.co/aWdxtPLAZg"
     },
     {
@@ -361,7 +361,7 @@
       "createdAt": "2026-12-28T06:39:00.000Z",
       "url": "https://x.com/justinsuntron/status/2137438146858299881",
       "kind": "quote",
-      "likes": 52,
+      "likes": 74,
       "reposts": 5,
       "textZh": "波场不就是吗 https://t.co/YDVIWF3Mth"
     },
@@ -375,8 +375,8 @@
       "createdAt": "2026-12-28T06:00:00.000Z",
       "url": "https://x.com/justinsuntron/status/2137428331955949937",
       "kind": "quote",
-      "likes": 67,
-      "reposts": 12,
+      "likes": 86,
+      "reposts": 17,
       "textZh": "代币化 RWA 与 DeFi 借贷。https://t.co/w6qaLnOTXz"
     },
     {
@@ -389,8 +389,8 @@
       "createdAt": "2026-12-28T04:00:47.000Z",
       "url": "https://x.com/justinsuntron/status/2137398331106382194",
       "kind": "quote",
-      "likes": 147,
-      "reposts": 13,
+      "likes": 186,
+      "reposts": 15,
       "textZh": "BitTorrent Claude 变强背后的男人 https://t.co/9iBJb6Apcs"
     },
     {
@@ -403,8 +403,8 @@
       "createdAt": "2026-12-27T18:42:08.000Z",
       "url": "https://x.com/saylor/status/2137257739235831810",
       "kind": "quote",
-      "likes": 4088,
-      "reposts": 411,
+      "likes": 4270,
+      "reposts": 435,
       "textZh": "AI 可能会抢走你的工作，但抢不走你的比特币。 https://t.co/Q0h8B2CT12"
     },
     {
@@ -417,8 +417,8 @@
       "createdAt": "2026-12-27T13:51:11.000Z",
       "url": "https://x.com/saylor/status/2137184522404041103",
       "kind": "original",
-      "likes": 5781,
-      "reposts": 427,
+      "likes": 5955,
+      "reposts": 435,
       "textZh": "我想打电话求助一位朋友。 https://t.co/wETjZskvny"
     },
     {
@@ -431,8 +431,8 @@
       "createdAt": "2026-12-26T18:31:08.000Z",
       "url": "https://x.com/saylor/status/2136892585323155887",
       "kind": "original",
-      "likes": 11420,
-      "reposts": 960,
+      "likes": 11583,
+      "reposts": 972,
       "textZh": "继续扔石头吧。我们会继续堆叠。 https://t.co/Gh6aJ519XP"
     },
     {
@@ -445,7 +445,7 @@
       "createdAt": "2026-12-26T02:18:44.000Z",
       "url": "https://x.com/saylor/status/2136647871147471308",
       "kind": "original",
-      "likes": 6640,
+      "likes": 6650,
       "reposts": 486,
       "textZh": "狠狠买入。  https://t.co/eEV91d7e9e"
     },
@@ -459,8 +459,8 @@
       "createdAt": "2026-12-25T21:39:52.000Z",
       "url": "https://x.com/saylor/status/2136577695211303376",
       "kind": "original",
-      "likes": 5794,
-      "reposts": 524,
+      "likes": 5801,
+      "reposts": 523,
       "textZh": "我会和你一起持有比特币，Claudia。🧡 https://t.co/DduT1g5mKW"
     },
     {
@@ -473,8 +473,8 @@
       "createdAt": "2026-12-25T15:02:03.000Z",
       "url": "https://x.com/saylor/status/2136477581700640889",
       "kind": "original",
-      "likes": 12605,
-      "reposts": 686,
+      "likes": 12610,
+      "reposts": 687,
       "textZh": "圣诞快乐。祝你和所爱的人度过平静的一天。https://t.co/WZZsVVD6IB"
     },
     {
@@ -487,8 +487,8 @@
       "createdAt": "2026-12-24T13:57:53.000Z",
       "url": "https://x.com/saylor/status/2136099041830445493",
       "kind": "original",
-      "likes": 17163,
-      "reposts": 1389,
+      "likes": 17169,
+      "reposts": 1390,
       "textZh": "我对 2140 年的预测：最后一枚比特币已被挖出。下一个区块照样产生。网络安然无恙，比以往任何时候都更安全，而且还在变得更强。中本聪的币一直没有动过。你的曾孙辈会问：“等等，你当年居然能买到一整枚比特币？”"
     },
     {
@@ -501,8 +501,8 @@
       "createdAt": "2026-12-27T13:08:50.000Z",
       "url": "https://x.com/ColeMacro/status/2137173863171797128",
       "kind": "original",
-      "likes": 2222,
-      "reposts": 175,
+      "likes": 2253,
+      "reposts": 176,
       "textZh": "2026 年的最后一个圆点。 https://t.co/KfEYXsTtkF"
     },
     {
@@ -543,7 +543,7 @@
       "createdAt": "2026-12-24T19:03:55.000Z",
       "url": "https://x.com/ColeMacro/status/2136176058588401982",
       "kind": "original",
-      "likes": 1400,
+      "likes": 1399,
       "reposts": 96,
       "textZh": "本着圣诞精神，“最快的马”这一说法就此退役。\n\n2027–2029 年将是“最快的火箭”的年代。\n\n我们在跑一场马拉松，并且打算全程冲刺。\n\n各位，圣诞快乐！"
     },
@@ -599,7 +599,7 @@
       "createdAt": "2026-12-27T18:21:23.000Z",
       "url": "https://x.com/TheMarketMemo/status/2137252519189365106",
       "kind": "quote",
-      "likes": 89,
+      "likes": 98,
       "reposts": 0,
       "textZh": "切不可把自己的财务安全交给不了解你的财务状况的人，包括我。 https://t.co/yscNmhes9p"
     },
@@ -613,7 +613,7 @@
       "createdAt": "2026-12-26T21:56:50.000Z",
       "url": "https://x.com/TheMarketMemo/status/2136944351208968695",
       "kind": "quote",
-      "likes": 434,
+      "likes": 441,
       "reposts": 36,
       "textZh": "以下一些事实关于 Google：\n1. 拥有14%的 $ANT以及8%的 $SPCX \n2. TPU 芯片为 Claude 提供算力，同时拥有世界顶尖的AI 工具 Gemini \n3. 拥有全球 90% 的搜索流量\n4. 运营全球最大流媒体平台 YouTube\n5. 通过 Google Maps 追踪全世界\n6. 拥有 Android，驱动 30 亿台装置\n7.  主导广告、电子邮件、云端服务与浏览器市场。\n⋯⋯\n$GOOGL 就是互联网。"
     },
