@@ -924,6 +924,95 @@
       }
     }
 
+
+    /* 美股三图：LEI 浅色样式，仅作用于本区 */
+    #panel-us .tc-info, #panel-us .tc-footer {
+      background: #FFFDF8; color: #1B1B1B; border: 1px solid #DDD4C6;
+      border-radius: 18px; padding: 16px; margin-bottom: 12px;
+      font-size: 14px; line-height: 1.6; overflow-wrap: anywhere;
+    }
+    #panel-us .tc-info h3 { margin: 0 0 10px; font-size: 17px; line-height: 1.4; color: #1B1B1B; }
+    #panel-us .tc-line-legend { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; margin-bottom: 20px; }
+    #panel-us .tc-line { display: inline-block; width: 18px; height: 4px; border-radius: 3px; margin-right: 8px; vertical-align: middle; }
+    #panel-us .tc-ema20 { background: #4A4A4A; }
+    #panel-us .tc-ma20 { background: #B5B5B5; }
+    #panel-us .tc-ema60 { background: #D32F2F; }
+    #panel-us .tc-ma60 { background: #EF9A9A; }
+    #panel-us .tc-ema120 { background: #1565C0; }
+    #panel-us .tc-ma120 { background: #90CAF9; }
+    #panel-us .tc-peak { background: #EFD146; }
+    #panel-us .tc-value { background: #9CC8F5; }
+    #panel-us .tc-expl { margin: 8px 0; }
+    #panel-us .tc-info p, #panel-us .tc-footer p { color: #5F5A52; margin: 12px 0 0; }
+    #panel-us .tc-info h3 + p { margin-top: 0; }
+    #panel-us .tc-footer p:first-child { margin-top: 0; }
+    #panel-us .tc-footer { margin-bottom: 0; }
+    #panel-us .tc-swatch { margin-right: 7px; }
+    #panel-us .tc-swatch.green { background: #1F9D55; }
+    #panel-us .tc-swatch.black { background: #111111; }
+    #panel-us .tc-swatch.gray { background: #9E9E9E; }
+
+    #panel-us #trend-candles { background: transparent; border: 0; border-radius: 0; padding: 0; gap: 18px; }
+    #panel-us .tc-card {
+      background: #FFFDF8; color: #1B1B1B; border: 1px solid #DDD4C6;
+      border-radius: 18px; padding: 16px 14px 14px; min-width: 0;
+    }
+    #panel-us .tc-card .tc-head { flex-wrap: nowrap; align-items: flex-start; gap: 8px; margin-bottom: 14px; }
+    #panel-us .tc-card .tc-head > div:first-child { min-width: 0; }
+    #panel-us .tc-title { font-size: 19px; line-height: 1.35; color: #1B1B1B; }
+    #panel-us .tc-meta { color: #5F5A52; font-size: 13px; margin-top: 5px; overflow-wrap: anywhere; }
+    #panel-us .tc-land-btn, #panel-us .tc-land-exit {
+      background: #FFFDF8; color: #45413A; border-color: #DDD4C6;
+      min-height: 30px; padding: 3px 9px; font-size: 12px;
+    }
+    #panel-us .tc-stats { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 6px 16px; margin-bottom: 5px; }
+    #panel-us .tc-stats > div { min-width: 0; }
+    #panel-us .tc-stats > div > span { display: block; color: #777570; font-size: 12px; margin-bottom: 4px; }
+    #panel-us .tc-stats strong { display: block; font-size: 17px; line-height: 1.3; font-weight: 750; white-space: nowrap; color: #1B1B1B; }
+    #panel-us .tc-stats strong.green { color: #1F9D55; }
+    #panel-us .tc-stats strong.black { color: #111111; }
+    #panel-us .tc-stats strong.gray { color: #777570; }
+    #panel-us .tc-stats strong .tc-open { display: inline; margin-left: 4px; font-size: 11px; font-weight: 600; color: #8A6A12; }
+    #panel-us .tc-stats strong .tc-open[hidden] { display: none; }
+    #panel-us .tc-data-note { color: #777570; font-size: 11px; line-height: 1.5; margin-bottom: 10px; }
+    #panel-us .tc-chart-wrap { height: 360px; background: #F7F6F2; border: 1px solid #E3DDD1; border-radius: 14px; overflow: hidden; }
+    #panel-us .tc-profile-note, #panel-us .tc-deduct-note { color: #5F5A52; font-size: 11px; line-height: 1.55; margin-top: 7px; overflow-wrap: anywhere; }
+    #panel-us .tc-deduct-note { margin-top: 2px; }
+    #panel-us .tc-landscape-legend { display: none; }
+    @media (min-width: 720px) {
+      #panel-us .tc-chart-wrap { height: 440px; }
+      #panel-us #trend-candles { padding: 0; }
+      #panel-us .tc-card { padding: 18px; }
+    }
+    @media (max-width: 380px) {
+      #panel-us #trend-candles { padding: 0; }
+      #panel-us .tc-card { padding: 12px 8px 10px; border-radius: 14px; }
+      #panel-us .tc-info { padding: 12px; }
+      #panel-us .tc-title { font-size: 17px; }
+      #panel-us .tc-meta { font-size: 12px; }
+      #panel-us .tc-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+      #panel-us .tc-stat-date { grid-column: 1 / -1; }
+      #panel-us .tc-stats strong { font-size: 15px; }
+    }
+    html.tc-land-on #panel-us.main-panel { background: #EFEAE1; }
+    html.tc-land-on #panel-us #trend-candles { padding: 0; border-radius: 0; margin: 0; }
+    html.tc-land-on #panel-us .tc-card.tc-land { padding: 8px 10px; }
+    html.tc-land-on #panel-us .tc-card.tc-land .tc-head {
+      display: grid; grid-template-columns: minmax(0, 1fr) auto; margin-bottom: 4px; gap: 2px 8px; flex: 0 0 auto;
+    }
+    html.tc-land-on #panel-us .tc-card.tc-land .tc-title { display: inline; font-size: 16px; }
+    html.tc-land-on #panel-us .tc-card.tc-land .tc-meta { display: inline; margin-left: 8px; font-size: 11px; }
+    html.tc-land-on #panel-us .tc-stats { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 0 0 2px; flex: 0 0 auto; }
+    html.tc-land-on #panel-us .tc-stats > div { display: flex; align-items: baseline; gap: 5px; }
+    html.tc-land-on #panel-us .tc-stats > div > span { margin: 0; font-size: 11px; }
+    html.tc-land-on #panel-us .tc-stats strong { font-size: 13px; }
+    html.tc-land-on #panel-us .tc-data-note { margin: 0 0 4px; font-size: 10px; flex: 0 0 auto; }
+    html.tc-land-on #panel-us .tc-card.tc-land .tc-chart-wrap { flex: 1 1 auto; height: auto; min-height: 0; }
+    html.tc-land-on #panel-us .tc-profile-note { flex: 0 0 auto; margin-top: 4px; font-size: 10px; line-height: 1.3; }
+    html.tc-land-on #panel-us .tc-deduct-note { display: none; }
+    html.tc-land-on #panel-us .tc-landscape-legend { display: block; color: #5F5A52; font-size: 10px; line-height: 1.4; flex: 0 0 auto; }
+    html.tc-land-on #panel-us .tc-footer { display: none !important; }
+
   </style>
 </head>
 <body>
@@ -974,7 +1063,29 @@
   </div>
   <div id="panel-us" class="main-panel" data-main-panel="us">
   <h2>趋势变色 K 线</h2>
-  <p class="cycle-note" id="tc-lead">按 20 根双均线方向给 K 线上色（不是按当根涨跌；1D/3D/1W 各自用该周期的 K 线）。绿色：两条都向上，趋势对做多有利；红色：两条都向下，对做多不利；灰色：一上一下，趋势不明确。对照公开图还原，不能保证与 TradingView TOC 内部公式完全相同。仅供观察，不是买卖建议。</p>
+  <p class="cycle-note" id="tc-lead">均线组与筹码峰按公开规则重建，方便每天打开同一地址查看。</p>
+  <div class="tc-info">
+    <h3>均线颜色</h3>
+    <div class="tc-line-legend">
+      <div><i class="tc-line tc-ema20"></i>EMA20</div>
+      <div><i class="tc-line tc-ma20"></i>MA20</div>
+      <div><i class="tc-line tc-ema60"></i>EMA60</div>
+      <div><i class="tc-line tc-ma60"></i>MA60</div>
+      <div><i class="tc-line tc-ema120"></i>EMA120</div>
+      <div><i class="tc-line tc-ma120"></i>MA120</div>
+    </div>
+    <h3>K线颜色</h3>
+    <div class="tc-expl"><i class="tc-swatch green"></i>绿：MA20 与 EMA20 均向上</div>
+    <div class="tc-expl"><i class="tc-swatch black"></i>黑：两者均向下</div>
+    <div class="tc-expl"><i class="tc-swatch gray"></i>灰：一上一下</div>
+    <p>MA20 向上：收盘价高于 20 根K线前的收盘价。EMA20 向上：收盘价高于上一根的 EMA20。相等计为向下。1D/3D/1W 各自使用该周期的 K 线；颜色不按当根涨跌判断。</p>
+  </div>
+  <div class="tc-info">
+    <h3>标记</h3>
+    <p>黄点是最新一根往前第 20、60、120 根的收盘价（抵扣价）。右侧筹码峰覆盖大约最近两年日线；现价及以下为红，以上为灰，并标出最大峰与 70% 价值区边缘。</p>
+    <p><i class="tc-line tc-peak"></i>最大峰　　<i class="tc-line tc-value"></i>70% 价值区边缘（VAH / VAL）　　<span class="tc-current-key">现价（黄色虚线）</span></p>
+    <p>切换周期或时间范围时，右侧筹码峰始终固定为最近两年日线，现价取最新日线价格。价值区从最大峰开始，向相邻成交量较大的价格档扩展，直至包含至少 70% 的成交量。</p>
+  </div>
   <div class="tf-tabs tc-tf-tabs" id="tc-tf-tabs" role="tablist" aria-label="趋势变色周期">
     <button type="button" class="tf-tab on" data-tc-tf="1d" aria-pressed="true">1D</button>
     <button type="button" class="tf-tab" data-tc-tf="3d" aria-pressed="false">3D</button>
@@ -5884,19 +5995,21 @@
     loadMacroSnapshot().catch((e) => console.warn(e));
   /* ===== 趋势变色 K 线（美股栏） ===== */
   const TC_COLORS = {
-    green: "#2EC9B3",
-    black: "#C1121F",
-    gray: "#8B95A5",
-    blackStroke: "#C5CCD8",
-    ema20: "#6B7280",
-    ma20: "#B0B7C3",
-    ema60: "#E25555",
-    ma60: "#F0A0A0",
-    ema120: "#4C7CFF",
-    ma120: "#9DB6FF",
-    yellow: "#F5C542",
-    grid: "#232A38",
-    axis: "#8B95A5",
+    green: "#4B9A5C",
+    black: "#111111",
+    gray: "#9E9E9E",
+    ema20: "#4A4A4A",
+    ma20: "#B5B5B5",
+    ema60: "#D32F2F",
+    ma60: "#EF9A9A",
+    ema120: "#1565C0",
+    ma120: "#90CAF9",
+    yellow: "#EFD146",
+    profileBelow: "#C05550",
+    profileAbove: "#9C9C9B",
+    valueArea: "#9CC8F5",
+    grid: "#E3DDD1",
+    axis: "#777570",
   };
   const TC_KEYS = [
     { key: "BTCUSDT", short: "BTC" },
@@ -5929,11 +6042,6 @@
     if (TC_RANGES.some((r) => r.id === savedRange)) tcState.range = savedRange;
   } catch (e) {}
 
-  function tcColorLabel(c) {
-    if (c === "green") return "绿色 · 做多有利";
-    if (c === "black") return "红色 · 做多不利";
-    return "灰色 · 趋势不明";
-  }
   function tcFmtPrice(v) {
     if (v == null || !Number.isFinite(v)) return "—";
     return v.toLocaleString("en-US", { maximumFractionDigits: 2 });
@@ -6005,6 +6113,215 @@
       btn.setAttribute("aria-pressed", on ? "true" : "false");
     });
   }
+  const TC_LABEL = { "1d": "日线", "3d": "3日线", "1w": "周线" };
+  const TC_NAMES = { BTCUSDT: "BTC/USDT", NDX: "纳斯达克100", GSPC: "标普500" };
+  const TC_PROFILE_BINS = 80;
+  const tcComputed = new WeakMap();
+  const tcProfiles = new WeakMap();
+  window.__tcDebug = {};
+
+  function tcValidVolume(v) {
+    return typeof v === "number" && Number.isFinite(v) && v >= 0;
+  }
+  function tcPrice(v) {
+    if (v == null || !Number.isFinite(v)) return "—";
+    return v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+  function tcSetText(el, text) {
+    if (el && el.textContent !== text) el.textContent = text;
+  }
+  function tcCalculate(source) {
+    if (tcComputed.has(source)) return tcComputed.get(source);
+    const closes = source.map((b) => Number(b.c));
+    const bars = source.map((b) => Object.assign({}, b));
+    for (const n of [20, 60, 120]) {
+      const alpha = 2 / (n + 1);
+      let ema = null;
+      for (let i = 0; i < bars.length; i++) {
+        const b = bars[i];
+        // 存档均线使用了更早的预热数据；浏览器新增的日线从存档末值继续计算。
+        if (!b.browser && Number.isFinite(b["ema" + n])) {
+          ema = b["ema" + n];
+        } else {
+          if (ema !== null) ema = alpha * closes[i] + (1 - alpha) * ema;
+          else if (i >= n - 1) ema = closes.slice(i - n + 1, i + 1).reduce((x, y) => x + y, 0) / n;
+          b["ema" + n] = ema;
+        }
+        if (!(!b.browser && Number.isFinite(b["ma" + n]))) {
+          b["ma" + n] = i >= n - 1 ? closes.slice(i - n + 1, i + 1).reduce((x, y) => x + y, 0) / n : null;
+        }
+      }
+    }
+    for (let i = 0; i < bars.length; i++) {
+      if (i < 20 || !Number.isFinite(bars[i - 1].ema20)) continue;
+      const maUp = closes[i] > closes[i - 20];
+      const emaUp = closes[i] > bars[i - 1].ema20;
+      bars[i].color = maUp && emaUp ? "green" : !maUp && !emaUp ? "black" : "gray";
+    }
+    tcComputed.set(source, bars);
+    return bars;
+  }
+
+  let tcBtcLive = null;
+  let tcBtcFetching = false;
+  let tcBtcState = "loading";
+  let tcMerged = null;
+
+  function tcSeriesBars(key, tf) {
+    const data = tcState.data;
+    const series = data && data.series && data.series[key];
+    const s = tcGetTfSeries(series, tf);
+    if (!s || !Array.isArray(s.bars) || !s.bars.length) return [];
+    const baseEnd = s.displayEnd || s.bars[s.bars.length - 1].d;
+    let source = s.bars;
+    if (s.bars[s.bars.length - 1].d > baseEnd) source = s.bars.filter((b) => b.d <= baseEnd);
+    if (key === "BTCUSDT" && tf === "1d" && tcBtcLive) {
+      if (!tcMerged || tcMerged.source !== source || tcMerged.data !== data || tcMerged.live !== tcBtcLive) {
+        const last = source[source.length - 1];
+        const extra = tcBtcLive.filter((b) => b.d > last.d);
+        let merged = source;
+        if (extra.length && extra[0].d === tcAddDays(last.d, 1)) {
+          merged = source.concat(extra);
+        }
+        tcMerged = { source, data, live: tcBtcLive, merged };
+      }
+      source = tcMerged.merged;
+    }
+    return tcCalculate(source);
+  }
+
+  async function tcRefreshBtc() {
+    if (tcBtcFetching || !tcState.data) return;
+    const btc = tcState.data.series && tcState.data.series.BTCUSDT;
+    const s = tcGetTfSeries(btc, "1d");
+    if (!s || !s.bars || !s.bars.length) return;
+    tcBtcFetching = true;
+    try {
+      const last = s.bars[s.bars.length - 1];
+      let result = null, lastError = null;
+      for (const base of ["https://api.binance.com/api/v3/klines", "https://data-api.binance.vision/api/v3/klines"]) {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 8000);
+        try {
+          const url = base + "?symbol=BTCUSDT&interval=1d&limit=1000&startTime=" + (Date.parse(last.d + "T00:00:00Z") + 86400000);
+          const res = await fetch(url, { cache: "no-store", signal: controller.signal });
+          if (!res.ok) throw new Error("Binance " + res.status);
+          const rows = await res.json();
+          if (!Array.isArray(rows)) throw new Error("Binance data");
+          const now = Date.now();
+          const parsed = [];
+          let expected = tcAddDays(last.d, 1);
+          for (const x of rows) {
+            if (!Array.isArray(x) || x.length < 7) throw new Error("Binance row");
+            const d = new Date(Number(x[0])).toISOString().slice(0, 10);
+            const [o, h, l, c, v] = [x[1], x[2], x[3], x[4], x[5]].map((z) => z == null ? NaN : Number(z));
+            if (d !== expected || ![o, h, l, c].every((z) => Number.isFinite(z) && z > 0) ||
+                l > Math.min(o, c) || h < Math.max(o, c)) throw new Error("Binance gap or invalid bar");
+            parsed.push({ d, t: Math.floor(Number(x[0]) / 1000), o, h, l, c,
+              v: tcValidVolume(v) ? v : null, end: d, closeTime: Number(x[6]), browser: true });
+            expected = tcAddDays(d, 1);
+          }
+          // 最新一根必须是当前 UTC 日，避免把不完整响应当成实时数据。
+          const today = new Date(now).toISOString().slice(0, 10);
+          const newest = parsed.length ? parsed[parsed.length - 1].d : last.d;
+          if (newest < today) throw new Error("Binance stale data");
+          result = parsed;
+          break;
+        } catch (e) {
+          lastError = e;
+        } finally {
+          clearTimeout(timer);
+        }
+      }
+      if (!result) throw lastError || new Error("Binance unavailable");
+      tcBtcLive = result;
+      tcBtcState = "live";
+      tcMerged = null;
+    } catch (e) {
+      tcBtcLive = null;
+      tcBtcState = "fallback";
+      tcMerged = null;
+    } finally {
+      tcBtcFetching = false;
+      try {
+        if (tcState.data !== null) paintTrendCandles();
+      } catch (e) { console.warn(e); }
+    }
+  }
+
+  function tcProfile(daily) {
+    if (!daily.length) return null;
+    if (tcProfiles.has(daily)) return tcProfiles.get(daily);
+    const latest = daily[daily.length - 1];
+    const start = tcMinusYears(latest.d, 2);
+    const rows = daily.filter((b) => b.d >= start && b.d <= latest.d);
+    const missing = rows.filter((b) => !tcValidVolume(b.v));
+    let p;
+    if (missing.length) {
+      p = { available: false, start: rows[0].d, end: latest.d, count: rows.length,
+        missing: missing.length, message: "筹码峰暂不可用：" + missing.length + " 根日线缺少成交量，K 线仍正常显示。" };
+    } else {
+      const lo = Math.min(...rows.map((b) => b.l));
+      const hi = Math.max(...rows.map((b) => b.h));
+      const n = TC_PROFILE_BINS;
+      const step = (hi > lo ? hi - lo : Math.max(1, Math.abs(hi) * 0.01)) / n;
+      const bins = new Array(n).fill(0);
+      let total = 0;
+      for (const b of rows) {
+        const vol = b.v;
+        total += vol;
+        if (!vol) continue;
+        if (b.h === b.l) {
+          const idx = Math.max(0, Math.min(n - 1, Math.floor((b.c - lo) / step)));
+          bins[idx] += vol;
+          continue;
+        }
+        const first = Math.max(0, Math.min(n - 1, Math.floor((b.l - lo) / step)));
+        const last = Math.max(0, Math.min(n - 1, Math.floor((b.h - lo) / step)));
+        for (let i = first; i <= last; i++) {
+          const a = lo + i * step, z = lo + (i + 1) * step;
+          const overlap = Math.min(z, b.h) - Math.max(a, b.l);
+          if (overlap > 0) bins[i] += vol * overlap / (b.h - b.l);
+        }
+      }
+      if (!(total > 0)) {
+        p = { available: false, start: rows[0].d, end: latest.d, count: rows.length,
+          missing: 0, message: "筹码峰暂不可用：最近两年日线没有可用成交量。" };
+      } else {
+        let poc = 0;
+        for (let i = 1; i < n; i++) if (bins[i] > bins[poc]) poc = i;
+        let vl = poc, vh = poc, accumulated = bins[poc];
+        while (accumulated < total * 0.7 && (vl > 0 || vh < n - 1)) {
+          const up = vh < n - 1 ? bins[vh + 1] : -1;
+          const down = vl > 0 ? bins[vl - 1] : -1;
+          if (up >= down) accumulated += bins[++vh];
+          else accumulated += bins[--vl];
+        }
+        p = { available: true, start: rows[0].d, end: latest.d, count: rows.length,
+          lo, hi: lo + step * n, step, bins, total, accumulated, current: latest.c,
+          poc: lo + (poc + 0.5) * step, pocIndex: poc,
+          vah: lo + (vh + 1) * step, val: lo + vl * step };
+      }
+    }
+    tcProfiles.set(daily, p);
+    return p;
+  }
+
+  function tcVisibleBars(all, key, tf) {
+    if (!all.length) return [];
+    const rg = tcCurrentRange();
+    const daily = tcSeriesBars(key, "1d");
+    const lastDaily = daily.length ? daily[daily.length - 1] : all[all.length - 1];
+    let start = tcRangeStart(rg);
+    if (rg === "2y") {
+      start = tcMinusYears(lastDaily.d, 2);
+    } else if (key === "BTCUSDT" && lastDaily.browser && tcState.data.rangeAnchorEnd &&
+               lastDaily.d > tcState.data.rangeAnchorEnd) {
+      start = tcMinusYears(tcAddDays(lastDaily.d, 1), tcRangeInfo(rg).years);
+    }
+    return all.filter((b) => tcBarEnd(b) >= start);
+  }
+
   function tcEnsureCard(host, key, title) {
     let card = host.querySelector('[data-tc="' + key + '"]');
     if (card) return card;
@@ -6015,32 +6332,30 @@
       '<div class="tc-head">' +
         '<div><div class="tc-title">' + title + '</div><div class="tc-meta" data-tc-meta></div></div>' +
         '<div class="tc-head-side">' +
-          '<span class="tc-badge gray" data-tc-badge>—</span>' +
           '<button type="button" class="tc-land-btn" data-tc-land="' + key + '">横版</button>' +
           '<button type="button" class="tc-land-exit" data-tc-land-exit>退出横版</button>' +
         '</div>' +
       '</div>' +
-      '<div class="tc-chart-wrap"><canvas data-tc-canvas width="600" height="280"></canvas></div>' +
-      '<div class="tc-legend">' +
-        '<span><i class="tc-swatch green"></i>绿=双向上</span>' +
-        '<span><i class="tc-swatch black"></i>红=双向下</span>' +
-        '<span><i class="tc-swatch gray"></i>灰=分歧</span>' +
-        '<span><i class="tc-swatch ema20"></i>EMA20</span>' +
-        '<span><i class="tc-swatch ma20"></i>MA20</span>' +
-        '<span><i class="tc-swatch ema60"></i>EMA60</span>' +
-        '<span><i class="tc-swatch ma60"></i>MA60</span>' +
-        '<span><i class="tc-swatch ema120"></i>EMA120</span>' +
-        '<span><i class="tc-swatch ma120"></i>MA120</span>' +
-        '<span><i class="tc-swatch yellow"></i>抵扣价</span>' +
-      '</div>';
+      '<div class="tc-stats">' +
+        '<div class="tc-stat-date"><span>日期</span><strong><span data-tc-date></span><small class="tc-open" data-tc-open hidden>未收盘</small></strong></div>' +
+        '<div><span data-tc-close-label>收盘</span><strong data-tc-close></strong></div>' +
+        '<div><span>K线</span><strong class="tc-color" data-tc-badge></strong></div>' +
+        '<div><span>数据</span><strong data-tc-status></strong></div>' +
+      '</div>' +
+      '<div class="tc-data-note" data-tc-note></div>' +
+      '<div class="tc-chart-wrap"><canvas data-tc-canvas width="600" height="360" role="img"></canvas></div>' +
+      '<div class="tc-profile-note" data-tc-profile></div>' +
+      '<div class="tc-deduct-note" data-tc-deduct></div>' +
+      '<div class="tc-landscape-legend">绿色：双向上　黑色：双向下　灰色：一上一下　黄点：抵扣价　黄线：最大峰　蓝线：70% 价值区　虚线：现价</div>';
     host.appendChild(card);
     return card;
   }
-  function tcDrawOne(canvas, bars, key, latest) {
+
+  function tcDrawOne(canvas, bars, key, all, profile, dots) {
     if (!canvas) return;
     const wrap = canvas.parentElement;
     const cssW = Math.max(1, (wrap && wrap.clientWidth) || canvas.clientWidth || 300);
-    const cssH = Math.max(1, (wrap && wrap.clientHeight) || 280);
+    const cssH = Math.max(1, (wrap && wrap.clientHeight) || 360);
     const dpr = Math.max(1, window.devicePixelRatio || 1);
     const bw = Math.round(cssW * dpr), bh = Math.round(cssH * dpr);
     if (canvas.width !== bw || canvas.height !== bh) {
@@ -6056,59 +6371,111 @@
       ctx.fillText("暂无数据", cssW / 2, cssH / 2);
       return;
     }
-    const left = 8, right = 52, top = 10, bottom = 22;
-    const plot = { x: left, y: top, w: Math.max(10, cssW - left - right), h: Math.max(10, cssH - top - bottom) };
+    const hasProfile = !!(profile && profile.available);
+    const left = 8, right = cssW - 8, top = 34, bottom = 28;
+    const profileW = hasProfile ? Math.max(48, (right - left) * 0.235) : 0;
+    const gap = hasProfile ? 8 : 0;
+    const plot = { x: left, y: top, w: Math.max(10, right - left), h: Math.max(10, cssH - top - bottom) };
+    const candleW = Math.max(10, plot.w - profileW - gap);
+    const index = new Map(all.map((b, i) => [b.d, i]));
+    const firstIndex = index.get(bars[0].d);
+    const lastIndex = index.get(bars[bars.length - 1].d);
+
     let lo = Infinity, hi = -Infinity;
     for (const b of bars) {
-      lo = Math.min(lo, b.l);
-      hi = Math.max(hi, b.h);
-      for (const k of ["ma20","ma60","ma120","ema20","ema60","ema120"]) {
-        const v = b[k];
-        if (v != null && Number.isFinite(v)) { lo = Math.min(lo, v); hi = Math.max(hi, v); }
-      }
+      lo = Math.min(lo, b.l, ...["ma20","ma60","ma120","ema20","ema60","ema120"].map((k) => b[k]).filter(Number.isFinite));
+      hi = Math.max(hi, b.h, ...["ma20","ma60","ma120","ema20","ema60","ema120"].map((k) => b[k]).filter(Number.isFinite));
     }
-    const ded = (latest && latest.deduct) || {};
-    for (const k of ["20","60","120"]) {
-      const v = ded[k];
-      if (v != null && Number.isFinite(v)) { lo = Math.min(lo, v); hi = Math.max(hi, v); }
+    if (hasProfile) {
+      lo = Math.min(lo, profile.lo);
+      hi = Math.max(hi, profile.hi);
     }
+    const visibleDots = dots.filter((d) => d.index >= firstIndex && d.index <= lastIndex);
+    for (const d of visibleDots) { lo = Math.min(lo, d.c); hi = Math.max(hi, d.c); }
     if (!(hi > lo)) { hi = lo + 1; }
-    const pad = (hi - lo) * 0.04;
+    const pad = (hi - lo) * 0.06;
     lo -= pad; hi += pad;
     const n = bars.length;
-    const slot = plot.w / n;
-    const bodyW = Math.max(1, Math.min(7, slot * 0.62));
+    const slot = candleW / n;
+    const bodyW = Math.max(0.65, Math.min(7, slot * 0.62));
     const yAt = (v) => plot.y + plot.h * (1 - (v - lo) / (hi - lo));
     const xAt = (i) => plot.x + slot * (i + 0.5);
+
     ctx.font = "11px -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif";
     ctx.lineWidth = 1;
-    ctx.textAlign = "left";
-    ctx.textBaseline = "middle";
     for (let i = 0; i <= 4; i++) {
-      const v = lo + (hi - lo) * (1 - i / 4);
-      const y = Math.round(yAt(v)) + 0.5;
+      const v = hi - (hi - lo) * i / 4;
+      const y = yAt(v);
       ctx.strokeStyle = TC_COLORS.grid;
-      ctx.beginPath(); ctx.moveTo(plot.x, y); ctx.lineTo(plot.x + plot.w, y); ctx.stroke();
-      ctx.fillStyle = TC_COLORS.axis;
-      ctx.fillText(tcFmtPrice(v), plot.x + plot.w + 6, y);
+      ctx.beginPath(); ctx.moveTo(plot.x, y); ctx.lineTo(right, y); ctx.stroke();
     }
-    const labelN = Math.max(3, Math.min(6, Math.floor(plot.w / 56)));
+    function drawAxisLabels() {
+    for (let i = 0; i <= 4; i++) {
+      const v = hi - (hi - lo) * i / 4;
+      const y = yAt(v);
+      ctx.fillStyle = TC_COLORS.axis;
+      ctx.textAlign = "left"; ctx.textBaseline = "bottom";
+      const label = Math.abs(v) >= 1000 ? Math.round(v).toLocaleString("en-US") : v.toFixed(2);
+      ctx.lineWidth = 3;
+      ctx.strokeStyle = "#F7F6F2";
+      ctx.lineJoin = "round";
+      ctx.strokeText(label, plot.x, y - 2);
+      ctx.fillText(label, plot.x, y - 2);
+    }
+    ctx.lineWidth = 1;
+    }
     ctx.textBaseline = "top";
     ctx.fillStyle = TC_COLORS.axis;
-    let lastLabel = "";
-    for (let i = 0; i < labelN; i++) {
-      const idx = labelN === 1 ? 0 : Math.round(i * (n - 1) / (labelN - 1));
+    const labelIndices = cssW >= 850 ? [0.0, 0.25, 0.5, 0.75, 1].map((f) => Math.round((n - 1) * f)) : [0, n - 1];
+    labelIndices.forEach((idx, j) => {
       const label = tcFmtDate(bars[idx].d);
-      if (label === lastLabel) continue;
-      lastLabel = label;
-      const x = xAt(idx);
-      ctx.textAlign = i === 0 ? "left" : i === labelN - 1 ? "right" : "center";
-      ctx.fillText(label, x, plot.y + plot.h + 6);
-    }
+      ctx.textAlign = j === 0 ? "left" : j === labelIndices.length - 1 ? "right" : "center";
+      const x = j === labelIndices.length - 1 ? plot.x + candleW : xAt(idx);
+      ctx.fillText(label, j === 0 ? plot.x : x, plot.y + plot.h + 8);
+    });
+
     ctx.save();
     ctx.beginPath();
-    ctx.rect(plot.x, plot.y, plot.w, plot.h);
+    ctx.rect(0, Math.max(0, plot.y - 6), cssW, plot.h + 12);
     ctx.clip();
+
+    if (hasProfile) {
+      const maxVol = Math.max(...profile.bins);
+      for (let i = 0; i < profile.bins.length; i++) {
+        const a = profile.lo + i * profile.step;
+        const z = a + profile.step;
+        const width = maxVol > 0 ? profile.bins[i] / maxVol * profileW : 0;
+        if (width <= 0) continue;
+        const yTop = yAt(z), yBottom = yAt(a);
+        const spacing = (yBottom - yTop) >= 2.5 ? 0.7 : 0;
+        // 同一价格档跨越现价时，按现价分成上下两部分。
+        const pieces = [];
+        if (a > profile.current) pieces.push([a, z, TC_COLORS.profileAbove]);
+        else if (z <= profile.current) pieces.push([a, z, TC_COLORS.profileBelow]);
+        else {
+          pieces.push([a, profile.current, TC_COLORS.profileBelow]);
+          pieces.push([profile.current, z, TC_COLORS.profileAbove]);
+        }
+        for (const [p0, p1, color] of pieces) {
+          ctx.fillStyle = color;
+          const yy = yAt(p1);
+          const end = yAt(p0);
+          const hh = Math.max(0.3, end - yy - (p0 === a ? spacing : 0));
+          ctx.fillRect(right - width, yy, width, hh);
+        }
+      }
+      for (const [value, color, width] of [
+        [profile.vah, TC_COLORS.valueArea, 1],
+        [profile.val, TC_COLORS.valueArea, 1],
+        [profile.poc, TC_COLORS.yellow, 2]
+      ]) {
+        ctx.strokeStyle = color;
+        ctx.lineWidth = width;
+        ctx.beginPath(); ctx.moveTo(right - profileW, yAt(value)); ctx.lineTo(right, yAt(value)); ctx.stroke();
+      }
+    }
+
+    ctx.lineWidth = slot < 1 ? 0.65 : 1;
     for (let i = 0; i < n; i++) {
       const b = bars[i];
       const x = xAt(i);
@@ -6121,13 +6488,13 @@
       ctx.stroke();
       const topY = Math.min(yO, yC);
       const botY = Math.max(yO, yC);
-      const bhgt = Math.max(1, botY - topY);
       ctx.fillStyle = color;
-      ctx.fillRect(x - bodyW / 2, topY, bodyW, bhgt);
+      ctx.fillRect(x - bodyW / 2, topY, bodyW, Math.max(1, botY - topY));
     }
     function strokeMA(field, color, width) {
       ctx.strokeStyle = color;
       ctx.lineWidth = width;
+      ctx.lineJoin = "round";
       ctx.beginPath();
       let started = false;
       for (let i = 0; i < n; i++) {
@@ -6145,22 +6512,41 @@
     strokeMA("ema60", TC_COLORS.ema60, 1.35);
     strokeMA("ma20", TC_COLORS.ma20, 1.15);
     strokeMA("ema20", TC_COLORS.ema20, 1.35);
-    const lastIdx = n - 1;
-    const lx = xAt(lastIdx);
-    for (const k of ["20","60","120"]) {
-      const v = ded[k];
-      if (v == null || !Number.isFinite(v)) continue;
-      const y = yAt(v);
+
+    const latest = all[all.length - 1];
+    const current = profile && profile.available ? profile.current :
+      (tcSeriesBars(key, "1d").slice(-1)[0] || latest).c;
+    if (current >= lo && current <= hi) {
+      ctx.save();
+      ctx.setLineDash([4, 3]);
+      ctx.strokeStyle = "#D8B92F";
+      ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(plot.x, yAt(current)); ctx.lineTo(right, yAt(current)); ctx.stroke();
+      ctx.restore();
+    }
+    const drawnDots = [];
+    for (const d of visibleDots) {
+      const x = xAt(d.index - firstIndex), y = yAt(d.c);
       ctx.beginPath();
       ctx.fillStyle = TC_COLORS.yellow;
-      ctx.arc(lx, y, 3.2, 0, Math.PI * 2);
+      ctx.arc(x, y, 4.2, 0, Math.PI * 2);
       ctx.fill();
       ctx.strokeStyle = "#3a2f10";
       ctx.lineWidth = 1;
       ctx.stroke();
+      drawnDots.push({ n: d.n, d: d.d, c: d.c, x, y });
     }
     ctx.restore();
+    ctx.font = "11px -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif";
+    drawAxisLabels();
+    window.__tcDebug[key] = {
+      tf: tcCurrentTf(), range: tcCurrentRange(), all, bars, dots, drawnDots, profile,
+      current, cssW, cssH
+    };
+    canvas.setAttribute("aria-label", (TC_NAMES[key] || key) + " " + TC_LABEL[tcCurrentTf()] +
+      " K线、均线与最近两年筹码峰，" + latest.d + "，" + tcPrice(latest.c));
   }
+
   function paintTrendCandles() {
     const host = $("trend-candles");
     const status = $("tc-status");
@@ -6177,37 +6563,73 @@
     if (!tcState.data) return;
     if (status) status.remove();
     const tf = tcCurrentTf();
-    const asOf = tcState.data.asOf || {};
     const lead = $("tc-lead");
-    const asOfBits = TC_KEYS.map((item) => {
-      const a = asOf[item.key];
-      const d = (a && typeof a === "object") ? (a[tf] || a["1d"]) : a;
-      return item.short + " " + (d || "—");
-    }).join("，");
     if (lead) {
-      lead.textContent = "按该周期 20 根双均线方向给 K 线上色（不是按当根涨跌）。当前周期 " + tf.toUpperCase() + "，时间范围 " + tcRangeInfo(tcCurrentRange()).label + (tcCurrentRange() === "all" ? "（最近 8 年）" : "") + "。绿色：两条都向上；红色：两条都向下；灰色：一上一下。数据截至已收盘（" + asOfBits + "）。对照公开图还原，不能保证与 TradingView TOC 内部公式完全相同。仅供观察，不是买卖建议。";
+      tcSetText(lead, "均线组与筹码峰按公开规则重建，方便每天打开同一地址查看。当前周期 " + tf.toUpperCase() +
+        "，时间范围 " + tcRangeInfo(tcCurrentRange()).label + (tcCurrentRange() === "all" ? "（最近 8 年）" : "") + "。");
     }
     for (const item of TC_KEYS) {
       const series = (tcState.data.series || {})[item.key];
-      const tfSeries = tcGetTfSeries(series, tf);
-      if (!tfSeries) continue;
-      const card = tcEnsureCard(host, item.key, (series && series.title) || item.short);
-      const bars = tcDisplayBars(tfSeries);
-      const latest = tfSeries.latest || (bars.length ? { d: bars[bars.length-1].d, c: bars[bars.length-1].c, color: bars[bars.length-1].color, deduct: {} } : null);
-      const meta = card.querySelector("[data-tc-meta]");
+      const all = tcSeriesBars(item.key, tf);
+      if (!all.length) continue;
+      const card = tcEnsureCard(host, item.key, TC_NAMES[item.key] || (series && series.title) || item.short);
+      const bars = tcVisibleBars(all, item.key, tf);
+      const latest = all[all.length - 1];
+      const daily = tcSeriesBars(item.key, "1d");
+      const profile = tcProfile(daily);
+      const dots = [];
+      for (const n of [20, 60, 120]) {
+        const i = all.length - 1 - n;
+        if (i >= 0) dots.push({ n, index: i, d: all[i].d, c: all[i].c });
+      }
+      const isLive = item.key === "BTCUSDT" && tf === "1d" && tcBtcState === "live";
+      const isOpen = !!(isLive && latest.browser && latest.closeTime >= Date.now());
+      let source;
+      if (item.key === "BTCUSDT") source = "Binance BTCUSDT 现货" + TC_LABEL[tf] + "（UTC）";
+      else {
+        const sym = item.key === "NDX" ? "^NDX" : "^GSPC";
+        source = "Yahoo Finance " + sym + " " + (tf === "1d" ? "日线" :
+          tf === "3d" ? "3日线（每 3 根日线合成）" : "周线（日线合成）");
+      }
+      tcSetText(card.querySelector("[data-tc-meta]"), source + " · " + tf.toUpperCase());
+      tcSetText(card.querySelector("[data-tc-date]"), latest.d);
+      card.querySelector("[data-tc-open]").hidden = !isOpen;
+      tcSetText(card.querySelector("[data-tc-close]"), tcPrice(latest.c));
       const badge = card.querySelector("[data-tc-badge]");
-      if (latest && meta) {
-        const shownFrom = bars.length ? bars[0].d : "";
-        const shownTo = bars.length ? bars[bars.length - 1].d : "";
-        meta.textContent = tf.toUpperCase() + " · " + tcRangeInfo(tcCurrentRange()).label + " · 截至 " + latest.d + " 收盘 " + tcFmtPrice(latest.c) + " · 显示 " + shownFrom + " 至 " + shownTo;
+      const col = latest.color || "gray";
+      badge.className = "tc-color " + col;
+      tcSetText(badge, col === "green" ? "绿" : col === "black" ? "黑" : "灰");
+      tcSetText(card.querySelector("[data-tc-status]"), isLive ? "实时" : "每日更新");
+      let note;
+      if (isLive) note = "浏览器每 60 秒从 Binance 更新" + (isOpen ? "；当前日线未收盘" : "");
+      else {
+        note = "最近已收盘：" + (latest.end || latest.d);
+        if (item.key === "BTCUSDT" && tf === "1d") {
+          note += tcBtcState === "fallback" ? "；实时行情暂不可用，显示已发布数据" : "；正在获取实时行情";
+        }
       }
-      if (latest && badge) {
-        badge.className = "tc-badge " + (latest.color || "gray");
-        badge.textContent = tcColorLabel(latest.color || "gray");
-      }
-      const canvas = card.querySelector("[data-tc-canvas]");
-      tcDrawOne(canvas, bars, item.key, latest);
+      tcSetText(card.querySelector("[data-tc-note]"), note);
+      tcSetText(card.querySelector("[data-tc-profile]"), profile && profile.available ?
+        "筹码峰 " + profile.start + " 至 " + profile.end + "（最近两年日线）｜峰 " + tcPrice(profile.poc) +
+          "｜VAH " + tcPrice(profile.vah) + "｜VAL " + tcPrice(profile.val) :
+        (profile ? profile.message : "筹码峰暂不可用"));
+      const first = bars.length ? bars[0].d : "";
+      const hiddenDots = dots.filter((d) => bars.length && d.d < first);
+      tcSetText(card.querySelector("[data-tc-deduct]"), "抵扣价：" +
+        dots.map((d) => d.n + "根 " + tcPrice(d.c)).join(" · ") +
+        (hiddenDots.length ? "（" + hiddenDots.map((d) => d.n).join("、") + " 根前的黄点不在当前显示范围内）" : ""));
+      tcDrawOne(card.querySelector("[data-tc-canvas]"), bars, item.key, all, profile, dots);
     }
+    let footer = host.querySelector(".tc-footer");
+    if (!footer) {
+      footer = document.createElement("div");
+      footer.className = "tc-footer";
+      footer.innerHTML =
+        "<p>K线颜色是对 LEI（@TheMarketMemo）图表规则的重建，并非其未公开源码。</p>" +
+        "<p>右侧筹码峰把每日成交量均匀摊到当日最低价到最高价，是近似计算，并非 TradingView VRVP。</p>" +
+        "<p>BTC 使用 Binance BTCUSDT 现货、UTC 日线。美股指数由每日更新脚本从 Yahoo Finance 拉取日线。本页不构成投资建议。</p>";
+    }
+    if (host.lastElementChild !== footer) host.appendChild(footer);
   }
   window.__tcRepaint = paintTrendCandles;
   function setTrendCandleTf(tf) {
@@ -6229,6 +6651,7 @@
       const bust = (u) => u + (u.includes("?") ? "&" : "?") + "t=" + Date.now();
       const payload = await fetchJson(bust("./trend-candles.json"));
       tcState.data = payload;
+      tcMerged = null;
       tcState.error = "";
       if (payload && payload.defaultTf && TC_TFS.some((t) => t.id === payload.defaultTf) && !localStorage.getItem(TC_TF_KEY)) {
         tcState.tf = payload.defaultTf;
@@ -6239,8 +6662,15 @@
       paintTrendCandles();
     } finally {
       tcState.loading = false;
+      if (tcState.data) tcRefreshBtc();
     }
   }
+  setInterval(() => {
+    if (!document.hidden && tcState.data) tcRefreshBtc();
+  }, 60000);
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden && tcState.data) tcRefreshBtc();
+  });
   function tcRedrawSoon() {
     requestAnimationFrame(() => { try { paintTrendCandles(); } catch (e) {} });
     setTimeout(() => { try { paintTrendCandles(); } catch (e) {} }, 350);
