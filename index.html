@@ -1063,7 +1063,7 @@
   </div>
   <div id="panel-us" class="main-panel" data-main-panel="us">
   <h2>趋势变色 K 线</h2>
-  <p class="cycle-note" id="tc-lead">均线组与筹码峰按公开规则重建，方便每天打开同一地址查看。</p>
+  <p class="cycle-note" id="tc-lead">BTC/USDT、ETH/USDT、SOL/USDT、纳斯达克100 与标普500。均线组与筹码峰按公开规则重建，方便每天打开同一地址查看。BTC、ETH、SOL 的 1D 每 60 秒更新。</p>
   <div class="tc-info">
     <h3>均线颜色</h3>
     <div class="tc-line-legend">
@@ -1233,7 +1233,7 @@
     事件日程另参考美联储 FOMC 日历、美国劳工统计局（BLS）、经济分析局（BEA）与 Polymarket，事件观察不构成投资建议。<br>
     危机观察为 1 至 10 级公开序列读数，10 为最高，不是买卖建议，也不确认金融危机已经发生。<br>
     X 关注栏为所列账号的公开帖快照，正文为中文译文，点开可查看原文；内容由发帖人发布，可能有延迟，不是投资建议。<br>
-    趋势变色 K 线可切换 1D/3D/1W，按该周期 20 根 EMA/MA 方向上色；BTC 来自币安 BTCUSDT 对应周期，纳斯达克100（^NDX）与标普500（^GSPC）日线来自公开行情快照（3D 由连续 3 根已收盘日线合成，1W 按周五收周），未收盘的当根不计入。对照公开图还原，不能保证与 TradingView TOC 内部公式逐项相同；仅供观察，不是买卖建议。<br>
+    趋势变色 K 线可切换 1D/3D/1W，按该周期 20 根 EMA/MA 方向上色；BTC、ETH、SOL 来自币安 BTCUSDT、ETHUSDT、SOLUSDT 对应周期，纳斯达克100（^NDX）与标普500（^GSPC）日线来自公开行情快照（3D 由连续 3 根已收盘日线合成，1W 按周五收周），未收盘的当根不计入。对照公开图还原，不能保证与 TradingView TOC 内部公式逐项相同；仅供观察，不是买卖建议。<br>
     仅供参考，不构成投资建议。<br>
     顶部选项卡可切换主要栏目；有更新时会在对应选项卡显示红点，点开后消失。行情为实时价格，不会为此亮红点。<br>
     右上角「刷新」会重新加载本页最新内容，不必关掉再打开。<br>
@@ -6013,6 +6013,8 @@
   };
   const TC_KEYS = [
     { key: "BTCUSDT", short: "BTC" },
+    { key: "ETHUSDT", short: "ETH" },
+    { key: "SOLUSDT", short: "SOL" },
     { key: "NDX", short: "NDX" },
     { key: "GSPC", short: "GSPC" },
   ];
@@ -6114,7 +6116,8 @@
     });
   }
   const TC_LABEL = { "1d": "日线", "3d": "3日线", "1w": "周线" };
-  const TC_NAMES = { BTCUSDT: "BTC/USDT", NDX: "纳斯达克100", GSPC: "标普500" };
+  const TC_NAMES = { BTCUSDT: "BTC/USDT", ETHUSDT: "ETH/USDT", SOLUSDT: "SOL/USDT", NDX: "纳斯达克100", GSPC: "标普500" };
+  const TC_CRYPTO = new Set(["BTCUSDT", "ETHUSDT", "SOLUSDT"]);
   const TC_PROFILE_BINS = 80;
   const tcComputed = new WeakMap();
   const tcProfiles = new WeakMap();
@@ -6162,10 +6165,7 @@
     return bars;
   }
 
-  let tcBtcLive = null;
-  let tcBtcFetching = false;
-  let tcBtcState = "loading";
-  let tcMerged = null;
+  const tcLive = Object.fromEntries([...TC_CRYPTO].map((key) => [key, { bars: null, fetching: false, state: "loading", merged: null }]));
 
   function tcSeriesBars(key, tf) {
     const data = tcState.data;
@@ -6175,27 +6175,29 @@
     const baseEnd = s.displayEnd || s.bars[s.bars.length - 1].d;
     let source = s.bars;
     if (s.bars[s.bars.length - 1].d > baseEnd) source = s.bars.filter((b) => b.d <= baseEnd);
-    if (key === "BTCUSDT" && tf === "1d" && tcBtcLive) {
-      if (!tcMerged || tcMerged.source !== source || tcMerged.data !== data || tcMerged.live !== tcBtcLive) {
+    const live = TC_CRYPTO.has(key) ? tcLive[key] : null;
+    if (live && tf === "1d" && live.bars) {
+      if (!live.merged || live.merged.source !== source || live.merged.data !== data || live.merged.live !== live.bars) {
         const last = source[source.length - 1];
-        const extra = tcBtcLive.filter((b) => b.d > last.d);
+        const extra = live.bars.filter((b) => b.d > last.d);
         let merged = source;
         if (extra.length && extra[0].d === tcAddDays(last.d, 1)) {
           merged = source.concat(extra);
         }
-        tcMerged = { source, data, live: tcBtcLive, merged };
+        live.merged = { source, data, live: live.bars, merged };
       }
-      source = tcMerged.merged;
+      source = live.merged.merged;
     }
     return tcCalculate(source);
   }
 
-  async function tcRefreshBtc() {
-    if (tcBtcFetching || !tcState.data) return;
-    const btc = tcState.data.series && tcState.data.series.BTCUSDT;
+  async function tcRefreshCrypto(key) {
+    const live = tcLive[key];
+    if (!live || live.fetching || !tcState.data) return;
+    const btc = tcState.data.series && tcState.data.series[key];
     const s = tcGetTfSeries(btc, "1d");
     if (!s || !s.bars || !s.bars.length) return;
-    tcBtcFetching = true;
+    live.fetching = true;
     try {
       const last = s.bars[s.bars.length - 1];
       let result = null, lastError = null;
@@ -6203,7 +6205,7 @@
         const controller = new AbortController();
         const timer = setTimeout(() => controller.abort(), 8000);
         try {
-          const url = base + "?symbol=BTCUSDT&interval=1d&limit=1000&startTime=" + (Date.parse(last.d + "T00:00:00Z") + 86400000);
+          const url = base + "?symbol=" + encodeURIComponent(key) + "&interval=1d&limit=1000&startTime=" + (Date.parse(last.d + "T00:00:00Z") + 86400000);
           const res = await fetch(url, { cache: "no-store", signal: controller.signal });
           if (!res.ok) throw new Error("Binance " + res.status);
           const rows = await res.json();
@@ -6234,19 +6236,23 @@
         }
       }
       if (!result) throw lastError || new Error("Binance unavailable");
-      tcBtcLive = result;
-      tcBtcState = "live";
-      tcMerged = null;
+      live.bars = result;
+      live.state = "live";
+      live.merged = null;
     } catch (e) {
-      tcBtcLive = null;
-      tcBtcState = "fallback";
-      tcMerged = null;
+      live.bars = null;
+      live.state = "fallback";
+      live.merged = null;
     } finally {
-      tcBtcFetching = false;
+      live.fetching = false;
       try {
         if (tcState.data !== null) paintTrendCandles();
       } catch (e) { console.warn(e); }
     }
+  }
+
+  function tcRefreshBtc() {
+    return Promise.all([...TC_CRYPTO].map((key) => tcRefreshCrypto(key)));
   }
 
   function tcProfile(daily) {
@@ -6315,7 +6321,7 @@
     let start = tcRangeStart(rg);
     if (rg === "2y") {
       start = tcMinusYears(lastDaily.d, 2);
-    } else if (key === "BTCUSDT" && lastDaily.browser && tcState.data.rangeAnchorEnd &&
+    } else if (TC_CRYPTO.has(key) && lastDaily.browser && tcState.data.rangeAnchorEnd &&
                lastDaily.d > tcState.data.rangeAnchorEnd) {
       start = tcMinusYears(tcAddDays(lastDaily.d, 1), tcRangeInfo(rg).years);
     }
@@ -6395,6 +6401,7 @@
     if (!(hi > lo)) { hi = lo + 1; }
     const pad = (hi - lo) * 0.06;
     lo -= pad; hi += pad;
+    if ((key === "ETHUSDT" || key === "SOLUSDT") && lo < 0) lo = 0;
     const n = bars.length;
     const slot = candleW / n;
     const bodyW = Math.max(0.65, Math.min(7, slot * 0.62));
@@ -6565,8 +6572,8 @@
     const tf = tcCurrentTf();
     const lead = $("tc-lead");
     if (lead) {
-      tcSetText(lead, "均线组与筹码峰按公开规则重建，方便每天打开同一地址查看。当前周期 " + tf.toUpperCase() +
-        "，时间范围 " + tcRangeInfo(tcCurrentRange()).label + (tcCurrentRange() === "all" ? "（最近 8 年）" : "") + "。");
+      tcSetText(lead, "BTC/USDT、ETH/USDT、SOL/USDT、纳斯达克100 与标普500。均线组与筹码峰按公开规则重建，方便每天打开同一地址查看。BTC、ETH、SOL 的 1D 每 60 秒更新。当前周期 " + tf.toUpperCase() +
+        "，时间范围 " + tcRangeInfo(tcCurrentRange()).label + (tcCurrentRange() === "all" ? "（最近 8 年，上市较晚的品种从已有数据起显示）" : "") + "。");
     }
     for (const item of TC_KEYS) {
       const series = (tcState.data.series || {})[item.key];
@@ -6582,10 +6589,12 @@
         const i = all.length - 1 - n;
         if (i >= 0) dots.push({ n, index: i, d: all[i].d, c: all[i].c });
       }
-      const isLive = item.key === "BTCUSDT" && tf === "1d" && tcBtcState === "live";
+      const isCrypto = TC_CRYPTO.has(item.key);
+      const liveState = isCrypto ? tcLive[item.key].state : "";
+      const isLive = isCrypto && tf === "1d" && liveState === "live";
       const isOpen = !!(isLive && latest.browser && latest.closeTime >= Date.now());
       let source;
-      if (item.key === "BTCUSDT") source = "Binance BTCUSDT 现货" + TC_LABEL[tf] + "（UTC）";
+      if (isCrypto) source = "Binance " + item.key + " 现货" + TC_LABEL[tf] + "（UTC）";
       else {
         const sym = item.key === "NDX" ? "^NDX" : "^GSPC";
         source = "Yahoo Finance " + sym + " " + (tf === "1d" ? "日线" :
@@ -6604,9 +6613,22 @@
       if (isLive) note = "浏览器每 60 秒从 Binance 更新" + (isOpen ? "；当前日线未收盘" : "");
       else {
         note = "最近已收盘：" + (latest.end || latest.d);
-        if (item.key === "BTCUSDT" && tf === "1d") {
-          note += tcBtcState === "fallback" ? "；实时行情暂不可用，显示已发布数据" : "；正在获取实时行情";
+        if (isCrypto && tf === "1d") {
+          note += liveState === "fallback" ? "；实时行情暂不可用，显示已发布数据" : "；正在获取实时行情";
         }
+      }
+      if (item.key === "ETHUSDT" || item.key === "SOLUSDT") {
+        const tfSeries = tcGetTfSeries(series, tf);
+        const dailySeries = tcGetTfSeries(series, "1d");
+        const historyStart = (dailySeries && dailySeries.historyStart) ||
+          (daily.length ? daily[0].d : all[0].d);
+        const tfStart = (tfSeries && tfSeries.historyStart) || all[0].d;
+        if (tcCurrentRange() === "all" && (historyStart > tcRangeStart("all") || tfStart > tcRangeStart("all"))) {
+          note += "；Binance " + item.key + " 数据始于 " + historyStart + "，「全部」范围不足 8 年";
+          note += "；前 20 根 K 线方向尚未确定，显示为灰色";
+        }
+        const missingMA = [20, 60, 120].filter((n) => !Number.isFinite(latest["ma" + n]) || !Number.isFinite(latest["ema" + n]));
+        if (missingMA.length) note += "；K 线数量不足，暂不显示 " + missingMA.join("、") + " 周期均线";
       }
       tcSetText(card.querySelector("[data-tc-note]"), note);
       tcSetText(card.querySelector("[data-tc-profile]"), profile && profile.available ?
@@ -6616,7 +6638,12 @@
       const first = bars.length ? bars[0].d : "";
       const hiddenDots = dots.filter((d) => bars.length && d.d < first);
       tcSetText(card.querySelector("[data-tc-deduct]"), "抵扣价：" +
-        dots.map((d) => d.n + "根 " + tcPrice(d.c)).join(" · ") +
+        ((item.key === "ETHUSDT" || item.key === "SOLUSDT") && dots.length < 3 ?
+          [20, 60, 120].map((n) => {
+            const d = dots.find((x) => x.n === n);
+            return d ? n + "根 " + tcPrice(d.c) : n + "根 数据不足";
+          }).join(" · ") :
+          dots.map((d) => d.n + "根 " + tcPrice(d.c)).join(" · ")) +
         (hiddenDots.length ? "（" + hiddenDots.map((d) => d.n).join("、") + " 根前的黄点不在当前显示范围内）" : ""));
       tcDrawOne(card.querySelector("[data-tc-canvas]"), bars, item.key, all, profile, dots);
     }
@@ -6627,7 +6654,7 @@
       footer.innerHTML =
         "<p>K线颜色是对 LEI（@TheMarketMemo）图表规则的重建，并非其未公开源码。</p>" +
         "<p>右侧筹码峰把每日成交量均匀摊到当日最低价到最高价，是近似计算，并非 TradingView VRVP。</p>" +
-        "<p>BTC 使用 Binance BTCUSDT 现货、UTC 日线。美股指数由每日更新脚本从 Yahoo Finance 拉取日线。本页不构成投资建议。</p>";
+        "<p>BTC、ETH、SOL 分别使用 Binance BTCUSDT、ETHUSDT、SOLUSDT 现货、UTC 日线，浏览器每 60 秒更新当日日线；实时行情不可用时显示已发布数据。三者的 3D 和 1W 只显示已收盘 K 线。美股指数由每日更新脚本从 Yahoo Finance 拉取日线。本页不构成投资建议。</p>";
     }
     if (host.lastElementChild !== footer) host.appendChild(footer);
   }
@@ -6651,7 +6678,7 @@
       const bust = (u) => u + (u.includes("?") ? "&" : "?") + "t=" + Date.now();
       const payload = await fetchJson(bust("./trend-candles.json"));
       tcState.data = payload;
-      tcMerged = null;
+      for (const key of TC_CRYPTO) tcLive[key].merged = null;
       tcState.error = "";
       if (payload && payload.defaultTf && TC_TFS.some((t) => t.id === payload.defaultTf) && !localStorage.getItem(TC_TF_KEY)) {
         tcState.tf = payload.defaultTf;
