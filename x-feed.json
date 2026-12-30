@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-29T21:06:27+08:00",
+  "asOf": "2026-12-30T08:04:09+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,34 @@
   ],
   "posts": [
     {
+      "id": "2138061014746997185",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "Important to have Internet & GPS for the Moon civilization! https://t.co/pCAtfAlShO",
+      "createdAt": "2026-12-29T23:54:03.000Z",
+      "url": "https://x.com/elonmusk/status/2138061014746997185",
+      "kind": "quote",
+      "likes": 2065,
+      "reposts": 254,
+      "textZh": "为月球文明提供互联网和 GPS 很重要！ https://t.co/pCAtfAlShO"
+    },
+    {
+      "id": "2137927938163269646",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "𝕏 is growing super fast! https://t.co/UMF0rBQJPy",
+      "createdAt": "2026-12-29T15:05:15.000Z",
+      "url": "https://x.com/elonmusk/status/2137927938163269646",
+      "kind": "quote",
+      "likes": 14780,
+      "reposts": 1743,
+      "textZh": "𝕏 正在飞速增长！ https://t.co/UMF0rBQJPy"
+    },
+    {
       "id": "2137802452158263564",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -95,8 +123,8 @@
       "createdAt": "2026-12-29T06:46:37.000Z",
       "url": "https://x.com/elonmusk/status/2137802452158263564",
       "kind": "quote",
-      "likes": 18199,
-      "reposts": 2034,
+      "likes": 41207,
+      "reposts": 4618,
       "textZh": "确实 https://t.co/RZYiQmHMqE"
     },
     {
@@ -109,8 +137,8 @@
       "createdAt": "2026-12-29T04:48:52.000Z",
       "url": "https://x.com/elonmusk/status/2137772820138786909",
       "kind": "quote",
-      "likes": 26611,
-      "reposts": 2317,
+      "likes": 47291,
+      "reposts": 4112,
       "textZh": "有史以来最棒的一年 https://t.co/Xu6RnOdb1s"
     },
     {
@@ -123,8 +151,8 @@
       "createdAt": "2026-12-29T00:39:52.000Z",
       "url": "https://x.com/elonmusk/status/2137710156620169245",
       "kind": "quote",
-      "likes": 10030,
-      "reposts": 781,
+      "likes": 14101,
+      "reposts": 1066,
       "textZh": "广告就该这么做 https://t.co/HubbtNZbKk"
     },
     {
@@ -137,8 +165,8 @@
       "createdAt": "2026-12-29T00:33:53.000Z",
       "url": "https://x.com/elonmusk/status/2137708650168992166",
       "kind": "quote",
-      "likes": 44689,
-      "reposts": 4671,
+      "likes": 65844,
+      "reposts": 7038,
       "textZh": "这竟然不是恶搞 https://t.co/xSKhiDZ3Zo"
     },
     {
@@ -151,37 +179,37 @@
       "createdAt": "2026-12-29T00:17:52.000Z",
       "url": "https://x.com/elonmusk/status/2137704620017512588",
       "kind": "quote",
-      "likes": 8124,
-      "reposts": 936,
+      "likes": 11329,
+      "reposts": 1282,
       "textZh": "Motor Trend 谈特斯拉 FSD https://t.co/Bnr1tKWHUm"
     },
     {
-      "id": "2137699559123918863",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "It is that good https://t.co/d5iIxE01z0",
-      "createdAt": "2026-12-28T23:57:46.000Z",
-      "url": "https://x.com/elonmusk/status/2137699559123918863",
+      "id": "2138053329708281902",
+      "name": "CZ 🔶 BNB",
+      "zh": "赵长鹏",
+      "username": "cz_binance",
+      "accountId": "cz_binance",
+      "text": "👀 https://t.co/LVNCULJOvt",
+      "createdAt": "2026-12-29T23:23:31.000Z",
+      "url": "https://x.com/cz_binance/status/2138053329708281902",
       "kind": "quote",
-      "likes": 6633,
-      "reposts": 738,
-      "textZh": "就是这么好 https://t.co/d5iIxE01z0"
+      "likes": 325,
+      "reposts": 30,
+      "textZh": "👀 https://t.co/LVNCULJOvt"
     },
     {
-      "id": "2137694661947044157",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "Important to claim your child’s account by Wednesday and let your friends & family know too https://t.co/DHgc9LoiqO",
-      "createdAt": "2026-12-28T23:38:18.000Z",
-      "url": "https://x.com/elonmusk/status/2137694661947044157",
+      "id": "2137913017744703832",
+      "name": "CZ 🔶 BNB",
+      "zh": "赵长鹏",
+      "username": "cz_binance",
+      "accountId": "cz_binance",
+      "text": "One of the more personal interviews. https://t.co/7y8pZj0Umm",
+      "createdAt": "2026-12-29T14:05:58.000Z",
+      "url": "https://x.com/cz_binance/status/2137913017744703832",
       "kind": "quote",
-      "likes": 58015,
-      "reposts": 8619,
-      "textZh": "务必在周三前认领你孩子的账户，也请告知你的朋友和家人 https://t.co/DHgc9LoiqO"
+      "likes": 1082,
+      "reposts": 112,
+      "textZh": "一次比较私人的访谈。 https://t.co/7y8pZj0Umm"
     },
     {
       "id": "2137514705300447650",
@@ -193,8 +221,8 @@
       "createdAt": "2026-12-28T11:43:13.000Z",
       "url": "https://x.com/cz_binance/status/2137514705300447650",
       "kind": "quote",
-      "likes": 1979,
-      "reposts": 118,
+      "likes": 2051,
+      "reposts": 130,
       "textZh": "😱 https://t.co/JkkxRK889Z"
     },
     {
@@ -207,7 +235,7 @@
       "createdAt": "2026-12-26T18:29:14.000Z",
       "url": "https://x.com/cz_binance/status/2136892108736966989",
       "kind": "quote",
-      "likes": 5003,
+      "likes": 5013,
       "reposts": 424,
       "textZh": "👀 https://t.co/LrlPs06hY0"
     },
@@ -221,8 +249,8 @@
       "createdAt": "2026-12-26T15:15:49.000Z",
       "url": "https://x.com/cz_binance/status/2136843432811524466",
       "kind": "quote",
-      "likes": 3404,
-      "reposts": 247,
+      "likes": 3413,
+      "reposts": 249,
       "textZh": "不丹真美！ https://t.co/w1PR5lDHqi"
     },
     {
@@ -235,8 +263,8 @@
       "createdAt": "2026-12-24T14:24:06.000Z",
       "url": "https://x.com/cz_binance/status/2136105640640856334",
       "kind": "original",
-      "likes": 24763,
-      "reposts": 1421,
+      "likes": 24762,
+      "reposts": 1424,
       "textZh": "圣诞快乐🌲"
     },
     {
@@ -249,37 +277,9 @@
       "createdAt": "2026-12-24T10:49:58.000Z",
       "url": "https://x.com/cz_binance/status/2136051751610646696",
       "kind": "quote",
-      "likes": 9721,
-      "reposts": 1016,
+      "likes": 9724,
+      "reposts": 1017,
       "textZh": "比特币 https://t.co/eBb7MBHP9H"
-    },
-    {
-      "id": "2135582093514293688",
-      "name": "CZ 🔶 BNB",
-      "zh": "赵长鹏",
-      "username": "cz_binance",
-      "accountId": "cz_binance",
-      "text": "Now this. 🤷 https://t.co/qxxw1Cx1Qo",
-      "createdAt": "2026-12-23T03:43:42.000Z",
-      "url": "https://x.com/cz_binance/status/2135582093514293688",
-      "kind": "quote",
-      "likes": 5667,
-      "reposts": 531,
-      "textZh": "现在又来这个。🤷 https://t.co/qxxw1Cx1Qo"
-    },
-    {
-      "id": "2135013597059355062",
-      "name": "CZ 🔶 BNB",
-      "zh": "赵长鹏",
-      "username": "cz_binance",
-      "accountId": "cz_binance",
-      "text": "👀 https://t.co/cm4ishCXnR",
-      "createdAt": "2026-12-21T14:04:42.000Z",
-      "url": "https://x.com/cz_binance/status/2135013597059355062",
-      "kind": "quote",
-      "likes": 2159,
-      "reposts": 197,
-      "textZh": "👀 https://t.co/cm4ishCXnR"
     },
     {
       "id": "2134778626931634644",
@@ -291,8 +291,8 @@
       "createdAt": "2026-12-20T22:31:01.000Z",
       "url": "https://x.com/realDonaldTrump/status/2134778626931634644",
       "kind": "original",
-      "likes": 52885,
-      "reposts": 10321,
+      "likes": 53096,
+      "reposts": 10351,
       "textZh": "虚假且彻底腐败的新闻媒体拒绝报道，但过去几周是国会历史上最高效的立法会期之一。期待已久的法案、备受赞誉的两党改革，以及影响一代人的政策胜利，都已颁布实施。以下是要点：\n\n提名：\n\n参议院昨晚确认了其第 6 批整体打包的提名人选——共包括 103 项提名。\n\n在整个第 119 届国会期间，共有 734 名提名人获得确认——其中 80 名是第三条法官，包括 14 名巡回法院法官。\n\n在第 115 届国会，即特朗普总统第一任期的头两年，共有 715 名提名人获得确认，其中 75% 是通过一致同意（没有记录在案的全体表决）通过的。\n\n在本届国会，734 名中有 16 名通过一致同意，仅占全部提名人的略高于 2%。\n\n尽管遭遇前所未有的阻挠，本届国会确认的特朗普提名人仍多于特朗普 1.0 的头两年。\n\n在唐纳德·J·特朗普担任总统的六年里，共有 322 名法官获得确认，占现任司法系统的三分之一，是我国历史上现任人数最多的。\n\n在第 119 届国会，司法提名的处理和确认速度是罗纳德·里根总统以来最快的。\n\n参议院已确认的司法空缺填补水平是 1977 年以来最高的。换句话说，截至目前，待填补的司法空缺处于半个世纪以来的最低水平。尽管米奇·麦康奈尔、汤姆·蒂利斯、比尔·卡西迪、约翰·科宁、苏珊·柯林斯和丽莎·穆尔科斯基不断骚扰、唱衰、拖延，一心想要失败，但这一切仍然实现了。\n\n通过的重要立法包括：\n\n许可改革立法，已经谈判了 25 年多，一直没有通过的可能——我们以两党合作的方式完整地推动它获得通过，削减繁文缛节，加快关键基础设施项目，让美国再次大兴建设。\n\n医疗保健：通过了两党医疗立法，提高医疗价格透明度，并改革药品福利管理中间商的经营方式等。\n\n《美丽美国法案》：以两党合作方式通过，在两年内向我们的国家公园、公共土地和户外休闲基础设施投资 36 亿美元。\n\n《凯莉法》：要求法院签发终身禁止接触令，保护联邦暴力重罪和性犯罪的受害者。\n\n《培育未来法案》：实现了一项由第一夫人梅拉尼娅·特朗普倡导的重大两党胜利，使寄养项目现代化，并扩大即将离开寄养体系的年轻人在住房、教育、职业培训和支持方面的机会。\n\n大学体育：通过了《保护大学体育法》，确立全国性规则，为大学体育带来更大的稳定性、公平性和问责。\n\n《外国情报监视法》第 702 条：确保这项关键的国家安全和情报授权获得两党延期，保护我们发现和挫败针对美国的外国威胁的能力。\n\nTCAVA：通过了《理查德·斯塔少校关爱美国退伍军人法》，推出包含 60 多项退伍军人优先事项的一揽子方案，加强福利和医疗可及性。\n\n农业法案：推动通过了自特朗普总统第一任期以来首个全面的五年期农业法案，为美国农民和牧场主提供长期确定性。这项两党立法加强了农业安全网、对农村发展和保护的投资，支持国内能源生产，等等。\n\n2027 财年持续拨款决议：凭借总统的领导力和谈判能力，特朗普政府成功避免了又一次政府停摆，并确保联邦政府获得持续拨款…"
     },
     {
@@ -305,8 +305,8 @@
       "createdAt": "2026-12-29T12:26:16.000Z",
       "url": "https://x.com/justinsuntron/status/2137887926231183871",
       "kind": "quote",
-      "likes": 54,
-      "reposts": 5,
+      "likes": 258,
+      "reposts": 32,
       "textZh": "2026 很精彩，2027 会更精彩 https://t.co/BBC0mZ0HkW"
     },
     {
@@ -319,8 +319,8 @@
       "createdAt": "2026-12-29T10:44:04.000Z",
       "url": "https://x.com/justinsuntron/status/2137862207279161833",
       "kind": "quote",
-      "likes": 42,
-      "reposts": 8,
+      "likes": 55,
+      "reposts": 15,
       "textZh": "abc 猜想。仍未解决。#JustinSunPrize https://t.co/vo7WU4uluI"
     },
     {
@@ -333,8 +333,8 @@
       "createdAt": "2026-12-29T05:52:38.000Z",
       "url": "https://x.com/justinsuntron/status/2137788867923292511",
       "kind": "quote",
-      "likes": 97,
-      "reposts": 16,
+      "likes": 125,
+      "reposts": 22,
       "textZh": "USDD PSM 已在 @Uniswap 上全面上线 https://t.co/KuRv6EuAQE"
     },
     {
@@ -347,8 +347,8 @@
       "createdAt": "2026-12-29T05:49:33.000Z",
       "url": "https://x.com/justinsuntron/status/2137788089527636032",
       "kind": "quote",
-      "likes": 418,
-      "reposts": 30,
+      "likes": 590,
+      "reposts": 46,
       "textZh": "挺写实的 https://t.co/EMkPBmkoaP"
     },
     {
@@ -361,8 +361,8 @@
       "createdAt": "2026-12-29T04:16:49.000Z",
       "url": "https://x.com/justinsuntron/status/2137764751212179788",
       "kind": "quote",
-      "likes": 136,
-      "reposts": 12,
+      "likes": 186,
+      "reposts": 19,
       "textZh": "TRON 上每天新增 20 万个账户。🔻 https://t.co/bj48aaRwZP"
     },
     {
@@ -375,8 +375,8 @@
       "createdAt": "2026-12-28T23:05:34.000Z",
       "url": "https://x.com/justinsuntron/status/2137686424988348421",
       "kind": "quote",
-      "likes": 234,
-      "reposts": 28,
+      "likes": 289,
+      "reposts": 33,
       "textZh": "五年新高，先送到 ATH 再说 https://t.co/mPuvcyIecq"
     },
     {
@@ -389,9 +389,23 @@
       "createdAt": "2026-12-28T08:56:54.000Z",
       "url": "https://x.com/justinsuntron/status/2137472850479181938",
       "kind": "quote",
-      "likes": 750,
-      "reposts": 50,
+      "likes": 772,
+      "reposts": 51,
       "textZh": "就冲不让 skydive 操作这一点，微信就长不了 https://t.co/F3g2moLIEt"
+    },
+    {
+      "id": "2137909498056466525",
+      "name": "Michael Saylor",
+      "zh": "Saylor",
+      "username": "saylor",
+      "accountId": "saylor",
+      "text": "Everybody Wants a Bitcoin 🟠 https://t.co/XWIyqXycOn",
+      "createdAt": "2026-12-29T13:51:59.000Z",
+      "url": "https://x.com/saylor/status/2137909498056466525",
+      "kind": "original",
+      "likes": 3654,
+      "reposts": 385,
+      "textZh": "每个人都想要一枚比特币 🟠 https://t.co/XWIyqXycOn"
     },
     {
       "id": "2137686956645700033",
@@ -403,8 +417,8 @@
       "createdAt": "2026-12-28T23:07:41.000Z",
       "url": "https://x.com/saylor/status/2137686956645700033",
       "kind": "original",
-      "likes": 2303,
-      "reposts": 197,
+      "likes": 2877,
+      "reposts": 256,
       "textZh": "信贷本应让你因承担的风险而获得回报。过去一年，这七只信贷 ETF 没有一只跑赢单纯持有短期国债，其中五只还亏了钱。$STRC 的回报率最高，为 11.2%，收益率也最高，并且是唯一夏普比率为正的。Stretch 为你承担的风险提供了回报。 https://t.co/9QvePoSKCW"
     },
     {
@@ -417,8 +431,8 @@
       "createdAt": "2026-12-28T18:32:39.000Z",
       "url": "https://x.com/saylor/status/2137617740768715038",
       "kind": "original",
-      "likes": 1959,
-      "reposts": 180,
+      "likes": 2133,
+      "reposts": 192,
       "textZh": "$STRC 在美国交易所上市的 20 只规模最大的优先股中收益率最高，为 12.2%。第二高的是 9.8%。这份名单包括 Meta、Alphabet、波音和摩根大通。 https://t.co/jtHOy3qtFf"
     },
     {
@@ -431,8 +445,8 @@
       "createdAt": "2026-12-28T14:41:00.000Z",
       "url": "https://x.com/saylor/status/2137559447589281829",
       "kind": "original",
-      "likes": 2917,
-      "reposts": 275,
+      "likes": 3109,
+      "reposts": 290,
       "textZh": "过去一年，$STRC 跑赢了美国上市的 130 只银行优先股中的 129 只。计入股息后，其回报率为 11.5%。典型的银行优先股亏损了 7.8%，130 只中有 100 只亏钱。 https://t.co/1xEDTBOGZG"
     },
     {
@@ -445,8 +459,8 @@
       "createdAt": "2026-12-28T13:03:17.000Z",
       "url": "https://x.com/saylor/status/2137534855655063875",
       "kind": "original",
-      "likes": 8016,
-      "reposts": 680,
+      "likes": 8316,
+      "reposts": 702,
       "textZh": "Strategy 已回购 2.43 亿美元的 $STRC。截至 2026 年 12 月 27 日，我们持有 855,000 枚 BTC 和 48 亿美元的美元资产。$MSTR https://t.co/VXJJQo4g7W"
     },
     {
@@ -459,8 +473,8 @@
       "createdAt": "2026-12-27T18:42:08.000Z",
       "url": "https://x.com/saylor/status/2137257739235831810",
       "kind": "quote",
-      "likes": 4817,
-      "reposts": 502,
+      "likes": 4898,
+      "reposts": 511,
       "textZh": "AI 可能会抢走你的工作，但抢不走你的比特币。 https://t.co/Q0h8B2CT12"
     },
     {
@@ -473,23 +487,9 @@
       "createdAt": "2026-12-27T13:51:11.000Z",
       "url": "https://x.com/saylor/status/2137184522404041103",
       "kind": "original",
-      "likes": 6574,
-      "reposts": 492,
+      "likes": 6602,
+      "reposts": 494,
       "textZh": "我想打电话求助一位朋友。 https://t.co/wETjZskvny"
-    },
-    {
-      "id": "2136892585323155887",
-      "name": "Michael Saylor",
-      "zh": "Saylor",
-      "username": "saylor",
-      "accountId": "saylor",
-      "text": "Keep throwing stones. We’ll keep stacking. https://t.co/Gh6aJ519XP",
-      "createdAt": "2026-12-26T18:31:08.000Z",
-      "url": "https://x.com/saylor/status/2136892585323155887",
-      "kind": "original",
-      "likes": 11936,
-      "reposts": 1004,
-      "textZh": "继续扔石头吧。我们会继续堆叠。 https://t.co/Gh6aJ519XP"
     },
     {
       "id": "2137534961351794835",
@@ -501,8 +501,8 @@
       "createdAt": "2026-12-28T13:03:42.000Z",
       "url": "https://x.com/ColeMacro/status/2137534961351794835",
       "kind": "original",
-      "likes": 1963,
-      "reposts": 189,
+      "likes": 2041,
+      "reposts": 192,
       "textZh": "Strive 以 460 万美元购入 94 枚 $BTC，平均成本为每枚比特币 48,344 美元，总持仓达到 ₿44,444。\n\n$ASST $SATA $SATS https://t.co/hmI47mcxaN"
     },
     {
@@ -515,7 +515,7 @@
       "createdAt": "2026-12-27T13:08:50.000Z",
       "url": "https://x.com/ColeMacro/status/2137173863171797128",
       "kind": "original",
-      "likes": 2362,
+      "likes": 2364,
       "reposts": 186,
       "textZh": "2026 年的最后一个圆点。 https://t.co/KfEYXsTtkF"
     },
@@ -590,6 +590,20 @@
       "textZh": "2026 年最后一期 Hurdle Rate，重点是机构和评级机构。\n\n如果你关心 $SATA 和 $SATS 在 2027 年及以后的走向，这是很重要的一期。https://t.co/t6DAXojpBA"
     },
     {
+      "id": "2138013962864070668",
+      "name": "LEI",
+      "zh": "市场备忘",
+      "username": "TheMarketMemo",
+      "accountId": "TheMarketMemo",
+      "text": "我有一種感覺，AI 生成的內容正在大幅降低互聯網內容的平均文化水平和質量。\n\n@MIT 兩名研究生的論文發現：AI 讓寫履歷變容易，申請量上升 30%、品質卻下降； @LinkedIn 上的個人簡介約 40% 至少部分由 AI 生成。然而，企業招聘則改回依賴獵頭、內部推薦這類老管道。Glassdoor 面試資料顯示，透過線上申請錄取的比例從 2023 年的 72% 降到 2026 年約 59%。",
+      "createdAt": "2026-12-29T20:47:05.000Z",
+      "url": "https://x.com/TheMarketMemo/status/2138013962864070668",
+      "kind": "original",
+      "likes": 35,
+      "reposts": 0,
+      "textZh": "我有一种感觉，AI 生成的内容正在大幅降低互联网内容的平均文化水平和质量。\n\n@MIT 两名研究生的论文发现：AI 让写履历变容易，申请量上升 30%、品质却下降； @LinkedIn 上的个人简介约 40% 至少部分由 AI 生成。然而，企业招聘则改回依赖猎头、内部推荐这类老管道。Glassdoor 面试资料显示，通过线上申请录取的比例从 2023 年的 72% 降到 2026 年约 59%。"
+    },
+    {
       "id": "2137618180168364227",
       "name": "LEI",
       "zh": "市场备忘",
@@ -599,7 +613,7 @@
       "createdAt": "2026-12-28T18:34:23.000Z",
       "url": "https://x.com/TheMarketMemo/status/2137618180168364227",
       "kind": "original",
-      "likes": 26,
+      "likes": 28,
       "reposts": 1,
       "textZh": "美国打击古巴唯一站得住脚的理由 🤣 https://t.co/rN86gYDZCC"
     },
@@ -613,7 +627,7 @@
       "createdAt": "2026-12-28T17:35:33.000Z",
       "url": "https://x.com/TheMarketMemo/status/2137603372966608991",
       "kind": "quote",
-      "likes": 76,
+      "likes": 84,
       "reposts": 0,
       "textZh": "打古巴也同理，不以推翻政权为目的的战争注定无法取得完全胜利。 https://t.co/RPdOe2Kimr"
     },
@@ -627,7 +641,7 @@
       "createdAt": "2026-12-27T18:21:23.000Z",
       "url": "https://x.com/TheMarketMemo/status/2137252519189365106",
       "kind": "quote",
-      "likes": 113,
+      "likes": 114,
       "reposts": 0,
       "textZh": "切不可把自己的财务安全交给不了解你的财务状况的人，包括我。 https://t.co/yscNmhes9p"
     },
@@ -655,7 +669,7 @@
       "createdAt": "2026-12-26T03:30:01.000Z",
       "url": "https://x.com/TheMarketMemo/status/2136665811687477577",
       "kind": "original",
-      "likes": 100,
+      "likes": 102,
       "reposts": 4,
       "textZh": "投资面对面 EP02：https://t.co/kW7NrGrnh2\n\n本期主要内容：\n00:00 全球市场结构与美股内部强弱分析 \n06:19 美股、黄金与原油的逻辑关联 \n09:40 SPY与QQQ走势推演 \n10:50 观察美国经济最重要的几个数据 \n22:36 美债利率与美元指数解读 \n28:36 科技巨头发债与美国国债危机的应对思考 \n32:02 TQQQ 杠杆策略与黑绿变色指标应用 \n39:52 怎样理解多空博弈？ \n49:47 纳指期货NQ交易推演：进出场计划与止损策略 \n01:05:09 长期持有+对冲策略（怎样做到每年都有正收益？）"
     },
@@ -669,23 +683,9 @@
       "createdAt": "2026-12-25T07:24:53.000Z",
       "url": "https://x.com/TheMarketMemo/status/2136362531690324448",
       "kind": "original",
-      "likes": 205,
+      "likes": 206,
       "reposts": 1,
       "textZh": "AI 时代，我想多与真人对话。"
-    },
-    {
-      "id": "2135765335135723988",
-      "name": "LEI",
-      "zh": "市场备忘",
-      "username": "TheMarketMemo",
-      "accountId": "TheMarketMemo",
-      "text": "https://t.co/rwesSYilc6",
-      "createdAt": "2026-12-23T15:51:51.000Z",
-      "url": "https://x.com/TheMarketMemo/status/2135765335135723988",
-      "kind": "original",
-      "likes": 118,
-      "reposts": 1,
-      "textZh": "https://t.co/rwesSYilc6"
     },
     {
       "id": "2136310412006084664",
