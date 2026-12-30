@@ -1,5 +1,5 @@
 {
- "generated_at_hk": "2026-12-29T09:14:20+08:00",
+ "generated_at_hk": "2026-12-30T09:18:09+08:00",
  "quote_source": "CNBC quote-html-webservice restQuote",
  "history_source": "CNBC ts-api.cnbc.com harmony charts (日线，按具体合约/指数代码)",
  "items": [
@@ -10,17 +10,13 @@
    "name_cn": "WTI 原油",
    "source_name": "WTI Crude (Feb'27)",
    "decimals": 2,
-   "last": 80.43,
-   "change": 0.54,
-   "change_pct": 0.68,
-   "previous_day_closing": 79.89,
-   "last_time": "2026-12-28T20:04:14.000-0500",
+   "last": 78.46,
+   "change": -0.47,
+   "change_pct": -0.6,
+   "previous_day_closing": 78.93,
+   "last_time": "2026-12-29T20:08:08.000-0500",
    "currency": "USD",
    "daily": [
-    [
-     "2026-09-17",
-     85.67
-    ],
     [
      "2026-09-18",
      86.1
@@ -296,6 +292,10 @@
     [
      "2026-12-24",
      80.93
+    ],
+    [
+     "2026-12-28",
+     79.89
     ]
    ],
    "expiration_date": "2027-01-20"
@@ -307,17 +307,13 @@
    "name_cn": "布伦特原油",
    "source_name": "ICE Brent Crude (Feb'27)",
    "decimals": 2,
-   "last": 90.68,
-   "change": 0.53,
-   "change_pct": 0.59,
-   "previous_day_closing": 90.15,
-   "last_time": "2026-12-29T02:04:18.000+0100",
+   "last": 88.71,
+   "change": -0.66,
+   "change_pct": -0.74,
+   "previous_day_closing": 89.37,
+   "last_time": "2026-12-30T02:08:06.000+0100",
    "currency": "USD",
    "daily": [
-    [
-     "2026-09-18",
-     93.22
-    ],
     [
      "2026-09-21",
      91.0
@@ -593,6 +589,10 @@
     [
      "2026-12-24",
      90.8
+    ],
+    [
+     "2026-12-28",
+     90.15
     ]
    ],
    "expiration_date": "2026-12-30"
@@ -604,17 +604,13 @@
    "name_cn": "美元指数",
    "source_name": "ICE U.S. Dollar Index",
    "decimals": 3,
-   "last": 106.368,
-   "change": -0.032,
-   "change_pct": -0.03,
-   "previous_day_closing": 106.4,
-   "last_time": "2026-12-28T20:14:19.000-0500",
+   "last": 106.758,
+   "change": -0.048,
+   "change_pct": -0.04,
+   "previous_day_closing": 106.806,
+   "last_time": "2026-12-29T20:18:08.000-0500",
    "currency": "USD",
    "daily": [
-    [
-     "2026-09-28",
-     101.197
-    ],
     [
      "2026-09-29",
      101.372
@@ -890,6 +886,10 @@
     [
      "2026-12-24",
      106.064
+    ],
+    [
+     "2026-12-28",
+     106.4
     ]
    ]
   }
