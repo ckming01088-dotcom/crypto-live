@@ -1015,6 +1015,62 @@
     html.tc-land-on #panel-us .tc-landscape-legend { display: block; color: #5F5A52; font-size: 10px; line-height: 1.4; flex: 0 0 auto; }
     html.tc-land-on #panel-us .tc-footer { display: none !important; }
 
+
+    /* 美股周期与时间范围：固定在主栏目栏下方 */
+    #panel-us .tc-controls {
+      position: relative;
+      margin: 0 -16px 6px; padding: 6px 16px;
+      background: var(--bg);
+      box-sizing: border-box;
+    }
+    #panel-us.on .tc-controls {
+      position: -webkit-sticky; position: sticky;
+      top: var(--tc-header-height, 114px);
+      z-index: 5;
+    }
+    #panel-us .tc-controls .tc-tf-tabs { margin: 0 0 6px; flex-wrap: nowrap; }
+    #panel-us .tc-controls .tc-range-tabs {
+      margin: 0; flex-wrap: nowrap;
+    }
+    #panel-us .tc-controls .tf-tab { min-height: 36px; }
+    #panel-us .tc-controls .tc-range-tabs .tf-tab[data-tc-range="3m"],
+    #panel-us .tc-controls .tc-range-tabs .tf-tab[data-tc-range="6m"] {
+      flex: 1.35 1 0;
+    }
+    #panel-us .tc-controls.is-pinned {
+      box-shadow: 0 1px 0 var(--line), 0 6px 14px rgba(0, 0, 0, .38);
+    }
+    @media (min-width: 960px) {
+      #panel-us .tc-controls { display: flex; align-items: center; gap: 20px; }
+      #panel-us .tc-controls .tc-tf-tabs { flex: 5 1 0; margin: 0; min-width: 0; }
+      #panel-us .tc-controls .tc-range-tabs { flex: 8 1 0; min-width: 0; }
+    }
+    @media (max-width: 440px) {
+      #panel-us .tc-controls .tc-tf-tabs,
+      #panel-us .tc-controls .tc-range-tabs { gap: 3px; }
+      #panel-us .tc-controls .tc-range-label { display: none; }
+      #panel-us .tc-controls .tc-range-tabs {
+        overflow-x: auto; overflow-y: hidden;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        overscroll-behavior-x: contain;
+      }
+      #panel-us .tc-controls .tc-range-tabs::-webkit-scrollbar { display: none; }
+      #panel-us .tc-controls .tc-range-tabs .tf-tab {
+        flex: 1 0 34px; min-width: 34px;
+        padding: 5px 1px; font-size: 12px; border-radius: 8px;
+      }
+      #panel-us .tc-controls .tc-range-tabs .tf-tab.tc-range-off { flex-basis: 34px; }
+      #panel-us .tc-controls .tc-range-tabs .tf-tab[data-tc-range="3m"],
+      #panel-us .tc-controls .tc-range-tabs .tf-tab[data-tc-range="6m"] {
+        flex: 1.35 0 44px; min-width: 44px;
+      }
+    }
+    html.tc-land-on #panel-us > #tc-controls-scope {
+      display: flex; flex: 1 1 auto; min-height: 0; flex-direction: column;
+    }
+    html.tc-land-on #panel-us #tc-controls { display: none !important; }
+
   </style>
 </head>
 <body>
@@ -1088,6 +1144,8 @@
     <p><i class="tc-line tc-peak"></i>最大峰　　<i class="tc-line tc-value"></i>70% 价值区边缘（VAH / VAL）　　<span class="tc-current-key">现价（黄色虚线）</span></p>
     <p>切换周期或时间范围时，右侧筹码峰始终固定为最近两年日线，现价取最新日线价格。价值区从最大峰开始，向相邻成交量较大的价格档扩展，直至包含至少 70% 的成交量。</p>
   </div>
+  <div id="tc-controls-scope">
+  <div class="tc-controls" id="tc-controls">
   <div class="tf-tabs tc-tf-tabs" id="tc-tf-tabs" role="tablist" aria-label="趋势变色周期">
     <button type="button" class="tf-tab" data-tc-tf="6h" aria-pressed="false">6h</button>
     <button type="button" class="tf-tab" data-tc-tf="12h" aria-pressed="false">12h</button>
@@ -1097,6 +1155,8 @@
   </div>
   <div class="tf-tabs tc-range-tabs" id="tc-range-tabs" role="tablist" aria-label="趋势变色时间范围">
     <span class="tc-range-label">时间</span>
+    <button type="button" class="tf-tab" data-tc-range="3m" aria-pressed="false">3个月</button>
+    <button type="button" class="tf-tab" data-tc-range="6m" aria-pressed="false">6个月</button>
     <button type="button" class="tf-tab" data-tc-range="1y" aria-pressed="false">1年</button>
     <button type="button" class="tf-tab on" data-tc-range="2y" aria-pressed="true">2年</button>
     <button type="button" class="tf-tab" data-tc-range="3y" aria-pressed="false">3年</button>
@@ -1104,9 +1164,11 @@
     <button type="button" class="tf-tab" data-tc-range="5y" aria-pressed="false">5年</button>
     <button type="button" class="tf-tab" data-tc-range="all" aria-pressed="false">全部</button>
   </div>
+  </div>
   <section class="block tc-wrap" id="trend-candles" aria-label="趋势变色K线">
     <p class="cycle-note" id="tc-status">正在加载趋势变色 K 线…</p>
   </section>
+  </div>
   </div>
   <div id="panel-cycle" class="main-panel" data-main-panel="cycle">
   <h2>顶底指标</h2>
@@ -6031,6 +6093,8 @@
   ];
   const TC_TF_KEY = "crypto-live-tc-tf";
   const TC_RANGES = [
+    { id: "3m", label: "3个月", months: 3 },
+    { id: "6m", label: "6个月", months: 6 },
     { id: "1y", label: "1年", years: 1 },
     { id: "2y", label: "2年", years: 2 },
     { id: "3y", label: "3年", years: 3 },
@@ -6088,13 +6152,22 @@
     const t = new Date(Date.UTC(y, p[1] - 1, Math.min(p[2], lastDay)));
     return t.toISOString().slice(0, 10);
   }
+  function tcStartBefore(d, id) {
+    const info = tcRangeInfo(id);
+    if (!info.months) return tcMinusYears(d, info.years);
+    const p = String(d).slice(0, 10).split("-").map(Number);
+    const index = p[0] * 12 + p[1] - 1 - info.months;
+    const y = Math.floor(index / 12), m = index - y * 12;
+    const lastDay = new Date(Date.UTC(y, m + 1, 0)).getUTCDate();
+    return new Date(Date.UTC(y, m, Math.min(p[2], lastDay))).toISOString().slice(0, 10);
+  }
   // 时间范围起点：以最新已收盘日的下一天往前推 N 年（2年 => 2024-12-16，全部 8 年 => 2018-12-16）
   function tcRangeStart(id) {
     const data = tcState.data || {};
     const fromFile = Array.isArray(data.ranges) ? data.ranges.find((r) => r && r.id === id) : null;
     if (fromFile && fromFile.start) return String(fromFile.start).slice(0, 10);
     const anchorEnd = data.rangeAnchorEnd || "2026-12-15";
-    return tcMinusYears(tcAddDays(anchorEnd, 1), tcRangeInfo(id).years);
+    return tcStartBefore(tcAddDays(anchorEnd, 1), id);
   }
   // 某根 K 线覆盖的最后一天：文件里有 end 就用 end；否则按 d 算
   function tcBarEnd(b) {
@@ -6425,7 +6498,7 @@
       start = tcMinusYears(lastDaily.d, 2);
     } else if (TC_CRYPTO.has(key) && lastDaily.browser && tcState.data.rangeAnchorEnd &&
                lastDaily.d > tcState.data.rangeAnchorEnd) {
-      start = tcMinusYears(tcAddDays(lastDaily.d, 1), tcRangeInfo(rg).years);
+      start = tcStartBefore(tcAddDays(lastDaily.d, 1), rg);
     }
     return all.filter((b) => tcBarEnd(b) >= start);
   }
@@ -6506,7 +6579,7 @@
     if ((key === "ETHUSDT" || key === "SOLUSDT") && lo < 0) lo = 0;
     const n = bars.length;
     const slot = candleW / n;
-    const bodyW = Math.max(0.65, Math.min(7, slot * 0.62));
+    const bodyW = Math.max(0.65, Math.min(tcRangeInfo(tcCurrentRange()).months ? 28 : 7, slot * 0.62));
     const yAt = (v) => plot.y + plot.h * (1 - (v - lo) / (hi - lo));
     const xAt = (i) => plot.x + slot * (i + 0.5);
 
@@ -9217,6 +9290,66 @@
   initCrisisWatch();
   initEventsBoard();
   initialLoad().finally(() => { startSocket(); startPolling(); });
+  </script>
+
+  <script>
+  (function () {
+    const header = document.querySelector("body > header");
+    const panel = document.getElementById("panel-us");
+    const scope = document.getElementById("tc-controls-scope");
+    const bar = document.getElementById("tc-controls");
+    const ranges = document.getElementById("tc-range-tabs");
+    if (!header || !panel || !scope || !bar || !ranges) return;
+    let frame = 0, lastHeader = -1, lastActive = "", lastWidth = -1;
+
+    function revealRange() {
+      const active = ranges.querySelector("[data-tc-range].on");
+      const key = active ? active.getAttribute("data-tc-range") : "";
+      const width = ranges.clientWidth;
+      if (!width || (key === lastActive && width === lastWidth)) return;
+      lastActive = key; lastWidth = width;
+      if (!active || ranges.scrollWidth <= width + 1) return;
+      const a = active.getBoundingClientRect(), r = ranges.getBoundingClientRect();
+      if (a.left < r.left) ranges.scrollLeft -= r.left - a.left;
+      else if (a.right > r.right) ranges.scrollLeft += a.right - r.right;
+    }
+
+    function update() {
+      frame = 0;
+      const active = panel.classList.contains("on") && !document.documentElement.classList.contains("tc-land-on");
+      if (!active) {
+        bar.classList.remove("is-pinned");
+        return;
+      }
+      const h = header.getBoundingClientRect().height;
+      if (h > 0 && h !== lastHeader) {
+        lastHeader = h;
+        bar.style.setProperty("--tc-header-height", h + "px");
+      }
+      const b = bar.getBoundingClientRect();
+      const naturalTop = scope.getBoundingClientRect().top;
+      const pinned = b.top <= h + 0.5 && naturalTop < h - 0.5 && scope.getBoundingClientRect().bottom > h;
+      bar.classList.toggle("is-pinned", pinned);
+      revealRange();
+    }
+    function schedule() {
+      if (!frame) frame = requestAnimationFrame(update);
+    }
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", schedule, { passive: true });
+    if (window.ResizeObserver) {
+      const ro = new ResizeObserver(schedule);
+      ro.observe(header);
+      ro.observe(ranges);
+    }
+    const mo = new MutationObserver(schedule);
+    mo.observe(panel, { attributes: true, attributeFilter: ["class"] });
+    mo.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
+    ranges.querySelectorAll("[data-tc-range]").forEach((btn) => {
+      mo.observe(btn, { attributes: true, attributeFilter: ["class"] });
+    });
+    update();
+  })();
   </script>
 </body>
 </html>
