@@ -1071,6 +1071,55 @@
     }
     html.tc-land-on #panel-us #tc-controls { display: none !important; }
 
+
+    /* 美股 K 线十字光标：独立覆盖层，不改变底图 */
+    #panel-us #trend-candles .tc-chart-wrap > canvas[data-tc-canvas] {
+      touch-action: pan-y pinch-zoom;
+      -webkit-touch-callout: none; -webkit-user-select: none; user-select: none;
+    }
+    @media (hover: hover) and (pointer: fine) {
+      #panel-us #trend-candles .tc-chart-wrap > canvas[data-tc-canvas] { cursor: crosshair; }
+    }
+    #panel-us #trend-candles .tc-chart-wrap > canvas.tc-cross-overlay {
+      position: absolute; left: 0; top: 0; width: 100%; height: 100%;
+      pointer-events: none; z-index: 2;
+    }
+    #panel-us .tc-cross-box {
+      position: absolute; left: 0; top: 0; z-index: 3; pointer-events: none;
+      display: block; width: max-content; max-width: calc(100% - 8px);
+      padding: 6px 8px; border: 1px solid #CFC6B7; border-radius: 8px;
+      background: rgba(255, 253, 248, .97); color: #1B1B1B;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, .13);
+      font: 11px/16px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+      font-variant-numeric: tabular-nums; white-space: nowrap; text-align: left;
+    }
+    #panel-us #trend-candles .tc-cross-overlay[hidden],
+    #panel-us .tc-cross-box[hidden] { display: none; }
+    #panel-us .tc-cross-time { font-weight: 650; margin: 0 0 3px; }
+    #panel-us .tc-cross-grid { display: grid; grid-template-columns: repeat(2, max-content); column-gap: 16px; }
+    #panel-us .tc-cross-mas { border-top: 1px solid #E3DDD1; margin-top: 4px; padding-top: 4px; }
+    #panel-us .tc-cross-mas:empty { display: none; }
+    #panel-us .tc-cross-item { display: flex; align-items: center; justify-content: flex-start; gap: 5px; min-width: 0; }
+    #panel-us .tc-cross-item > span:first-child { color: #5F5A52; display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+    #panel-us .tc-cross-item > strong { font-weight: 550; white-space: nowrap; }
+    #panel-us .tc-cross-item i { display: inline-block; width: 10px; height: 3px; border-radius: 1px; flex: 0 0 auto; }
+    #panel-us .tc-cross-item i.dot { width: 7px; height: 7px; border-radius: 50%; }
+    #panel-us .tc-cross-item[data-span] { grid-column: 1 / -1; }
+    #panel-us .tc-cross-box[data-layout="wide"] .tc-cross-main { grid-template-columns: repeat(4, max-content); }
+    #panel-us .tc-cross-box[data-layout="wide"] .tc-cross-mas { grid-template-columns: repeat(3, max-content); }
+    #panel-us .tc-cross-box[data-layout="wide"] .tc-cross-item[data-span] { grid-column: auto / -1; }
+    #panel-us .tc-cross-box[data-layout="narrow"] { width: 158px; white-space: normal; }
+    #panel-us .tc-cross-box[data-layout="narrow"] .tc-cross-grid { grid-template-columns: max-content; }
+    #panel-us .tc-cross-box[data-layout="phone"] { width: calc(100% - 8px); }
+    #panel-us .tc-cross-box[data-region="profile"] .tc-cross-grid { grid-template-columns: max-content; }
+    @media (max-width: 719px), (max-height: 500px) {
+      #panel-us .tc-cross-box { font-size: 10px; line-height: 14px; padding: 5px 6px; }
+      #panel-us .tc-cross-grid { column-gap: 12px; }
+    }
+    #panel-us .tc-cross-item > span:first-child, #panel-us .tc-cross-item > strong { flex: 0 0 auto; }
+    #panel-us .tc-cross-box[data-layout="narrow"] .tc-cross-grid { grid-template-columns: minmax(0, 1fr); }
+    #panel-us .tc-cross-box[data-layout="narrow"] .tc-cross-item,
+    #panel-us .tc-cross-box[data-region="profile"] .tc-cross-item { justify-content: space-between; }
   </style>
 </head>
 <body>
@@ -6532,6 +6581,488 @@
     return card;
   }
 
+  // 十字光标只读取最近一次绘图保存的数据和坐标，不重新计算指标。
+  const tcCrossCharts = new Map();
+  let tcCrossActive = null;
+  let tcCrossFrame = 0;
+  let tcCrossGesture = null;
+
+  function tcCrossPoint(canvas, clientX, clientY) {
+    const info = tcCrossCharts.get(canvas)?.info;
+    if (!info) return null;
+    const rect = canvas.getBoundingClientRect();
+    if (!rect.width || !rect.height) return null;
+    const rotated = tcState.land && window.matchMedia("(orientation: portrait)").matches;
+    if (rotated) {
+      return {
+        x: (clientY - rect.top) / rect.height * info.w,
+        y: (rect.right - clientX) / rect.width * info.h
+      };
+    }
+    return {
+      x: (clientX - rect.left) / rect.width * info.w,
+      y: (clientY - rect.top) / rect.height * info.h
+    };
+  }
+
+  function tcCrossRegion(info, p) {
+    if (!info || !p) return "";
+    if (p.y < info.y || p.y > info.y + info.hp) return "";
+    if (p.x >= info.x && p.x < info.x + info.candleW) return "candle";
+    if (info.hasProfile && p.x >= info.right - info.profileW && p.x <= info.right) return "profile";
+    return "";
+  }
+
+  function tcCrossPriceAt(info, y) {
+    return info.lo + (1 - (y - info.y) / info.hp) * (info.hi - info.lo);
+  }
+
+  function tcCrossYAt(info, v) {
+    return info.y + info.hp * (1 - (v - info.lo) / (info.hi - info.lo));
+  }
+
+  function tcCrossVolume(v, key) {
+    const text = v.toLocaleString("en-US", { maximumFractionDigits: 2 });
+    return TC_CRYPTO.has(key) ? text + " " + TC_KEYS.find((k) => k.key === key).short : text;
+  }
+
+  function tcCrossTime(b, info) {
+    const crypto = TC_CRYPTO.has(info.key);
+    let time;
+    if (TC_INTRA.has(info.tf)) {
+      time = tcFmtStamp(b.d, !crypto);
+      if (!crypto && b.until) {
+        time = String(b.d).slice(0, 10) + " " + String(b.d).slice(11, 16) + "–" + b.until + " 美东";
+      }
+    } else {
+      const start = b.start || b.d;
+      const end = b.end || b.d;
+      time = start !== end ? start + " 至 " + end : String(b.d).slice(0, 10);
+      if (crypto) time += " UTC";
+    }
+    time += " · " + tcTfLabel(info.tf);
+    if (b.browser && b.closeTime >= Date.now()) time += " · 未收盘";
+    return time;
+  }
+
+  function tcCrossHide() {
+    const a = tcCrossActive;
+    tcCrossActive = null;
+    if (tcCrossFrame) { cancelAnimationFrame(tcCrossFrame); tcCrossFrame = 0; }
+    if (!a) return;
+    const chart = tcCrossCharts.get(a.canvas);
+    if (chart && chart.overlay) {
+      chart.overlay.hidden = true;
+      chart.box.hidden = true;
+      chart.signature = null;
+    }
+  }
+
+  function tcCrossSchedule() {
+    if (tcCrossFrame || !tcCrossActive) return;
+    tcCrossFrame = requestAnimationFrame(() => {
+      tcCrossFrame = 0;
+      tcCrossRender();
+    });
+  }
+
+  function tcCrossStore(canvas, info) {
+    if (!canvas) return;
+    let chart = tcCrossCharts.get(canvas);
+    if (!chart) {
+      if (!info) return;
+      chart = { info, overlay: null, box: null, signature: null, sizes: {} };
+      tcCrossCharts.set(canvas, chart);
+      return;
+    }
+    const old = chart.info;
+    chart.info = info;
+    if (tcCrossActive && tcCrossActive.canvas === canvas) {
+      if (!info || !old || old.w !== info.w || old.h !== info.h ||
+          old.tf !== info.tf || old.range !== info.range) {
+        tcCrossHide();
+      } else {
+        tcCrossSchedule();
+      }
+    }
+  }
+
+  function tcCrossContent(chart, title, main, mas) {
+    const box = chart.box;
+    const heading = document.createElement("div");
+    heading.className = "tc-cross-time";
+    heading.textContent = title;
+    const make = (rows, cls) => {
+      const grid = document.createElement("div");
+      grid.className = "tc-cross-grid " + cls;
+      for (const row of rows) {
+        const item = document.createElement("div");
+        item.className = "tc-cross-item";
+        const name = document.createElement("span");
+        if (row.color) {
+          const swatch = document.createElement("i");
+          if (row.dot) swatch.className = "dot";
+          swatch.style.background = row.color;
+          name.appendChild(swatch);
+        }
+        name.appendChild(document.createTextNode(row.label));
+        const value = document.createElement("strong");
+        value.dataset.cross = row.id;
+        value.textContent = row.value;
+        if (row.span) item.dataset.span = "1";
+        item.append(name, value);
+        grid.appendChild(item);
+      }
+      return grid;
+    };
+    box.replaceChildren(heading, make(main, "tc-cross-main"), make(mas, "tc-cross-mas"));
+    chart.sizes = {};
+  }
+
+  function tcCrossPlace(W, H, w, h, x, y, labelRect) {
+    const m = 4, gap = 10;
+    if (w > W - 2 * m || h > H - 2 * m) return null;
+    const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+    const cy = clamp(y - h / 2, m, H - m - h);
+    const cx = clamp(x - w / 2, m, W - m - w);
+    const right = [x + gap, cy], left = [x - gap - w, cy];
+    const candidates = x < W / 2 ? [right, left] : [left, right];
+    candidates.push([cx, y - gap - h], [cx, y + gap]);
+    for (const top of [m, H - m - h]) {
+      candidates.push([m, top], [W - m - w, top], [x + gap, top], [x - gap - w, top]);
+    }
+    candidates.push([m, y - gap - h], [W - m - w, y - gap - h],
+      [m, y + gap], [W - m - w, y + gap]);
+    const valid = candidates.filter(([l, t]) => {
+      if (l < m || t < m || l + w > W - m || t + h > H - m) return false;
+      return x < l - gap + 0.01 || x > l + w + gap - 0.01 ||
+             y < t - gap + 0.01 || y > t + h + gap - 0.01;
+    });
+    if (!valid.length) return null;
+    // 优先保留靠近光标的左右位置，同时尽量不遮住价格轴标签。
+    const free = valid.find(([l, t]) => !labelRect ||
+      l + w <= labelRect.x || l >= labelRect.x + labelRect.w ||
+      t + h <= labelRect.y || t >= labelRect.y + labelRect.h);
+    // 左右两侧能放下时，优先横向上下翻转中的横向翻转。
+    const horizontal = valid.find((p) => p === right || p === left);
+    return horizontal || free || valid[0];
+  }
+
+  function tcCrossRender() {
+    const a = tcCrossActive;
+    if (!a) return;
+    const chart = tcCrossCharts.get(a.canvas);
+    const info = chart && chart.info;
+    const region = tcCrossRegion(info, a);
+    if (!region || !a.canvas.isConnected || !a.canvas.getClientRects().length) {
+      tcCrossHide();
+      return;
+    }
+    const { overlay, box } = chart;
+    overlay.hidden = false;
+    box.hidden = false;
+    const W = info.w, H = info.h;
+    if (overlay.width !== a.canvas.width || overlay.height !== a.canvas.height) {
+      overlay.width = a.canvas.width;
+      overlay.height = a.canvas.height;
+    }
+    const ctx = overlay.getContext("2d");
+    ctx.setTransform(info.dpr, 0, 0, info.dpr, 0, 0);
+    ctx.clearRect(0, 0, W, H);
+    const price = tcCrossPriceAt(info, a.y);
+    let title = "", main = [], mas = [], signature = "", snapX = 0;
+
+    if (region === "candle") {
+      const i = Math.max(0, Math.min(info.bars.length - 1, Math.floor((a.x - info.x) / info.slot)));
+      const b = info.bars[i];
+      const ai = info.index.get(b.d);
+      const prev = ai > 0 ? info.all[ai - 1] : null;
+      snapX = info.x + info.slot * (i + 0.5);
+      title = tcCrossTime(b, info);
+      const change = prev && Number.isFinite(prev.c) && prev.c !== 0 ? (b.c / prev.c - 1) * 100 : null;
+      const color = TC_COLORS[b.color] && ["green", "black", "gray"].includes(b.color) ? b.color : "gray";
+      const colorName = { green: "绿", black: "黑", gray: "灰" }[color];
+      main = [
+        { id: "o", label: "开", value: tcPrice(b.o) },
+        { id: "h", label: "高", value: tcPrice(b.h) },
+        { id: "l", label: "低", value: tcPrice(b.l) },
+        { id: "c", label: "收", value: tcPrice(b.c) },
+        { id: "change", label: "涨跌幅", value: change == null ? "—" : (change > 0 ? "+" : "") + change.toFixed(2) + "%" },
+        { id: "color", label: "K线", value: colorName, color: TC_COLORS[color], dot: true }
+      ];
+      if (tcValidVolume(b.v)) main.push({ id: "v", label: "成交量", value: tcCrossVolume(b.v, info.key), span: true });
+      for (const n of [20, 60, 120]) {
+        for (const kind of ["ema", "ma"]) {
+          const field = kind + n;
+          mas.push({ id: field, label: kind.toUpperCase() + n, value: tcPrice(b[field]), color: TC_COLORS[field] });
+        }
+      }
+      box.dataset.bar = b.d;
+      box.dataset.region = "candle";
+    } else {
+      const p = info.profile;
+      let bin = -1;
+      if (price >= p.lo && price <= p.hi) {
+        bin = Math.max(0, Math.min(p.bins.length - 1, Math.floor((price - p.lo) / p.step)));
+      }
+      title = "筹码峰（最近两年日线）";
+      if (bin >= 0) {
+        const low = p.lo + bin * p.step, high = low + p.step;
+        main = [
+          { id: "profileRange", label: "价格区间", value: tcPrice(low) + " – " + tcPrice(high) },
+          { id: "profileVolume", label: "成交量", value: tcCrossVolume(p.bins[bin], info.key) },
+          { id: "profileShare", label: "占总成交量", value: (p.bins[bin] / p.total * 100).toFixed(2) + "%" }
+        ];
+        const top = tcCrossYAt(info, high), bottom = tcCrossYAt(info, low);
+        ctx.fillStyle = "rgba(60, 60, 60, .12)";
+        ctx.fillRect(info.right - info.profileW, top, info.profileW, Math.max(1, bottom - top));
+      } else {
+        main = [
+          { id: "profileRange", label: "价格区间", value: "筹码范围以外" },
+          { id: "profileVolume", label: "成交量", value: tcCrossVolume(0, info.key) }
+        ];
+      }
+      delete box.dataset.bar;
+      box.dataset.region = "profile";
+    }
+
+    signature = JSON.stringify([title, main, mas]);
+    if (chart.signature !== signature) {
+      tcCrossContent(chart, title, main, mas);
+      chart.signature = signature;
+    }
+
+    ctx.strokeStyle = "rgba(55, 53, 48, .72)";
+    ctx.lineWidth = 1;
+    ctx.setLineDash([3, 3]);
+    ctx.beginPath();
+    const hy = (Math.floor(a.y * info.dpr) + 0.5) / info.dpr;
+    if (region === "candle") {
+      const vx = (Math.floor(snapX * info.dpr) + 0.5) / info.dpr;
+      ctx.moveTo(vx, info.y);
+      ctx.lineTo(vx, info.y + info.hp);
+      ctx.moveTo(info.x, hy);
+      ctx.lineTo(info.x + info.candleW, hy);
+    } else {
+      ctx.moveTo(info.right - info.profileW, hy);
+      ctx.lineTo(info.right, hy);
+    }
+    ctx.stroke();
+    ctx.setLineDash([]);
+
+    const label = tcPrice(price);
+    ctx.font = "11px -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif";
+    const lw = ctx.measureText(label).width + 10, lh = 18;
+    const lx = 2;
+    const ly = Math.max(2, Math.min(H - lh - 2, a.y - lh / 2));
+    ctx.fillStyle = "#33312D";
+    ctx.fillRect(lx, ly, lw, lh);
+    ctx.fillStyle = "#FFFFFF";
+    ctx.textAlign = "left";
+    ctx.textBaseline = "middle";
+    ctx.fillText(label, lx + 5, ly + lh / 2);
+
+    const labelRect = { x: lx, y: ly, w: lw, h: lh };
+    let modes = ["normal", "narrow", "wide", "phone"];
+    if (H < 300 && W >= 450) modes = ["wide", "normal", "narrow", "phone"];
+    else if (W < 450) modes = ["normal", "phone", "narrow", "wide"];
+    let placed = null;
+    let fallback = null;
+    for (const mode of modes) {
+      box.dataset.layout = mode;
+      if (!chart.sizes[mode]) {
+        // 向上取整不会改变布局；用未旋转的尺寸测量。
+        chart.sizes[mode] = { w: box.offsetWidth, h: box.offsetHeight };
+      }
+      const size = chart.sizes[mode];
+      // offsetWidth/Height 会四舍五入，额外留 1px。
+      const pos = tcCrossPlace(W, H, size.w + 1, size.h + 1, a.x, a.y, labelRect);
+      if (pos) {
+        const horizontal = Math.abs(pos[0] - (a.x + 10)) < .01 ||
+          Math.abs(pos[0] - (a.x - 10 - size.w - 1)) < .01;
+        const candidate = { pos, mode, size };
+        if (horizontal || mode === "wide" || mode === "phone" || (W < 450 && mode === "normal")) {
+          placed = candidate;
+          break;
+        }
+        if (!fallback) fallback = candidate;
+      }
+    }
+    placed = placed || fallback;
+    if (!placed) {
+      // 极小图表仍保证信息框位于图表内。
+      const mode = "normal";
+      box.dataset.layout = mode;
+      const size = { w: box.offsetWidth, h: box.offsetHeight };
+      placed = {
+        mode, size,
+        pos: [
+          Math.max(0, Math.min(W - size.w, a.x < W / 2 ? W - size.w - 4 : 4)),
+          Math.max(0, Math.min(H - size.h, a.y < H / 2 ? H - size.h - 4 : 4))
+        ]
+      };
+    }
+    box.dataset.layout = placed.mode;
+    box.style.left = placed.pos[0] + "px";
+    box.style.top = placed.pos[1] + "px";
+  }
+
+  function tcCrossShow(canvas, p, source) {
+    const chart = tcCrossCharts.get(canvas);
+    if (!chart || !tcCrossRegion(chart.info, p)) {
+      if (tcCrossActive && tcCrossActive.canvas === canvas) tcCrossHide();
+      return;
+    }
+    if (tcCrossActive && tcCrossActive.canvas !== canvas) tcCrossHide();
+    if (!chart.overlay) {
+      const overlay = document.createElement("canvas");
+      overlay.className = "tc-cross-overlay";
+      overlay.setAttribute("aria-hidden", "true");
+      overlay.hidden = true;
+      const box = document.createElement("div");
+      box.className = "tc-cross-box";
+      box.hidden = true;
+      canvas.parentElement.append(overlay, box);
+      chart.overlay = overlay;
+      chart.box = box;
+    }
+    tcCrossActive = { canvas, x: p.x, y: p.y, source };
+    tcCrossSchedule();
+  }
+
+  function tcCrossTarget(target) {
+    return target && target.closest ? target.closest("#trend-candles canvas[data-tc-canvas]") : null;
+  }
+
+  function tcCrossEndGesture() {
+    if (tcCrossGesture && tcCrossGesture.timer) clearTimeout(tcCrossGesture.timer);
+    tcCrossGesture = null;
+  }
+
+  function tcCrossDismiss() {
+    tcCrossEndGesture();
+    tcCrossHide();
+  }
+
+  document.addEventListener("pointermove", (ev) => {
+    if (ev.pointerType === "touch") return;
+    const canvas = tcCrossTarget(ev.target);
+    if (canvas) {
+      tcCrossShow(canvas, tcCrossPoint(canvas, ev.clientX, ev.clientY), "mouse");
+    } else if (tcCrossActive && tcCrossActive.source === "mouse") {
+      tcCrossHide();
+    }
+  }, { passive: true });
+
+  document.addEventListener("pointerout", (ev) => {
+    if (ev.pointerType === "touch") return;
+    const canvas = tcCrossTarget(ev.target);
+    if (canvas && ev.relatedTarget !== canvas && tcCrossActive &&
+        tcCrossActive.canvas === canvas && tcCrossActive.source === "mouse") tcCrossHide();
+  }, { passive: true });
+
+  document.addEventListener("pointerdown", (ev) => {
+    const canvas = tcCrossTarget(ev.target);
+    if (tcCrossActive && (!canvas || tcCrossActive.canvas !== canvas)) tcCrossHide();
+  }, { passive: true, capture: true });
+
+  // 手机：按住约 280ms 后显示并拖动；松手后保留，轻点图表、点别处或滚动页面时隐藏。
+  document.addEventListener("touchstart", (ev) => {
+    if (ev.touches.length !== 1) {
+      tcCrossDismiss();
+      return;
+    }
+    tcCrossEndGesture();
+    const canvas = tcCrossTarget(ev.target);
+    if (!canvas) {
+      tcCrossHide();
+      return;
+    }
+    const t = ev.touches[0];
+    const g = {
+      canvas, id: t.identifier, startX: t.clientX, startY: t.clientY,
+      clientX: t.clientX, clientY: t.clientY, active: false, moved: false, timer: 0
+    };
+    tcCrossGesture = g;
+    g.timer = setTimeout(() => {
+      if (tcCrossGesture !== g || g.moved) return;
+      g.timer = 0;
+      const p = tcCrossPoint(canvas, g.clientX, g.clientY);
+      const chart = tcCrossCharts.get(canvas);
+      if (chart && tcCrossRegion(chart.info, p)) {
+        g.active = true;
+        tcCrossShow(canvas, p, "touch");
+      }
+    }, 280);
+  }, { passive: true });
+
+  document.addEventListener("touchmove", (ev) => {
+    const g = tcCrossGesture;
+    if (!g) return;
+    const t = Array.from(ev.touches).find((touch) => touch.identifier === g.id);
+    if (!t) return;
+    g.clientX = t.clientX;
+    g.clientY = t.clientY;
+    if (!g.active) {
+      if (Math.hypot(t.clientX - g.startX, t.clientY - g.startY) > 8) {
+        g.moved = true;
+        clearTimeout(g.timer);
+        g.timer = 0;
+        tcCrossHide();
+      }
+      return;
+    }
+    if (ev.cancelable) ev.preventDefault();
+    const chart = tcCrossCharts.get(g.canvas);
+    const info = chart && chart.info;
+    let p = tcCrossPoint(g.canvas, t.clientX, t.clientY);
+    if (!info || !p) return;
+    // 拖到图表边缘时停在最边缘的 K 线或筹码区。
+    p.y = Math.max(info.y, Math.min(info.y + info.hp, p.y));
+    if (p.x < info.x) p.x = info.x;
+    const end = info.hasProfile ? info.right : info.x + info.candleW - 0.01;
+    if (p.x > end) p.x = end;
+    tcCrossShow(g.canvas, p, "touch");
+  }, { passive: false });
+
+  document.addEventListener("touchend", (ev) => {
+    const g = tcCrossGesture;
+    if (!g) return;
+    if (Array.from(ev.touches).some((t) => t.identifier === g.id)) return;
+    if (g.active) {
+      // 阻止长按后产生的兼容鼠标事件和点击事件。
+      if (ev.cancelable) ev.preventDefault();
+    } else {
+      tcCrossHide();
+    }
+    tcCrossEndGesture();
+  }, { passive: false });
+
+  document.addEventListener("touchcancel", () => {
+    if (tcCrossGesture) tcCrossDismiss();
+  }, { passive: true });
+
+  document.addEventListener("contextmenu", (ev) => {
+    if (tcCrossTarget(ev.target) && (tcCrossGesture || (tcCrossActive && tcCrossActive.source === "touch"))) {
+      ev.preventDefault();
+    }
+  });
+
+  window.addEventListener("scroll", () => {
+    if (tcCrossGesture) {
+      if (!tcCrossGesture.active) {
+        tcCrossGesture.moved = true;
+        clearTimeout(tcCrossGesture.timer);
+        tcCrossGesture.timer = 0;
+      } else return;
+    }
+    if (tcCrossActive) tcCrossHide();
+  }, { passive: true });
+
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) tcCrossDismiss();
+  });
+
   function tcDrawOne(canvas, bars, key, all, profile, dots) {
     if (!canvas) return;
     const wrap = canvas.parentElement;
@@ -6546,6 +7077,7 @@
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, cssW, cssH);
     if (!bars.length) {
+      tcCrossStore(canvas, null);
       ctx.fillStyle = TC_COLORS.axis;
       ctx.font = "12px -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif";
       ctx.textAlign = "center";
@@ -6725,6 +7257,11 @@
       tf: tcCurrentTf(), range: tcCurrentRange(), all, bars, dots, drawnDots, profile,
       current, cssW, cssH
     };
+    tcCrossStore(canvas, {
+      key, bars, all, profile, index, w: cssW, h: cssH, dpr,
+      x: plot.x, y: plot.y, hp: plot.h, candleW, right, profileW, hasProfile,
+      lo, hi, slot, tf: tcCurrentTf(), range: tcCurrentRange()
+    });
     canvas.setAttribute("aria-label", (TC_NAMES[key] || key) + " " + TC_LABEL[tcCurrentTf()] +
       " K线、均线与最近两年筹码峰，" + latest.d + "，" + tcPrice(latest.c));
   }
@@ -6798,6 +7335,7 @@
   }
   function tcDrawMessage(canvas, message) {
     if (!canvas) return;
+    tcCrossStore(canvas, null);
     const wrap = canvas.parentElement;
     const cssW = Math.max(1, (wrap && wrap.clientWidth) || canvas.clientWidth || 300);
     const cssH = Math.max(1, (wrap && wrap.clientHeight) || 360);
@@ -6951,12 +7489,14 @@
   window.__tcRepaint = paintTrendCandles;
   function setTrendCandleTf(tf) {
     if (!TC_TFS.some((t) => t.id === tf)) return;
+    tcCrossDismiss();
     tcState.tf = tf;
     try { localStorage.setItem(TC_TF_KEY, tf); } catch (e) {}
     paintTrendCandles();
   }
   function setTrendCandleRange(rg) {
     if (!TC_RANGES.some((r) => r.id === rg)) return;
+    tcCrossDismiss();
     tcState.range = rg;
     try { localStorage.setItem(TC_RANGE_KEY, rg); } catch (e) {}
     paintTrendCandles();
@@ -7003,6 +7543,7 @@
     const host = $("trend-candles");
     const card = host && host.querySelector('[data-tc="' + key + '"]');
     if (!card) return;
+    tcCrossDismiss();
     tcState.land = key;
     tcState.landScroll = window.scrollY || window.pageYOffset || 0;
     card.classList.add("tc-land");
@@ -7021,6 +7562,7 @@
     if (!tcState.land) return;
     const host = $("trend-candles");
     const card = host && host.querySelector('[data-tc="' + tcState.land + '"]');
+    tcCrossDismiss();
     tcState.land = "";
     if (card) card.classList.remove("tc-land");
     document.documentElement.classList.remove("tc-land-on");
