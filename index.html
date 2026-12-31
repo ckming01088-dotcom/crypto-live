@@ -877,6 +877,8 @@
       .tc-chart-wrap { height: 320px; }
     }
     .tc-tf-tabs { margin: 8px 0 8px; }
+    .tc-tf-tabs .tf-tab { flex: 1 1 0; }
+    .tc-range-tabs .tf-tab:disabled { opacity: .45; cursor: not-allowed; }
     .tc-range-tabs { margin: 0 0 12px; align-items: center; }
     .tc-range-label { flex: 0 0 auto; font-size: 12px; color: var(--muted); padding: 0 2px; }
     .tc-range-tabs .tf-tab { flex: 1 1 0; min-height: 36px; font-size: 13px; padding: 6px 2px; }
@@ -1078,7 +1080,7 @@
     <div class="tc-expl"><i class="tc-swatch green"></i>绿：MA20 与 EMA20 均向上</div>
     <div class="tc-expl"><i class="tc-swatch black"></i>黑：两者均向下</div>
     <div class="tc-expl"><i class="tc-swatch gray"></i>灰：一上一下</div>
-    <p>MA20 向上：收盘价高于 20 根K线前的收盘价。EMA20 向上：收盘价高于上一根的 EMA20。相等计为向下。1D/3D/1W 各自使用该周期的 K 线；颜色不按当根涨跌判断。</p>
+    <p>MA20 向上：收盘价高于 20 根K线前的收盘价。EMA20 向上：收盘价高于上一根的 EMA20。相等计为向下。6h/12h/1D/3D/1W 各自使用该周期的 K 线；颜色不按当根涨跌判断。</p>
   </div>
   <div class="tc-info">
     <h3>标记</h3>
@@ -1087,6 +1089,8 @@
     <p>切换周期或时间范围时，右侧筹码峰始终固定为最近两年日线，现价取最新日线价格。价值区从最大峰开始，向相邻成交量较大的价格档扩展，直至包含至少 70% 的成交量。</p>
   </div>
   <div class="tf-tabs tc-tf-tabs" id="tc-tf-tabs" role="tablist" aria-label="趋势变色周期">
+    <button type="button" class="tf-tab" data-tc-tf="6h" aria-pressed="false">6h</button>
+    <button type="button" class="tf-tab" data-tc-tf="12h" aria-pressed="false">12h</button>
     <button type="button" class="tf-tab on" data-tc-tf="1d" aria-pressed="true">1D</button>
     <button type="button" class="tf-tab" data-tc-tf="3d" aria-pressed="false">3D</button>
     <button type="button" class="tf-tab" data-tc-tf="1w" aria-pressed="false">1W</button>
@@ -6019,6 +6023,8 @@
     { key: "GSPC", short: "GSPC" },
   ];
   const TC_TFS = [
+    { id: "6h", label: "6h" },
+    { id: "12h", label: "12h" },
     { id: "1d", label: "1D" },
     { id: "3d", label: "3D" },
     { id: "1w", label: "1W" },
@@ -6115,7 +6121,10 @@
       btn.setAttribute("aria-pressed", on ? "true" : "false");
     });
   }
-  const TC_LABEL = { "1d": "日线", "3d": "3日线", "1w": "周线" };
+  function tcTfLabel(tf) { return TC_INTRA.has(tf) ? tf : String(tf).toUpperCase(); }
+  const TC_LABEL = { "6h": "6小时线", "12h": "12小时线", "1d": "日线", "3d": "3日线", "1w": "周线" };
+  const TC_INTRA = new Set(["6h", "12h"]);
+  const TC_HOURS = { "6h": 6, "12h": 12 };
   const TC_NAMES = { BTCUSDT: "BTC/USDT", ETHUSDT: "ETH/USDT", SOLUSDT: "SOL/USDT", NDX: "纳斯达克100", GSPC: "标普500" };
   const TC_CRYPTO = new Set(["BTCUSDT", "ETHUSDT", "SOLUSDT"]);
   const TC_PROFILE_BINS = 80;
@@ -6188,7 +6197,100 @@
       }
       source = live.merged.merged;
     }
+    if (live && TC_INTRA.has(tf)) {
+      const li = tcIntra[key] && tcIntra[key][tf];
+      if (li && li.bars) {
+        if (!li.merged || li.merged.source !== source || li.merged.data !== data || li.merged.live !== li.bars) {
+          const last = source[source.length - 1];
+          const extra = li.bars.filter((b) => b.t > last.t);
+          let merged = source;
+          if (extra.length && extra[0].t === last.t + TC_HOURS[tf] * 3600) merged = source.concat(extra);
+          li.merged = { source, data, live: li.bars, merged };
+        }
+        source = li.merged.merged;
+      }
+    }
     return tcCalculate(source);
+  }
+
+  // 6h/12h：浏览器从 Binance 补上文件最后一根之后的已收盘 K 线和当前未收盘 K 线。
+  const tcIntra = Object.fromEntries([...TC_CRYPTO].map((key) => [key, {
+    "6h": { bars: null, state: "idle", merged: null },
+    "12h": { bars: null, state: "idle", merged: null },
+  }]));
+  let tcIntraFetching = false;
+  const tcIntraStamp = (ms) => new Date(ms).toISOString().slice(0, 16).replace("T", " ");
+
+  async function tcRefreshIntra(key, tf) {
+    const li = tcIntra[key][tf];
+    const s = tcGetTfSeries(tcState.data && tcState.data.series && tcState.data.series[key], tf);
+    if (!s || !Array.isArray(s.bars) || !s.bars.length) { li.state = "missing"; return; }
+    const step = TC_HOURS[tf] * 3600000;
+    const last = s.bars[s.bars.length - 1];
+    let result = null, lastError = null;
+    for (const base of ["https://api.binance.com/api/v3/klines", "https://data-api.binance.vision/api/v3/klines"]) {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 8000);
+      try {
+        const url = base + "?symbol=" + encodeURIComponent(key) + "&interval=" + tf + "&limit=1000&startTime=" + (last.t * 1000 + step);
+        const res = await fetch(url, { cache: "no-store", signal: controller.signal });
+        if (!res.ok) throw new Error("Binance " + res.status);
+        const rows = await res.json();
+        if (!Array.isArray(rows)) throw new Error("Binance data");
+        const parsed = [];
+        let expected = last.t * 1000 + step;
+        for (const x of rows) {
+          if (!Array.isArray(x) || x.length < 7) throw new Error("Binance row");
+          const t = Number(x[0]);
+          const [o, h, l, c, v] = [x[1], x[2], x[3], x[4], x[5]].map((z) => z == null ? NaN : Number(z));
+          if (t !== expected || ![o, h, l, c].every((z) => Number.isFinite(z) && z > 0) ||
+              l > Math.min(o, c) || h < Math.max(o, c)) throw new Error("Binance gap or invalid bar");
+          const d = new Date(t).toISOString().slice(0, 16);
+          parsed.push({ d, t: Math.floor(t / 1000), o, h, l, c, v: tcValidVolume(v) ? v : null,
+            end: d.slice(0, 10), closeTime: Number(x[6]), browser: true });
+          expected += step;
+        }
+        // 最后一根必须是当前正在走的那根，避免把不完整的响应当成实时数据。
+        const now = Date.now();
+        const currentOpen = Math.floor(now / step) * step;
+        const newest = parsed.length ? parsed[parsed.length - 1].t * 1000 : last.t * 1000;
+        if (newest < currentOpen) throw new Error("Binance stale data");
+        result = parsed;
+        break;
+      } catch (e) {
+        lastError = e;
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+    if (result) {
+      li.bars = result;
+      li.state = "live";
+    } else {
+      li.bars = null;
+      li.state = "fallback";
+    }
+    li.merged = null;
+  }
+
+  async function tcRefreshIntraAll() {
+    if (tcIntraFetching || !tcState.data) return;
+    tcIntraFetching = true;
+    try {
+      const jobs = [];
+      for (const key of TC_CRYPTO) for (const tf of TC_INTRA) jobs.push(tcRefreshIntra(key, tf));
+      await Promise.all(jobs);
+    } finally {
+      tcIntraFetching = false;
+      try { if (tcState.data !== null) paintTrendCandles(); } catch (e) { console.warn(e); }
+    }
+  }
+
+  function tcEnsureIntra() {
+    const tf = tcCurrentTf();
+    if (!TC_INTRA.has(tf) || !tcState.data) return;
+    const need = [...TC_CRYPTO].some((key) => tcIntra[key][tf].state === "idle");
+    if (need) tcRefreshIntraAll();
   }
 
   async function tcRefreshCrypto(key) {
@@ -6554,6 +6656,90 @@
       " K线、均线与最近两年筹码峰，" + latest.d + "，" + tcPrice(latest.c));
   }
 
+  // 6h/12h 的可用历史：取该周期各图最早一根 K 线的日期。
+  function tcIntraStart(tf) {
+    const data = tcState.data;
+    if (!data || !data.series) return "";
+    let start = "";
+    for (const item of TC_KEYS) {
+      const s = tcGetTfSeries(data.series[item.key], tf);
+      if (s && s.bars && s.bars.length) {
+        const d = String(s.bars[0].end || s.bars[0].d).slice(0, 10);
+        if (!start || d > start) start = d;
+      }
+    }
+    return start;
+  }
+  function tcRangeUnavailable(tf, rg) {
+    if (!TC_INTRA.has(tf)) return false;
+    const start = tcIntraStart(tf);
+    return !!start && tcRangeStart(rg) < start;
+  }
+  function tcSyncRangeAvailability(tf) {
+    document.querySelectorAll("[data-tc-range]").forEach((btn) => {
+      const rg = btn.getAttribute("data-tc-range");
+      const off = tcRangeUnavailable(tf, rg);
+      btn.disabled = off;
+      btn.classList.toggle("tc-range-off", off);
+      const base = tcRangeInfo(rg).label;
+      const text = off ? base + "*" : base;
+      if (btn.textContent !== text) btn.textContent = text;
+      if (off) btn.title = tcTfLabel(tf) + " 只有 " + tcIntraStart(tf) + " 之后的数据，此范围不可选";
+      else btn.removeAttribute("title");
+    });
+  }
+  function tcFmtStamp(d, stock) {
+    const str = String(d || "");
+    if (str.length < 16) return str;
+    return str.slice(0, 10) + " " + str.slice(11, 16) + (stock ? " 美东" : " UTC");
+  }
+  function tcPaintUnavailable(host, item, series, tf) {
+    const card = tcEnsureCard(host, item.key, TC_NAMES[item.key] || (series && series.title) || item.short);
+    const stock = !TC_CRYPTO.has(item.key);
+    const sym = item.key === "NDX" ? "^NDX" : "^GSPC";
+    let source, note;
+    if (stock && tf === "12h") {
+      source = "Yahoo Finance " + sym + " · 不提供 12h";
+      note = "美股常规交易时段为美东 09:30–16:00，只有 6.5 小时，不足 12 小时。按 12 小时合成每个交易日只会得到一根与日线相同的 K 线，所以这里不提供 12h，请改看 6h 或 1D。";
+    } else {
+      source = "暂无 " + tcTfLabel(tf) + " 数据";
+      note = "数据文件里还没有 " + tcTfLabel(tf) + " K 线。";
+    }
+    tcSetText(card.querySelector("[data-tc-meta]"), source);
+    tcSetText(card.querySelector("[data-tc-date]"), "—");
+    card.querySelector("[data-tc-open]").hidden = true;
+    tcSetText(card.querySelector("[data-tc-close]"), "—");
+    const badge = card.querySelector("[data-tc-badge]");
+    badge.className = "tc-color";
+    tcSetText(badge, "—");
+    tcSetText(card.querySelector("[data-tc-status]"), "不提供");
+    tcSetText(card.querySelector("[data-tc-note]"), note);
+    const daily = tcSeriesBars(item.key, "1d");
+    const profile = tcProfile(daily);
+    tcSetText(card.querySelector("[data-tc-profile]"), "");
+    tcSetText(card.querySelector("[data-tc-deduct]"), "");
+    const canvas = card.querySelector("[data-tc-canvas]");
+    tcDrawMessage(canvas, stock && tf === "12h" ? "美股不提供 12h（会与日线相同）" : "暂无数据");
+    window.__tcDebug[item.key] = { tf, range: tcCurrentRange(), all: [], bars: [], dots: [], drawnDots: [], profile, unavailable: true };
+    canvas.setAttribute("aria-label", (TC_NAMES[item.key] || item.key) + " " + tcTfLabel(tf) + " 不提供");
+  }
+  function tcDrawMessage(canvas, message) {
+    if (!canvas) return;
+    const wrap = canvas.parentElement;
+    const cssW = Math.max(1, (wrap && wrap.clientWidth) || canvas.clientWidth || 300);
+    const cssH = Math.max(1, (wrap && wrap.clientHeight) || 360);
+    const dpr = Math.max(1, window.devicePixelRatio || 1);
+    canvas.width = Math.round(cssW * dpr); canvas.height = Math.round(cssH * dpr);
+    const ctx = canvas.getContext("2d");
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, cssW, cssH);
+    ctx.fillStyle = TC_COLORS.axis;
+    ctx.font = "13px -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText(message, cssW / 2, cssH / 2, cssW - 16);
+  }
+
   function paintTrendCandles() {
     const host = $("trend-candles");
     const status = $("tc-status");
@@ -6572,13 +6758,18 @@
     const tf = tcCurrentTf();
     const lead = $("tc-lead");
     if (lead) {
-      tcSetText(lead, "BTC/USDT、ETH/USDT、SOL/USDT、纳斯达克100 与标普500。均线组与筹码峰按公开规则重建，方便每天打开同一地址查看。BTC、ETH、SOL 的 1D 每 60 秒更新。当前周期 " + tf.toUpperCase() +
+      tcSetText(lead, "BTC/USDT、ETH/USDT、SOL/USDT、纳斯达克100 与标普500。均线组与筹码峰按公开规则重建，方便每天打开同一地址查看。BTC、ETH、SOL 的 1D 每 60 秒更新。当前周期 " + tcTfLabel(tf) +
         "，时间范围 " + tcRangeInfo(tcCurrentRange()).label + (tcCurrentRange() === "all" ? "（最近 8 年，上市较晚的品种从已有数据起显示）" : "") + "。");
     }
+    tcEnsureIntra();
+    tcSyncRangeAvailability(tf);
     for (const item of TC_KEYS) {
       const series = (tcState.data.series || {})[item.key];
       const all = tcSeriesBars(item.key, tf);
-      if (!all.length) continue;
+      if (!all.length) {
+        if (series && TC_INTRA.has(tf)) tcPaintUnavailable(host, item, series, tf);
+        continue;
+      }
       const card = tcEnsureCard(host, item.key, TC_NAMES[item.key] || (series && series.title) || item.short);
       const bars = tcVisibleBars(all, item.key, tf);
       const latest = all[all.length - 1];
@@ -6591,17 +6782,19 @@
       }
       const isCrypto = TC_CRYPTO.has(item.key);
       const liveState = isCrypto ? tcLive[item.key].state : "";
-      const isLive = isCrypto && tf === "1d" && liveState === "live";
+      const intraState = isCrypto && TC_INTRA.has(tf) ? tcIntra[item.key][tf].state : "";
+      const isLive = (isCrypto && tf === "1d" && liveState === "live") || intraState === "live";
       const isOpen = !!(isLive && latest.browser && latest.closeTime >= Date.now());
       let source;
       if (isCrypto) source = "Binance " + item.key + " 现货" + TC_LABEL[tf] + "（UTC）";
+      else if (tf === "6h") source = "Yahoo Finance " + (item.key === "NDX" ? "^NDX" : "^GSPC") + " 半日线（1h 合成，美东 12:30 切开）";
       else {
         const sym = item.key === "NDX" ? "^NDX" : "^GSPC";
         source = "Yahoo Finance " + sym + " " + (tf === "1d" ? "日线" :
           tf === "3d" ? "3日线（每 3 根日线合成）" : "周线（日线合成）");
       }
-      tcSetText(card.querySelector("[data-tc-meta]"), source + " · " + tf.toUpperCase());
-      tcSetText(card.querySelector("[data-tc-date]"), latest.d);
+      tcSetText(card.querySelector("[data-tc-meta]"), source + " · " + tcTfLabel(tf));
+      tcSetText(card.querySelector("[data-tc-date]"), TC_INTRA.has(tf) ? tcFmtStamp(latest.d, !isCrypto) : latest.d);
       card.querySelector("[data-tc-open]").hidden = !isOpen;
       tcSetText(card.querySelector("[data-tc-close]"), tcPrice(latest.c));
       const badge = card.querySelector("[data-tc-badge]");
@@ -6610,11 +6803,34 @@
       tcSetText(badge, col === "green" ? "绿" : col === "black" ? "黑" : "灰");
       tcSetText(card.querySelector("[data-tc-status]"), isLive ? "实时" : "每日更新");
       let note;
-      if (isLive) note = "浏览器每 60 秒从 Binance 更新" + (isOpen ? "；当前日线未收盘" : "");
-      else {
+      if (isLive) note = "浏览器每 60 秒从 Binance 更新" + (isOpen ? (TC_INTRA.has(tf) ? "；当前 " + tf + " K 线未收盘" : "；当前日线未收盘") : "");
+      else if (TC_INTRA.has(tf)) {
+        note = "最近已收盘 " + tf + " K 线：" + tcFmtStamp(latest.d, !isCrypto) + " 开始";
+        if (isCrypto) {
+          note += intraState === "fallback" ? "；实时行情暂不可用，只显示已发布的已收盘 K 线" :
+            intraState === "live" ? "" : "；正在获取实时行情";
+        } else {
+          note += "；每日更新，只显示已收盘 K 线";
+        }
+      } else {
         note = "最近已收盘：" + (latest.end || latest.d);
         if (isCrypto && tf === "1d") {
           note += liveState === "fallback" ? "；实时行情暂不可用，显示已发布数据" : "；正在获取实时行情";
+        }
+      }
+      if (TC_INTRA.has(tf)) {
+        const tfSeries = tcGetTfSeries(series, tf);
+        const hist = tfSeries && tfSeries.bars && tfSeries.bars.length ? String(tfSeries.bars[0].end || tfSeries.bars[0].d).slice(0, 10) : "";
+        if (hist) note += "；" + tf + " 数据自 " + hist + " 起";
+        if (tcRangeUnavailable(tf, tcCurrentRange())) {
+          note += "；所选 " + tcRangeInfo(tcCurrentRange()).label + " 超出 " + tf + " 可用历史，显示全部可用 " + tf + " K 线";
+        }
+        const gaps = tfSeries && Array.isArray(tfSeries.gaps) ? tfSeries.gaps : [];
+        if (gaps.length) {
+          note += "；Yahoo 1h 数据缺失，以下交易日没有半日 K 线（未补齐）：" + gaps.map((g) => g.d).join("、");
+        }
+        if (!isCrypto && tf === "6h") {
+          note += "；每交易日两根：上午 09:30–12:30、下午 12:30–收盘（提前收盘日下午只到 13:00）";
         }
       }
       if (item.key === "ETHUSDT" || item.key === "SOLUSDT") {
@@ -6654,7 +6870,8 @@
       footer.innerHTML =
         "<p>K线颜色是对 LEI（@TheMarketMemo）图表规则的重建，并非其未公开源码。</p>" +
         "<p>右侧筹码峰把每日成交量均匀摊到当日最低价到最高价，是近似计算，并非 TradingView VRVP。</p>" +
-        "<p>BTC、ETH、SOL 分别使用 Binance BTCUSDT、ETHUSDT、SOLUSDT 现货、UTC 日线，浏览器每 60 秒更新当日日线；实时行情不可用时显示已发布数据。三者的 3D 和 1W 只显示已收盘 K 线。美股指数由每日更新脚本从 Yahoo Finance 拉取日线。本页不构成投资建议。</p>";
+        "<p>BTC、ETH、SOL 分别使用 Binance BTCUSDT、ETHUSDT、SOLUSDT 现货、UTC 日线，浏览器每 60 秒更新当日日线；实时行情不可用时显示已发布数据。三者的 3D 和 1W 只显示已收盘 K 线。美股指数由每日更新脚本从 Yahoo Finance 拉取日线。本页不构成投资建议。</p>" +
+        "<p>6h 和 12h：BTC、ETH、SOL 使用 Binance 现货 6h、12h K 线（UTC 对齐），只保留最近约两年；选中 6h 或 12h 后，浏览器每 60 秒补上最新的已收盘 K 线和当前未收盘 K 线，实时行情不可用时只显示已发布的已收盘 K 线。纳斯达克100和标普500 的 6h 是半日线：Yahoo 免费 1h 数据只有最近约两年，每个交易日在美东 12:30 切成上午 09:30–12:30 和下午 12:30–收盘两根，每日更新，只显示已收盘 K 线；Yahoo 缺少 1h 数据的交易日不补齐，并在卡片上列出。两个指数不提供 12h，因为一个交易时段只有 6.5 小时，12h K 线会与日线相同。6h、12h 下，超出可用历史的时间范围按钮会停用并标 *。</p>";
     }
     if (host.lastElementChild !== footer) host.appendChild(footer);
   }
@@ -6693,10 +6910,16 @@
     }
   }
   setInterval(() => {
-    if (!document.hidden && tcState.data) tcRefreshBtc();
+    if (!document.hidden && tcState.data) {
+      tcRefreshBtc();
+      if ([...TC_CRYPTO].some((key) => ["6h", "12h"].some((tf) => tcIntra[key][tf].state !== "idle"))) tcRefreshIntraAll();
+    }
   }, 60000);
   document.addEventListener("visibilitychange", () => {
-    if (!document.hidden && tcState.data) tcRefreshBtc();
+    if (!document.hidden && tcState.data) {
+      tcRefreshBtc();
+      if ([...TC_CRYPTO].some((key) => ["6h", "12h"].some((tf) => tcIntra[key][tf].state !== "idle"))) tcRefreshIntraAll();
+    }
   });
   function tcRedrawSoon() {
     requestAnimationFrame(() => { try { paintTrendCandles(); } catch (e) {} });
