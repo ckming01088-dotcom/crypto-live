@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-31T19:04:25+08:00",
+  "asOf": "2026-12-31T20:07:22+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -95,8 +95,8 @@
       "createdAt": "2026-12-31T06:32:25.000Z",
       "url": "https://x.com/elonmusk/status/2138523654501683429",
       "kind": "quote",
-      "likes": 4650,
-      "reposts": 444,
+      "likes": 5309,
+      "reposts": 500,
       "textZh": "确实这么好 https://t.co/J1GykSPcVx"
     },
     {
@@ -109,8 +109,8 @@
       "createdAt": "2026-12-31T03:43:03.000Z",
       "url": "https://x.com/elonmusk/status/2138481029321310304",
       "kind": "quote",
-      "likes": 4799,
-      "reposts": 502,
+      "likes": 5078,
+      "reposts": 531,
       "textZh": "Cybercab 是颠覆性的产品 https://t.co/CYodQa5iew"
     },
     {
@@ -123,8 +123,8 @@
       "createdAt": "2026-12-31T03:22:43.000Z",
       "url": "https://x.com/elonmusk/status/2138475914967330927",
       "kind": "quote",
-      "likes": 11979,
-      "reposts": 1012,
+      "likes": 13046,
+      "reposts": 1114,
       "textZh": "大多数人仍然没有意识到，Grok @Bot 既能帮你省钱，也能帮你赚钱。\n\n我的一个朋友让 Bot 给他打电话取消健身会员，想看看是什么体验，结果 Bot 毫不松口 😂 https://t.co/CX9CqSlZFB"
     },
     {
@@ -137,8 +137,8 @@
       "createdAt": "2026-12-31T01:01:31.000Z",
       "url": "https://x.com/elonmusk/status/2138440381725319215",
       "kind": "original",
-      "likes": 59348,
-      "reposts": 4264,
+      "likes": 61737,
+      "reposts": 4444,
       "textZh": "新的 Grok 模型目前在一些 Tesla/SpaceX 真实场景工程基准测试中已经超越了所有公开发布的前沿模型，而且还在不断进步。\n\n称之为 Grok 5 是合理的。\n\n我们已向少数选定用户开放 Grok 5 beta 测试，以收集反馈，了解还有哪些不完善之处需要解决。"
     },
     {
@@ -151,8 +151,8 @@
       "createdAt": "2026-12-30T21:31:18.000Z",
       "url": "https://x.com/elonmusk/status/2138387477874213348",
       "kind": "quote",
-      "likes": 11787,
-      "reposts": 1768,
+      "likes": 11970,
+      "reposts": 1807,
       "textZh": "💯 https://t.co/5M51aJXNHj"
     },
     {
@@ -165,8 +165,8 @@
       "createdAt": "2026-12-30T20:51:17.000Z",
       "url": "https://x.com/elonmusk/status/2138377405211246993",
       "kind": "quote",
-      "likes": 9512,
-      "reposts": 1009,
+      "likes": 9736,
+      "reposts": 1037,
       "textZh": "是的 https://t.co/ZddZwITCnl"
     },
     {
@@ -179,9 +179,23 @@
       "createdAt": "2026-12-30T18:15:39.000Z",
       "url": "https://x.com/elonmusk/status/2138338241606565984",
       "kind": "quote",
-      "likes": 15891,
-      "reposts": 2282,
+      "likes": 16080,
+      "reposts": 2311,
       "textZh": "记得认领你孩子的账户！ https://t.co/nLebxZp2KL"
+    },
+    {
+      "id": "2138604822605762664",
+      "name": "CZ 🔶 BNB",
+      "zh": "赵长鹏",
+      "username": "cz_binance",
+      "accountId": "cz_binance",
+      "text": "Happy New Year! https://t.co/YHZ6gwj0Le",
+      "createdAt": "2026-12-31T11:54:57.000Z",
+      "url": "https://x.com/cz_binance/status/2138604822605762664",
+      "kind": "quote",
+      "likes": 422,
+      "reposts": 41,
+      "textZh": "新年快乐！ https://t.co/YHZ6gwj0Le"
     },
     {
       "id": "2138053329708281902",
@@ -193,7 +207,7 @@
       "createdAt": "2026-12-29T23:23:31.000Z",
       "url": "https://x.com/cz_binance/status/2138053329708281902",
       "kind": "quote",
-      "likes": 1208,
+      "likes": 1214,
       "reposts": 88,
       "textZh": "👀 https://t.co/LVNCULJOvt"
     },
@@ -207,8 +221,8 @@
       "createdAt": "2026-12-29T14:05:58.000Z",
       "url": "https://x.com/cz_binance/status/2137913017744703832",
       "kind": "quote",
-      "likes": 1423,
-      "reposts": 149,
+      "likes": 1431,
+      "reposts": 151,
       "textZh": "一次比较私人的访谈。 https://t.co/7y8pZj0Umm"
     },
     {
@@ -221,7 +235,7 @@
       "createdAt": "2026-12-28T11:43:13.000Z",
       "url": "https://x.com/cz_binance/status/2137514705300447650",
       "kind": "quote",
-      "likes": 2101,
+      "likes": 2102,
       "reposts": 132,
       "textZh": "😱 https://t.co/JkkxRK889Z"
     },
@@ -235,7 +249,7 @@
       "createdAt": "2026-12-26T18:29:14.000Z",
       "url": "https://x.com/cz_binance/status/2136892108736966989",
       "kind": "quote",
-      "likes": 5030,
+      "likes": 5026,
       "reposts": 428,
       "textZh": "👀 https://t.co/LrlPs06hY0"
     },
@@ -263,23 +277,9 @@
       "createdAt": "2026-12-24T14:24:06.000Z",
       "url": "https://x.com/cz_binance/status/2136105640640856334",
       "kind": "original",
-      "likes": 24755,
+      "likes": 24756,
       "reposts": 1422,
       "textZh": "圣诞快乐🌲"
-    },
-    {
-      "id": "2136051751610646696",
-      "name": "CZ 🔶 BNB",
-      "zh": "赵长鹏",
-      "username": "cz_binance",
-      "accountId": "cz_binance",
-      "text": "Bitcoin https://t.co/eBb7MBHP9H",
-      "createdAt": "2026-12-24T10:49:58.000Z",
-      "url": "https://x.com/cz_binance/status/2136051751610646696",
-      "kind": "quote",
-      "likes": 9726,
-      "reposts": 1018,
-      "textZh": "比特币 https://t.co/eBb7MBHP9H"
     },
     {
       "id": "2134778626931634644",
@@ -291,8 +291,8 @@
       "createdAt": "2026-12-20T22:31:01.000Z",
       "url": "https://x.com/realDonaldTrump/status/2134778626931634644",
       "kind": "original",
-      "likes": 53520,
-      "reposts": 10427,
+      "likes": 53533,
+      "reposts": 10429,
       "textZh": "虚假且彻底腐败的新闻媒体拒绝报道，但过去几周是国会历史上最高效的立法会期之一。期待已久的法案、备受赞誉的两党改革，以及影响一代人的政策胜利，都已颁布实施。以下是要点：\n\n提名：\n\n参议院昨晚确认了其第 6 批整体打包的提名人选——共包括 103 项提名。\n\n在整个第 119 届国会期间，共有 734 名提名人获得确认——其中 80 名是第三条法官，包括 14 名巡回法院法官。\n\n在第 115 届国会，即特朗普总统第一任期的头两年，共有 715 名提名人获得确认，其中 75% 是通过一致同意（没有记录在案的全体表决）通过的。\n\n在本届国会，734 名中有 16 名通过一致同意，仅占全部提名人的略高于 2%。\n\n尽管遭遇前所未有的阻挠，本届国会确认的特朗普提名人仍多于特朗普 1.0 的头两年。\n\n在唐纳德·J·特朗普担任总统的六年里，共有 322 名法官获得确认，占现任司法系统的三分之一，是我国历史上现任人数最多的。\n\n在第 119 届国会，司法提名的处理和确认速度是罗纳德·里根总统以来最快的。\n\n参议院已确认的司法空缺填补水平是 1977 年以来最高的。换句话说，截至目前，待填补的司法空缺处于半个世纪以来的最低水平。尽管米奇·麦康奈尔、汤姆·蒂利斯、比尔·卡西迪、约翰·科宁、苏珊·柯林斯和丽莎·穆尔科斯基不断骚扰、唱衰、拖延，一心想要失败，但这一切仍然实现了。\n\n通过的重要立法包括：\n\n许可改革立法，已经谈判了 25 年多，一直没有通过的可能——我们以两党合作的方式完整地推动它获得通过，削减繁文缛节，加快关键基础设施项目，让美国再次大兴建设。\n\n医疗保健：通过了两党医疗立法，提高医疗价格透明度，并改革药品福利管理中间商的经营方式等。\n\n《美丽美国法案》：以两党合作方式通过，在两年内向我们的国家公园、公共土地和户外休闲基础设施投资 36 亿美元。\n\n《凯莉法》：要求法院签发终身禁止接触令，保护联邦暴力重罪和性犯罪的受害者。\n\n《培育未来法案》：实现了一项由第一夫人梅拉尼娅·特朗普倡导的重大两党胜利，使寄养项目现代化，并扩大即将离开寄养体系的年轻人在住房、教育、职业培训和支持方面的机会。\n\n大学体育：通过了《保护大学体育法》，确立全国性规则，为大学体育带来更大的稳定性、公平性和问责。\n\n《外国情报监视法》第 702 条：确保这项关键的国家安全和情报授权获得两党延期，保护我们发现和挫败针对美国的外国威胁的能力。\n\nTCAVA：通过了《理查德·斯塔少校关爱美国退伍军人法》，推出包含 60 多项退伍军人优先事项的一揽子方案，加强福利和医疗可及性。\n\n农业法案：推动通过了自特朗普总统第一任期以来首个全面的五年期农业法案，为美国农民和牧场主提供长期确定性。这项两党立法加强了农业安全网、对农村发展和保护的投资，支持国内能源生产，等等。\n\n2027 财年持续拨款决议：凭借总统的领导力和谈判能力，特朗普政府成功避免了又一次政府停摆，并确保联邦政府获得持续拨款…"
     },
     {
@@ -305,8 +305,8 @@
       "createdAt": "2026-12-31T10:46:55.000Z",
       "url": "https://x.com/justinsuntron/status/2138587699913380016",
       "kind": "quote",
-      "likes": 16,
-      "reposts": 4,
+      "likes": 30,
+      "reposts": 6,
       "textZh": "PT-sUSDD/USDT 已在 @Morpho 上线，由 @gauntlet_xyz 提供支持。 https://t.co/CY2Eu6SC2E"
     },
     {
@@ -319,8 +319,8 @@
       "createdAt": "2026-12-31T06:51:48.000Z",
       "url": "https://x.com/justinsuntron/status/2138528530237706577",
       "kind": "quote",
-      "likes": 551,
-      "reposts": 33,
+      "likes": 627,
+      "reposts": 38,
       "textZh": "勤奋只是 AI 时代取得成功的一个充分不必要条件而已，其他条件还包括对于 AI 认知的深刻洞察与提前布局、对于公司战略毫无保留的快速执行，以及一点小小的运气 https://t.co/9G9oesktH2"
     },
     {
@@ -333,8 +333,8 @@
       "createdAt": "2026-12-31T06:21:00.000Z",
       "url": "https://x.com/justinsuntron/status/2138520779314631071",
       "kind": "quote",
-      "likes": 44,
-      "reposts": 6,
+      "likes": 47,
+      "reposts": 7,
       "textZh": "对 #JustinSunPrize 来说，2026 年是很出色的一年。期待 2027 年迎来更多里程碑。 https://t.co/tYTZ6oDGru"
     },
     {
@@ -347,8 +347,8 @@
       "createdAt": "2026-12-31T05:19:39.000Z",
       "url": "https://x.com/justinsuntron/status/2138505342875320712",
       "kind": "quote",
-      "likes": 65,
-      "reposts": 7,
+      "likes": 72,
+      "reposts": 9,
       "textZh": "TRON 上的通行密钥与后量子安全。 https://t.co/Q6H9lWGXzC"
     },
     {
@@ -361,8 +361,8 @@
       "createdAt": "2026-12-31T02:43:01.000Z",
       "url": "https://x.com/justinsuntron/status/2138465924114268611",
       "kind": "quote",
-      "likes": 104,
-      "reposts": 13,
+      "likes": 109,
+      "reposts": 15,
       "textZh": "去中心化必将获胜。 https://t.co/rw3HfSiK2q"
     },
     {
@@ -375,8 +375,8 @@
       "createdAt": "2026-12-31T02:32:41.000Z",
       "url": "https://x.com/justinsuntron/status/2138463323368931512",
       "kind": "quote",
-      "likes": 155,
-      "reposts": 9,
+      "likes": 163,
+      "reposts": 11,
       "textZh": "感恩2026，2027会更好！ https://t.co/Z4bxyy6Acc"
     },
     {
@@ -389,8 +389,8 @@
       "createdAt": "2026-12-31T01:42:12.000Z",
       "url": "https://x.com/justinsuntron/status/2138450619564474871",
       "kind": "quote",
-      "likes": 133,
-      "reposts": 11,
+      "likes": 144,
+      "reposts": 12,
       "textZh": "让火币再赢一次吧 https://t.co/7IMPrZjfJW"
     },
     {
@@ -403,8 +403,8 @@
       "createdAt": "2026-12-30T21:15:25.000Z",
       "url": "https://x.com/saylor/status/2138383479155069167",
       "kind": "original",
-      "likes": 3364,
-      "reposts": 263,
+      "likes": 3470,
+      "reposts": 280,
       "textZh": "在过去 30 个交易日里，比特币下跌了 24%，而 Stretch ($STRC) 在不计股息的情况下上涨了 0.5%。STRC 在 12 月 30 日收于 $99.21，是这段时期内的最高收盘价。这就是数字资本与数字信贷之间的区别。 https://t.co/Io1lWFbSRn"
     },
     {
@@ -417,8 +417,8 @@
       "createdAt": "2026-12-30T15:34:55.000Z",
       "url": "https://x.com/saylor/status/2138297789599936755",
       "kind": "original",
-      "likes": 5616,
-      "reposts": 315,
+      "likes": 5734,
+      "reposts": 323,
       "textZh": "我希望 AI 能给我们带来曲速引擎、时间机器、传送装置和量子计算机。不过我并不抱太大指望。"
     },
     {
@@ -431,8 +431,8 @@
       "createdAt": "2026-12-29T13:51:59.000Z",
       "url": "https://x.com/saylor/status/2137909498056466525",
       "kind": "original",
-      "likes": 4946,
-      "reposts": 505,
+      "likes": 4965,
+      "reposts": 510,
       "textZh": "每个人都想要一枚比特币 🟠 https://t.co/XWIyqXycOn"
     },
     {
@@ -473,7 +473,7 @@
       "createdAt": "2026-12-28T14:41:00.000Z",
       "url": "https://x.com/saylor/status/2137559447589281829",
       "kind": "original",
-      "likes": 3206,
+      "likes": 3205,
       "reposts": 299,
       "textZh": "过去一年，$STRC 跑赢了美国上市的 130 只银行优先股中的 129 只。计入股息后，其回报率为 11.5%。典型的银行优先股亏损了 7.8%，130 只中有 100 只亏钱。 https://t.co/1xEDTBOGZG"
     },
@@ -487,8 +487,8 @@
       "createdAt": "2026-12-28T13:03:17.000Z",
       "url": "https://x.com/saylor/status/2137534855655063875",
       "kind": "original",
-      "likes": 8544,
-      "reposts": 726,
+      "likes": 8547,
+      "reposts": 727,
       "textZh": "Strategy 已回购 2.43 亿美元的 $STRC。截至 2026 年 12 月 27 日，我们持有 855,000 枚 BTC 和 48 亿美元的美元资产。$MSTR https://t.co/VXJJQo4g7W"
     },
     {
@@ -599,7 +599,7 @@
       "createdAt": "2026-12-31T04:09:07.000Z",
       "url": "https://x.com/TheMarketMemo/status/2138487589481115818",
       "kind": "quote",
-      "likes": 114,
+      "likes": 120,
       "reposts": 2,
       "textZh": "这行情，只有川普身边的人才赚得到。 https://t.co/Jjknjqral9 https://t.co/oyMXIM9cMY"
     },
@@ -613,7 +613,7 @@
       "createdAt": "2026-12-31T04:02:45.000Z",
       "url": "https://x.com/TheMarketMemo/status/2138485988376928632",
       "kind": "original",
-      "likes": 114,
+      "likes": 118,
       "reposts": 6,
       "textZh": "川普签署行政令，美国将于2027年1月1日对精炼铜征收15%关税，并将于2028年1月1日把精炼铜关税上调至30%。\n\n铜是最重要的工业金属，此举势必抬高工业品价格，最终推高通货膨胀。"
     },
@@ -627,7 +627,7 @@
       "createdAt": "2026-12-31T02:59:03.000Z",
       "url": "https://x.com/TheMarketMemo/status/2138469957319168013",
       "kind": "original",
-      "likes": 81,
+      "likes": 85,
       "reposts": 1,
       "textZh": "即将卸任的参议院预算委员会主席 Ron Johnson 发出警告称，美国联邦债务逼近41万亿美元大关，一场债务危机可能是迫使国会采取实质性财政改革的唯一途径。\n\n他预测，债权人总有一天会拒绝以现有收益率继续向美国放贷，美国届时很可能面临一场债务危机。"
     },
@@ -641,8 +641,8 @@
       "createdAt": "2026-12-30T18:20:52.000Z",
       "url": "https://x.com/TheMarketMemo/status/2138339555006677462",
       "kind": "original",
-      "likes": 674,
-      "reposts": 56,
+      "likes": 692,
+      "reposts": 57,
       "textZh": "如果你盼望 2027 年美股有一波像样的牛市行情，你需要关注两个重要迹象：\n1. 美元指数需要走弱（最好低于100）。\n2. 两年期美债利率需要走弱（最好低于3.5%）。\n\n简言之，看不到这两个迹象，就看不到牛市。 https://t.co/VkZVys8cDP"
     },
     {
@@ -655,7 +655,7 @@
       "createdAt": "2026-12-30T18:08:38.000Z",
       "url": "https://x.com/TheMarketMemo/status/2138336476358132077",
       "kind": "original",
-      "likes": 196,
+      "likes": 199,
       "reposts": 7,
       "textZh": "人们以为看见的新闻就是真相，其实不是的，真相藏在 K 线图里。"
     },
