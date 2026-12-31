@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-31T08:10:32+08:00",
+  "asOf": "2026-12-31T09:04:53+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,6 +86,20 @@
   ],
   "posts": [
     {
+      "id": "2138440381725319215",
+      "name": "Elon Musk",
+      "zh": "马斯克",
+      "username": "elonmusk",
+      "accountId": "elonmusk",
+      "text": "The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better. \n\nMakes sense to call it Grok 5. \n\nWe have opened up usage of Grok 5 beta to a select number of users for feedback on what rough edges still need to be addressed.",
+      "createdAt": "2026-12-31T01:01:31.000Z",
+      "url": "https://x.com/elonmusk/status/2138440381725319215",
+      "kind": "original",
+      "likes": 1027,
+      "reposts": 140,
+      "textZh": "新的 Grok 模型目前在一些 Tesla/SpaceX 真实场景工程基准测试中已经超越了所有公开发布的前沿模型，而且还在不断进步。\n\n称之为 Grok 5 是合理的。\n\n我们已向少数选定用户开放 Grok 5 beta 测试，以收集反馈，了解还有哪些不完善之处需要解决。"
+    },
+    {
       "id": "2138387477874213348",
       "name": "Elon Musk",
       "zh": "马斯克",
@@ -95,8 +109,8 @@
       "createdAt": "2026-12-30T21:31:18.000Z",
       "url": "https://x.com/elonmusk/status/2138387477874213348",
       "kind": "quote",
-      "likes": 7917,
-      "reposts": 1174,
+      "likes": 8704,
+      "reposts": 1290,
       "textZh": "💯 https://t.co/5M51aJXNHj"
     },
     {
@@ -109,8 +123,8 @@
       "createdAt": "2026-12-30T20:51:17.000Z",
       "url": "https://x.com/elonmusk/status/2138377405211246993",
       "kind": "quote",
-      "likes": 6274,
-      "reposts": 664,
+      "likes": 6921,
+      "reposts": 728,
       "textZh": "是的 https://t.co/ZddZwITCnl"
     },
     {
@@ -123,8 +137,8 @@
       "createdAt": "2026-12-30T18:15:39.000Z",
       "url": "https://x.com/elonmusk/status/2138338241606565984",
       "kind": "quote",
-      "likes": 11773,
-      "reposts": 1704,
+      "likes": 12549,
+      "reposts": 1805,
       "textZh": "记得认领你孩子的账户！ https://t.co/nLebxZp2KL"
     },
     {
@@ -137,8 +151,8 @@
       "createdAt": "2026-12-30T17:50:31.000Z",
       "url": "https://x.com/elonmusk/status/2138331916348661985",
       "kind": "original",
-      "likes": 12402,
-      "reposts": 794,
+      "likes": 13111,
+      "reposts": 817,
       "textZh": "我有点怀念 Dan O’Dowd 那些疯狂的胡言乱语了。他还活着吗？"
     },
     {
@@ -151,8 +165,8 @@
       "createdAt": "2026-12-30T17:40:29.000Z",
       "url": "https://x.com/elonmusk/status/2138329390882951476",
       "kind": "quote",
-      "likes": 8190,
-      "reposts": 934,
+      "likes": 8589,
+      "reposts": 979,
       "textZh": "💯 https://t.co/LOTOHOQqJL"
     },
     {
@@ -165,23 +179,9 @@
       "createdAt": "2026-12-30T17:36:29.000Z",
       "url": "https://x.com/elonmusk/status/2138328384832942308",
       "kind": "quote",
-      "likes": 11383,
-      "reposts": 899,
+      "likes": 12177,
+      "reposts": 960,
       "textZh": "特斯拉车主是最幸福的 ❤️ https://t.co/MnwDG32lTz"
-    },
-    {
-      "id": "2138327597641601030",
-      "name": "Elon Musk",
-      "zh": "马斯克",
-      "username": "elonmusk",
-      "accountId": "elonmusk",
-      "text": "NY Times is truly the worst piece of shit rag that has ever blighted the face of this Earth. \n\nIt deserves negative credibility.",
-      "createdAt": "2026-12-30T17:33:22.000Z",
-      "url": "https://x.com/elonmusk/status/2138327597641601030",
-      "kind": "original",
-      "likes": 148365,
-      "reposts": 15637,
-      "textZh": "《纽约时报》真是有史以来祸害这个地球的最糟糕的垃圾烂报。\n\n它的可信度理应是负数。"
     },
     {
       "id": "2138053329708281902",
@@ -193,8 +193,8 @@
       "createdAt": "2026-12-29T23:23:31.000Z",
       "url": "https://x.com/cz_binance/status/2138053329708281902",
       "kind": "quote",
-      "likes": 1139,
-      "reposts": 85,
+      "likes": 1149,
+      "reposts": 87,
       "textZh": "👀 https://t.co/LVNCULJOvt"
     },
     {
@@ -207,7 +207,7 @@
       "createdAt": "2026-12-29T14:05:58.000Z",
       "url": "https://x.com/cz_binance/status/2137913017744703832",
       "kind": "quote",
-      "likes": 1361,
+      "likes": 1373,
       "reposts": 146,
       "textZh": "一次比较私人的访谈。 https://t.co/7y8pZj0Umm"
     },
@@ -277,7 +277,7 @@
       "createdAt": "2026-12-24T10:49:58.000Z",
       "url": "https://x.com/cz_binance/status/2136051751610646696",
       "kind": "quote",
-      "likes": 9719,
+      "likes": 9720,
       "reposts": 1017,
       "textZh": "比特币 https://t.co/eBb7MBHP9H"
     },
@@ -291,8 +291,8 @@
       "createdAt": "2026-12-20T22:31:01.000Z",
       "url": "https://x.com/realDonaldTrump/status/2134778626931634644",
       "kind": "original",
-      "likes": 53408,
-      "reposts": 10401,
+      "likes": 53426,
+      "reposts": 10404,
       "textZh": "虚假且彻底腐败的新闻媒体拒绝报道，但过去几周是国会历史上最高效的立法会期之一。期待已久的法案、备受赞誉的两党改革，以及影响一代人的政策胜利，都已颁布实施。以下是要点：\n\n提名：\n\n参议院昨晚确认了其第 6 批整体打包的提名人选——共包括 103 项提名。\n\n在整个第 119 届国会期间，共有 734 名提名人获得确认——其中 80 名是第三条法官，包括 14 名巡回法院法官。\n\n在第 115 届国会，即特朗普总统第一任期的头两年，共有 715 名提名人获得确认，其中 75% 是通过一致同意（没有记录在案的全体表决）通过的。\n\n在本届国会，734 名中有 16 名通过一致同意，仅占全部提名人的略高于 2%。\n\n尽管遭遇前所未有的阻挠，本届国会确认的特朗普提名人仍多于特朗普 1.0 的头两年。\n\n在唐纳德·J·特朗普担任总统的六年里，共有 322 名法官获得确认，占现任司法系统的三分之一，是我国历史上现任人数最多的。\n\n在第 119 届国会，司法提名的处理和确认速度是罗纳德·里根总统以来最快的。\n\n参议院已确认的司法空缺填补水平是 1977 年以来最高的。换句话说，截至目前，待填补的司法空缺处于半个世纪以来的最低水平。尽管米奇·麦康奈尔、汤姆·蒂利斯、比尔·卡西迪、约翰·科宁、苏珊·柯林斯和丽莎·穆尔科斯基不断骚扰、唱衰、拖延，一心想要失败，但这一切仍然实现了。\n\n通过的重要立法包括：\n\n许可改革立法，已经谈判了 25 年多，一直没有通过的可能——我们以两党合作的方式完整地推动它获得通过，削减繁文缛节，加快关键基础设施项目，让美国再次大兴建设。\n\n医疗保健：通过了两党医疗立法，提高医疗价格透明度，并改革药品福利管理中间商的经营方式等。\n\n《美丽美国法案》：以两党合作方式通过，在两年内向我们的国家公园、公共土地和户外休闲基础设施投资 36 亿美元。\n\n《凯莉法》：要求法院签发终身禁止接触令，保护联邦暴力重罪和性犯罪的受害者。\n\n《培育未来法案》：实现了一项由第一夫人梅拉尼娅·特朗普倡导的重大两党胜利，使寄养项目现代化，并扩大即将离开寄养体系的年轻人在住房、教育、职业培训和支持方面的机会。\n\n大学体育：通过了《保护大学体育法》，确立全国性规则，为大学体育带来更大的稳定性、公平性和问责。\n\n《外国情报监视法》第 702 条：确保这项关键的国家安全和情报授权获得两党延期，保护我们发现和挫败针对美国的外国威胁的能力。\n\nTCAVA：通过了《理查德·斯塔少校关爱美国退伍军人法》，推出包含 60 多项退伍军人优先事项的一揽子方案，加强福利和医疗可及性。\n\n农业法案：推动通过了自特朗普总统第一任期以来首个全面的五年期农业法案，为美国农民和牧场主提供长期确定性。这项两党立法加强了农业安全网、对农村发展和保护的投资，支持国内能源生产，等等。\n\n2027 财年持续拨款决议：凭借总统的领导力和谈判能力，特朗普政府成功避免了又一次政府停摆，并确保联邦政府获得持续拨款…"
     },
     {
@@ -305,8 +305,8 @@
       "createdAt": "2026-12-30T11:30:00.000Z",
       "url": "https://x.com/justinsuntron/status/2138236156324274388",
       "kind": "quote",
-      "likes": 80,
-      "reposts": 10,
+      "likes": 81,
+      "reposts": 11,
       "textZh": "Kimi K3.2 Flash 登陆 @BAI_AGI。 https://t.co/HcETxJgZNT"
     },
     {
@@ -319,7 +319,7 @@
       "createdAt": "2026-12-30T10:52:03.000Z",
       "url": "https://x.com/justinsuntron/status/2138226602639278244",
       "kind": "quote",
-      "likes": 308,
+      "likes": 314,
       "reposts": 28,
       "textZh": "2027 年会有更多进步 https://t.co/zr8jD7sqcN"
     },
@@ -361,7 +361,7 @@
       "createdAt": "2026-12-30T04:04:36.000Z",
       "url": "https://x.com/justinsuntron/status/2138124066888548615",
       "kind": "quote",
-      "likes": 160,
+      "likes": 162,
       "reposts": 18,
       "textZh": "TRON 上的交易笔数已超过 167 亿。🔻 https://t.co/4A3UmySN9z"
     },
@@ -376,7 +376,7 @@
       "url": "https://x.com/justinsuntron/status/2137887926231183871",
       "kind": "quote",
       "likes": 468,
-      "reposts": 56,
+      "reposts": 57,
       "textZh": "2026 很精彩，2027 会更精彩 https://t.co/BBC0mZ0HkW"
     },
     {
@@ -403,8 +403,8 @@
       "createdAt": "2026-12-30T21:15:25.000Z",
       "url": "https://x.com/saylor/status/2138383479155069167",
       "kind": "original",
-      "likes": 1944,
-      "reposts": 165,
+      "likes": 2162,
+      "reposts": 180,
       "textZh": "在过去 30 个交易日里，比特币下跌了 24%，而 Stretch ($STRC) 在不计股息的情况下上涨了 0.5%。STRC 在 12 月 30 日收于 $99.21，是这段时期内的最高收盘价。这就是数字资本与数字信贷之间的区别。 https://t.co/Io1lWFbSRn"
     },
     {
@@ -417,8 +417,8 @@
       "createdAt": "2026-12-30T15:34:55.000Z",
       "url": "https://x.com/saylor/status/2138297789599936755",
       "kind": "original",
-      "likes": 4626,
-      "reposts": 279,
+      "likes": 4772,
+      "reposts": 286,
       "textZh": "我希望 AI 能给我们带来曲速引擎、时间机器、传送装置和量子计算机。不过我并不抱太大指望。"
     },
     {
@@ -431,8 +431,8 @@
       "createdAt": "2026-12-29T13:51:59.000Z",
       "url": "https://x.com/saylor/status/2137909498056466525",
       "kind": "original",
-      "likes": 4795,
-      "reposts": 492,
+      "likes": 4816,
+      "reposts": 493,
       "textZh": "每个人都想要一枚比特币 🟠 https://t.co/XWIyqXycOn"
     },
     {
@@ -445,7 +445,7 @@
       "createdAt": "2026-12-28T23:07:41.000Z",
       "url": "https://x.com/saylor/status/2137686956645700033",
       "kind": "original",
-      "likes": 3204,
+      "likes": 3205,
       "reposts": 297,
       "textZh": "信贷本应让你因承担的风险而获得回报。过去一年，这七只信贷 ETF 没有一只跑赢单纯持有短期国债，其中五只还亏了钱。$STRC 的回报率最高，为 11.2%，收益率也最高，并且是唯一夏普比率为正的。Stretch 为你承担的风险提供了回报。 https://t.co/9QvePoSKCW"
     },
@@ -501,7 +501,7 @@
       "createdAt": "2026-12-28T13:03:42.000Z",
       "url": "https://x.com/ColeMacro/status/2137534961351794835",
       "kind": "original",
-      "likes": 2059,
+      "likes": 2061,
       "reposts": 192,
       "textZh": "Strive 以 460 万美元购入 94 枚 $BTC，平均成本为每枚比特币 48,344 美元，总持仓达到 ₿44,444。\n\n$ASST $SATA $SATS https://t.co/hmI47mcxaN"
     },
@@ -515,7 +515,7 @@
       "createdAt": "2026-12-27T13:08:50.000Z",
       "url": "https://x.com/ColeMacro/status/2137173863171797128",
       "kind": "original",
-      "likes": 2367,
+      "likes": 2369,
       "reposts": 188,
       "textZh": "2026 年的最后一个圆点。 https://t.co/KfEYXsTtkF"
     },
@@ -557,7 +557,7 @@
       "createdAt": "2026-12-24T19:03:55.000Z",
       "url": "https://x.com/ColeMacro/status/2136176058588401982",
       "kind": "original",
-      "likes": 1404,
+      "likes": 1403,
       "reposts": 96,
       "textZh": "本着圣诞精神，“最快的马”这一说法就此退役。\n\n2027–2029 年将是“最快的火箭”的年代。\n\n我们在跑一场马拉松，并且打算全程冲刺。\n\n各位，圣诞快乐！"
     },
@@ -599,8 +599,8 @@
       "createdAt": "2026-12-30T18:20:52.000Z",
       "url": "https://x.com/TheMarketMemo/status/2138339555006677462",
       "kind": "original",
-      "likes": 293,
-      "reposts": 28,
+      "likes": 349,
+      "reposts": 35,
       "textZh": "如果你盼望 2027 年美股有一波像样的牛市行情，你需要关注两个重要迹象：\n1. 美元指数需要走弱（最好低于100）。\n2. 两年期美债利率需要走弱（最好低于3.5%）。\n\n简言之，看不到这两个迹象，就看不到牛市。 https://t.co/VkZVys8cDP"
     },
     {
@@ -613,7 +613,7 @@
       "createdAt": "2026-12-30T18:08:38.000Z",
       "url": "https://x.com/TheMarketMemo/status/2138336476358132077",
       "kind": "original",
-      "likes": 88,
+      "likes": 111,
       "reposts": 5,
       "textZh": "人们以为看见的新闻就是真相，其实不是的，真相藏在 K 线图里。"
     },
@@ -753,8 +753,8 @@
       "createdAt": "2026-12-18T04:02:09.000Z",
       "url": "https://x.com/Jackyi_ld/status/2133774793975685617",
       "kind": "original",
-      "likes": 162,
-      "reposts": 5,
+      "likes": 163,
+      "reposts": 6,
       "textZh": "比特币最终涨到多少很难预测，下一轮牛市行情涨到20万左右问题不大，所以熊市阶梯式往下抄底定投，收益回报风险比是非常不错的，同时牛市来临的时刻，右侧做点操作还是最佳投资资产之一，但是已经不合适再All IN加密资产了，现在全球资产都在链上交易，还有很多火箭式增长的AI股机会。"
     },
     {
