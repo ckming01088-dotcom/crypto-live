@@ -1,5 +1,5 @@
 {
-  "asOf": "2027-01-02T20:08:04+08:00",
+  "asOf": "2027-01-02T21:04:52+08:00",
   "source": "X 公开帖快照（含中文译文）",
   "accounts": [
     {
@@ -86,102 +86,102 @@
   ],
   "posts": [
     {
-      "id": "2139331627939516816",
+      "id": "2139346874515521562",
       "name": "Elon Musk",
       "zh": "马斯克",
       "username": "elonmusk",
       "accountId": "elonmusk",
-      "text": "Grok 5 https://t.co/gX9FEG1s0p",
-      "createdAt": "2027-01-02T12:03:01.000Z",
-      "url": "https://x.com/elonmusk/status/2139331627939516816",
+      "text": "And significant improvements to Grok land this week https://t.co/XPiRMLj1rP",
+      "createdAt": "2027-01-02T13:03:36.000Z",
+      "url": "https://x.com/elonmusk/status/2139346874515521562",
       "kind": "quote",
-      "likes": 451,
-      "reposts": 69,
-      "textZh": "Grok 5 https://t.co/gX9FEG1s0p"
+      "likes": 141,
+      "reposts": 12,
+      "textZh": "而且 Grok 本周还将迎来重大改进 https://t.co/XPiRMLj1rP"
     },
     {
-      "id": "2139330887271731278",
+      "id": "2139345700580122696",
       "name": "Elon Musk",
       "zh": "马斯克",
       "username": "elonmusk",
       "accountId": "elonmusk",
-      "text": "Grok 5 https://t.co/MxocPFD7n7",
-      "createdAt": "2027-01-02T12:00:05.000Z",
-      "url": "https://x.com/elonmusk/status/2139330887271731278",
+      "text": "Grok 5 rolling out to our Ultra plan subscribers. As promised, Ultra subscribers get early access. https://t.co/2cLaCCCHkA",
+      "createdAt": "2027-01-02T12:58:56.000Z",
+      "url": "https://x.com/elonmusk/status/2139345700580122696",
       "kind": "quote",
-      "likes": 453,
-      "reposts": 55,
-      "textZh": "Grok 5 https://t.co/MxocPFD7n7"
+      "likes": 909,
+      "reposts": 87,
+      "textZh": "Grok 5 正在向我们的 Ultra 套餐订阅用户推出。正如承诺的那样，Ultra 订阅用户可以提前体验。 https://t.co/2cLaCCCHkA"
     },
     {
-      "id": "2139330748486177215",
+      "id": "2139344643665924589",
       "name": "Elon Musk",
       "zh": "马斯克",
       "username": "elonmusk",
       "accountId": "elonmusk",
-      "text": "Grok 5 takes things to a new level https://t.co/lJG7Tgrqyw",
-      "createdAt": "2027-01-02T11:59:31.000Z",
-      "url": "https://x.com/elonmusk/status/2139330748486177215",
+      "text": "This Grok game is in an RSI loop. It learns and improves based on user interactions. https://t.co/WyUXPCeJwQ",
+      "createdAt": "2027-01-02T12:54:44.000Z",
+      "url": "https://x.com/elonmusk/status/2139344643665924589",
       "kind": "quote",
-      "likes": 598,
-      "reposts": 76,
-      "textZh": "Grok 5 将这一切提升到了新的水平 https://t.co/lJG7Tgrqyw"
+      "likes": 550,
+      "reposts": 79,
+      "textZh": "这款 Grok 游戏正处于 RSI 循环中。它会根据用户的互动不断学习和改进。 https://t.co/WyUXPCeJwQ"
     },
     {
-      "id": "2139248704855105693",
+      "id": "2139341806425047405",
       "name": "Elon Musk",
       "zh": "马斯克",
       "username": "elonmusk",
       "accountId": "elonmusk",
-      "text": "You can play this even on your phone via the web browser https://t.co/zZiUcnFZt1",
-      "createdAt": "2027-01-02T06:33:31.000Z",
-      "url": "https://x.com/elonmusk/status/2139248704855105693",
+      "text": "As I was saying https://t.co/MFdxS1q949",
+      "createdAt": "2027-01-02T12:43:28.000Z",
+      "url": "https://x.com/elonmusk/status/2139341806425047405",
       "kind": "quote",
-      "likes": 4850,
-      "reposts": 478,
-      "textZh": "你甚至可以通过网页浏览器在手机上玩这个游戏 https://t.co/zZiUcnFZt1"
+      "likes": 2339,
+      "reposts": 207,
+      "textZh": "正如我刚才所说 https://t.co/MFdxS1q949"
     },
     {
-      "id": "2139247912454386114",
+      "id": "2139341009758683626",
       "name": "Elon Musk",
       "zh": "马斯克",
       "username": "elonmusk",
       "accountId": "elonmusk",
-      "text": "Jacob knows what he’s talking about https://t.co/KWndRyF7Tf",
-      "createdAt": "2027-01-02T06:30:22.000Z",
-      "url": "https://x.com/elonmusk/status/2139247912454386114",
+      "text": "Grok 5 is the least benchmaxxed model https://t.co/GJnzozffPq",
+      "createdAt": "2027-01-02T12:40:18.000Z",
+      "url": "https://x.com/elonmusk/status/2139341009758683626",
       "kind": "quote",
-      "likes": 7188,
-      "reposts": 476,
-      "textZh": "Jacob 说得很在行 https://t.co/KWndRyF7Tf"
+      "likes": 1181,
+      "reposts": 129,
+      "textZh": "Grok 5 是最不为刷基准测试而优化的模型 https://t.co/GJnzozffPq"
     },
     {
-      "id": "2139247609579757598",
+      "id": "2139338342093205698",
       "name": "Elon Musk",
       "zh": "马斯克",
       "username": "elonmusk",
       "accountId": "elonmusk",
-      "text": "Grok 5 https://t.co/Ws1ZfLBg0N",
-      "createdAt": "2027-01-02T06:29:10.000Z",
-      "url": "https://x.com/elonmusk/status/2139247609579757598",
-      "kind": "quote",
-      "likes": 6158,
-      "reposts": 386,
-      "textZh": "Grok 5 https://t.co/Ws1ZfLBg0N"
+      "text": "This Grok-made game works even in the browser of your phone!\n\nhttps://t.co/UjkrrmTmVk",
+      "createdAt": "2027-01-02T12:29:42.000Z",
+      "url": "https://x.com/elonmusk/status/2139338342093205698",
+      "kind": "original",
+      "likes": 1868,
+      "reposts": 210,
+      "textZh": "这款由 Grok 制作的游戏甚至能在你手机的浏览器上运行！\n\nhttps://t.co/UjkrrmTmVk"
     },
     {
-      "id": "2139246154911248434",
+      "id": "2139335166283944207",
       "name": "Elon Musk",
       "zh": "马斯克",
       "username": "elonmusk",
       "accountId": "elonmusk",
-      "text": "Grok 5 https://t.co/VL9i4R6cd0",
-      "createdAt": "2027-01-02T06:23:23.000Z",
-      "url": "https://x.com/elonmusk/status/2139246154911248434",
+      "text": "Grok 5 achieves #1 position on long, complex coding tasks https://t.co/f2khbX70aC",
+      "createdAt": "2027-01-02T12:17:05.000Z",
+      "url": "https://x.com/elonmusk/status/2139335166283944207",
       "kind": "quote",
-      "likes": 4378,
-      "reposts": 401,
-      "textZh": "Grok 5 https://t.co/VL9i4R6cd0"
+      "likes": 2799,
+      "reposts": 260,
+      "textZh": "Grok 5 在长周期、复杂的编程任务中排名第一 https://t.co/f2khbX70aC"
     },
     {
       "id": "2138629600372818354",
@@ -193,8 +193,8 @@
       "createdAt": "2026-12-31T13:33:25.000Z",
       "url": "https://x.com/cz_binance/status/2138629600372818354",
       "kind": "original",
-      "likes": 28509,
-      "reposts": 1628,
+      "likes": 28595,
+      "reposts": 1629,
       "textZh": "今年剩下的时间里，我不会再买入加密货币了。"
     },
     {
@@ -207,7 +207,7 @@
       "createdAt": "2026-12-31T11:54:57.000Z",
       "url": "https://x.com/cz_binance/status/2138604822605762664",
       "kind": "quote",
-      "likes": 3471,
+      "likes": 3474,
       "reposts": 239,
       "textZh": "新年快乐！ https://t.co/YHZ6gwj0Le"
     },
@@ -221,7 +221,7 @@
       "createdAt": "2026-12-29T23:23:31.000Z",
       "url": "https://x.com/cz_binance/status/2138053329708281902",
       "kind": "quote",
-      "likes": 1308,
+      "likes": 1309,
       "reposts": 95,
       "textZh": "👀 https://t.co/LVNCULJOvt"
     },
@@ -235,7 +235,7 @@
       "createdAt": "2026-12-29T14:05:58.000Z",
       "url": "https://x.com/cz_binance/status/2137913017744703832",
       "kind": "quote",
-      "likes": 1488,
+      "likes": 1489,
       "reposts": 157,
       "textZh": "一次比较私人的访谈。 https://t.co/7y8pZj0Umm"
     },
@@ -263,8 +263,8 @@
       "createdAt": "2026-12-26T18:29:14.000Z",
       "url": "https://x.com/cz_binance/status/2136892108736966989",
       "kind": "quote",
-      "likes": 5040,
-      "reposts": 424,
+      "likes": 5042,
+      "reposts": 426,
       "textZh": "👀 https://t.co/LrlPs06hY0"
     },
     {
@@ -291,8 +291,8 @@
       "createdAt": "2027-01-01T23:23:52.000Z",
       "url": "https://x.com/realDonaldTrump/status/2139140581850783795",
       "kind": "original",
-      "likes": 270287,
-      "reposts": 44431,
+      "likes": 277352,
+      "reposts": 45601,
       "textZh": "美利坚合众国总统唐纳德·J·特朗普声明\n\n今晚，美国对伊朗伊斯兰共和国发动了导弹、空中和无人机袭击，这种规模的袭击在现代军事时代极为罕见。这本该由前几任总统早早完成，但他们没有一个有勇气或意愿这样做！伊朗对美国和其他国家长期且持续的攻击已经持续了 47 年。在此期间，数千名美国士兵被杀害，更不用说还有大量士兵和其他人被伊朗最喜欢的武器——路边炸弹（简易爆炸装置）——所残害。由于伊朗及其领导层，尤其是卡西姆·苏莱曼尼将军，成千上万的人失去了腿或手臂，或遭受了极其严重的创伤，他们的生活被伊朗愤怒且彻头彻尾的暴力行径摧毁。最重要的是，在我们伟大的 B-2 轰炸机于 2025 年 6 月 21 日至 22 日的“午夜铁锤”行动中对伊朗发动袭击之前，伊朗距离拥有核武器只有几周时间。此外，非常重要的一点是，我们终止了巴拉克·侯赛因·奥巴马的《伊朗核问题全面协议》（JCPOA），或者如一些人所称，“美国向伊朗核投降法案”。\n\n近几个月来，伊朗愈发肆无忌惮的行为包括——针对总统、其内阁成员、美国国会议员、他们的家人以及我军人员策划大规模致命阴谋和暗杀行动；迅速研发化学武器，包括计划在大型人口密集区散布气溶胶化芬太尼；对全球航运和世界贸易的攻击不断升级，包括在霍尔木兹海峡布雷并封锁该海峡，以制造全球石油和能源短缺；重新推进获取核武器；计划利用遍布西方的圣战组织小组发动恐怖袭击；寻求能够打击西方国家首都的更远程导弹；研发可以走私给全球各地恐怖分子的攻击型无人机；以及最近，已有 75,000 名伊朗抗议者被杀害，还有更多人遭到凶残和不公正的监禁。\n\n我敦促国会和世界各国查阅我最近解密的具体情报。看过之后，所有人都会清楚地看到，我负有采取行动的绝对责任。伊朗伊斯兰革命卫队（IRGC）是全球伊斯兰恐怖主义的源头，他们极其渴望杀死我们所有人。必须根除这个“毒瘤”。它祸害世界的时间太久了，始于 1979 年冲入美国大使馆并将我们的外交人员扣为人质，随后是 1983 年轰炸我们伟大的海军陆战队员（造成 241 人死亡），以及 2000 年轰炸“科尔”号驱逐舰，造成 17 名美国人死亡。\n\n从那时起，这些宗教狂热分子就在整个中东散播混乱、死亡和破坏，并且致力于变得更加危险。最重要的是，这个世界上最大的恐怖主义支持国永远不能拥有核武器。外交途径曾被给予过机会，而且是很多很多次。“最高领袖”和伊朗伊斯兰革命卫队浪费了多次谈判达成公平公正协议的尝试，此外还在此过程中违背了无数承诺。\n\n请以此声明表明：如果伊朗以任何方式、任何形式攻击该地区的能源设施，伊朗自身的能源设施以及其他伊朗基础设施和经济组成部分将被同时彻底摧毁！在伊朗进行了数十年的谋杀、恐怖活动和勒索之后，漫长的等待结束了。最重要的是，伊朗永远不会拥有核武器！唐纳德·J·特朗普总统"
     },
     {
@@ -305,8 +305,8 @@
       "createdAt": "2026-12-20T22:31:01.000Z",
       "url": "https://x.com/realDonaldTrump/status/2134778626931634644",
       "kind": "original",
-      "likes": 55112,
-      "reposts": 10657,
+      "likes": 55144,
+      "reposts": 10666,
       "textZh": "虚假且彻底腐败的新闻媒体拒绝报道，但过去几周是国会历史上最高效的立法会期之一。期待已久的法案、备受赞誉的两党改革，以及影响一代人的政策胜利，都已颁布实施。以下是要点：\n\n提名：\n\n参议院昨晚确认了其第 6 批整体打包的提名人选——共包括 103 项提名。\n\n在整个第 119 届国会期间，共有 734 名提名人获得确认——其中 80 名是第三条法官，包括 14 名巡回法院法官。\n\n在第 115 届国会，即特朗普总统第一任期的头两年，共有 715 名提名人获得确认，其中 75% 是通过一致同意（没有记录在案的全体表决）通过的。\n\n在本届国会，734 名中有 16 名通过一致同意，仅占全部提名人的略高于 2%。\n\n尽管遭遇前所未有的阻挠，本届国会确认的特朗普提名人仍多于特朗普 1.0 的头两年。\n\n在唐纳德·J·特朗普担任总统的六年里，共有 322 名法官获得确认，占现任司法系统的三分之一，是我国历史上现任人数最多的。\n\n在第 119 届国会，司法提名的处理和确认速度是罗纳德·里根总统以来最快的。\n\n参议院已确认的司法空缺填补水平是 1977 年以来最高的。换句话说，截至目前，待填补的司法空缺处于半个世纪以来的最低水平。尽管米奇·麦康奈尔、汤姆·蒂利斯、比尔·卡西迪、约翰·科宁、苏珊·柯林斯和丽莎·穆尔科斯基不断骚扰、唱衰、拖延，一心想要失败，但这一切仍然实现了。\n\n通过的重要立法包括：\n\n许可改革立法，已经谈判了 25 年多，一直没有通过的可能——我们以两党合作的方式完整地推动它获得通过，削减繁文缛节，加快关键基础设施项目，让美国再次大兴建设。\n\n医疗保健：通过了两党医疗立法，提高医疗价格透明度，并改革药品福利管理中间商的经营方式等。\n\n《美丽美国法案》：以两党合作方式通过，在两年内向我们的国家公园、公共土地和户外休闲基础设施投资 36 亿美元。\n\n《凯莉法》：要求法院签发终身禁止接触令，保护联邦暴力重罪和性犯罪的受害者。\n\n《培育未来法案》：实现了一项由第一夫人梅拉尼娅·特朗普倡导的重大两党胜利，使寄养项目现代化，并扩大即将离开寄养体系的年轻人在住房、教育、职业培训和支持方面的机会。\n\n大学体育：通过了《保护大学体育法》，确立全国性规则，为大学体育带来更大的稳定性、公平性和问责。\n\n《外国情报监视法》第 702 条：确保这项关键的国家安全和情报授权获得两党延期，保护我们发现和挫败针对美国的外国威胁的能力。\n\nTCAVA：通过了《理查德·斯塔少校关爱美国退伍军人法》，推出包含 60 多项退伍军人优先事项的一揽子方案，加强福利和医疗可及性。\n\n农业法案：推动通过了自特朗普总统第一任期以来首个全面的五年期农业法案，为美国农民和牧场主提供长期确定性。这项两党立法加强了农业安全网、对农村发展和保护的投资，支持国内能源生产，等等。\n\n2027 财年持续拨款决议：凭借总统的领导力和谈判能力，特朗普政府成功避免了又一次政府停摆，并确保联邦政府获得持续拨款…"
     },
     {
@@ -319,8 +319,8 @@
       "createdAt": "2027-01-01T14:05:26.000Z",
       "url": "https://x.com/justinsuntron/status/2139000046301721075",
       "kind": "original",
-      "likes": 183,
-      "reposts": 27,
+      "likes": 188,
+      "reposts": 28,
       "textZh": "纳斯达克上市公司 Tron Inc.（@TRON_INC）的股票代币 TRONt，现已在 https://t.co/hyzXY4oio4 上交易。\n\n这是 Tron Inc. 的一小步，却是 TRON 区块链的一大步。\n\n更多代币化美股即将登陆 https://t.co/hyzXY4oio4。敬请关注。 https://t.co/A04APqaLR9"
     },
     {
@@ -333,7 +333,7 @@
       "createdAt": "2027-01-01T14:01:35.000Z",
       "url": "https://x.com/justinsuntron/status/2138999076456661439",
       "kind": "original",
-      "likes": 129,
+      "likes": 134,
       "reposts": 19,
       "textZh": "纳斯达克上市公司 Tron Inc. 的股票代币 TRONt，现在可以在 https://t.co/zXoRmurPdh 上交易了。@TRON_INC \n\n这是 Tron Inc. 的一小步，却是整个波场区块链的一大步。\n\n接下来，越来越多的美股代币化现货将陆续登陆 https://t.co/zXoRmurPdh，请大家多多关注。\n\n合约：TCz9xAap1MC63SAj2CGcsGMxdevi6JTnzi"
     },
@@ -347,8 +347,8 @@
       "createdAt": "2027-01-01T10:34:00.000Z",
       "url": "https://x.com/justinsuntron/status/2138946839588327797",
       "kind": "original",
-      "likes": 322,
-      "reposts": 69,
+      "likes": 323,
+      "reposts": 70,
       "textZh": "TRON 官方：JustGas 正式上线。\n\n我们 2027 年的首个重磅发布，让在 TRON 上转账 USDT 便宜了许多。\n\n直接燃烧 TRX，每次转账约需 6.5 TRX。使用 JustGas，约需 1.3 TRX。\n\n费用降低了 80%。\n\n我们刚刚将能量价格从 36 sun 降至 20 sun。\n\n无需质押，无需等待，超过 18 亿能量随时可用。\n\n需要 Gas？就用 JustGas。\n\n官方网站：https://t.co/v5dTNyRvkN"
     },
     {
@@ -361,7 +361,7 @@
       "createdAt": "2027-01-01T10:31:58.000Z",
       "url": "https://x.com/justinsuntron/status/2138946327522214270",
       "kind": "original",
-      "likes": 407,
+      "likes": 408,
       "reposts": 55,
       "textZh": "【波场官方】2027 开年重磅：全新服务 JustGas 正式上线！\n\n官方网址：https://t.co/v5dTNyQXvf\n\n在波场上转一笔 USDT，直接烧 TRX 大约要 6.5 个，在 JustGas 买能量只要 1.3 个，省 80%！\n\n能量单价从 36 sun 直降到 20 sun。不用质押，买完就能用，18 亿多能量，敞开供应。\n\n这是波场新年的第一项惠民服务。走过路过，不要错过。\n\n转 USDT，先上 JustGas。"
     },
@@ -375,8 +375,8 @@
       "createdAt": "2027-01-01T10:30:00.000Z",
       "url": "https://x.com/justinsuntron/status/2138945830438457680",
       "kind": "quote",
-      "likes": 48,
-      "reposts": 10,
+      "likes": 49,
+      "reposts": 11,
       "textZh": "获奖团队如何领取和分配奖金。 #JustinSunPrize https://t.co/EOXYvqB3uR"
     },
     {
@@ -403,8 +403,8 @@
       "createdAt": "2027-01-01T05:25:59.000Z",
       "url": "https://x.com/justinsuntron/status/2138869321522979130",
       "kind": "quote",
-      "likes": 134,
-      "reposts": 9,
+      "likes": 136,
+      "reposts": 10,
       "textZh": "这是 tron 的一小步 https://t.co/jkTVRlaLQ1"
     },
     {
@@ -417,8 +417,8 @@
       "createdAt": "2026-12-31T21:27:52.000Z",
       "url": "https://x.com/saylor/status/2138749001256050808",
       "kind": "original",
-      "likes": 3915,
-      "reposts": 393,
+      "likes": 3943,
+      "reposts": 398,
       "textZh": "Stretch ($STRC) 在 2026 年赢得了三冠王，含股息回报率为 12.3%，跑赢了所有同类数字信贷产品、所有信贷 ETF 基准，以及我们追踪的所有资产类别，包括房地产、纳斯达克 100 指数、标普 500 指数、债券、黄金和比特币。新年快乐。 https://t.co/FaKYxKVhfs"
     },
     {
@@ -431,8 +431,8 @@
       "createdAt": "2026-12-31T18:20:47.000Z",
       "url": "https://x.com/saylor/status/2138701919799701858",
       "kind": "original",
-      "likes": 6819,
-      "reposts": 530,
+      "likes": 6875,
+      "reposts": 535,
       "textZh": "我在每一个底部都会买入比特币。 https://t.co/SZpx07IGku"
     },
     {
@@ -445,7 +445,7 @@
       "createdAt": "2026-12-31T15:07:25.000Z",
       "url": "https://x.com/saylor/status/2138653257073336432",
       "kind": "original",
-      "likes": 2588,
+      "likes": 2591,
       "reposts": 219,
       "textZh": "如果每天都是发薪日，会怎样？ $STRC https://t.co/5npUAkhWx6"
     },
@@ -473,8 +473,8 @@
       "createdAt": "2026-12-30T15:34:55.000Z",
       "url": "https://x.com/saylor/status/2138297789599936755",
       "kind": "original",
-      "likes": 6845,
-      "reposts": 377,
+      "likes": 6847,
+      "reposts": 378,
       "textZh": "我希望 AI 能给我们带来曲速引擎、时间机器、传送装置和量子计算机。不过我并不抱太大指望。"
     },
     {
@@ -515,8 +515,8 @@
       "createdAt": "2027-01-01T18:05:28.000Z",
       "url": "https://x.com/ColeMacro/status/2139060453024354507",
       "kind": "quote",
-      "likes": 368,
-      "reposts": 32,
+      "likes": 376,
+      "reposts": 33,
       "textZh": "熊市是埋头建设的时候。\n\n这个视频是一个很好的概述，值得花时间观看。它详细介绍了 Strive 充实的 2026 年，这一年为我们公司未来多年的发展奠定了基础。\n\n$ASST $SATA $SATS https://t.co/A2VvcjPNR7"
     },
     {
@@ -529,8 +529,8 @@
       "createdAt": "2026-12-31T22:57:36.000Z",
       "url": "https://x.com/ColeMacro/status/2138771581044392081",
       "kind": "original",
-      "likes": 679,
-      "reposts": 67,
+      "likes": 682,
+      "reposts": 68,
       "textZh": "比特币是衡量收益的基准门槛，而 $ASST 在 2026 年熊市中跑赢了这一门槛。\n\n期待看到我们约 97% 的放大比率在牛市中的表现。新年快乐！ https://t.co/D0ON7vKgvg"
     },
     {
@@ -627,7 +627,7 @@
       "createdAt": "2027-01-02T01:14:01.000Z",
       "url": "https://x.com/TheMarketMemo/status/2139168301414768767",
       "kind": "original",
-      "likes": 170,
+      "likes": 174,
       "reposts": 5,
       "textZh": "美伊战事再起，2027 年恐怕开局不利。市场再一次走在基本面（事件）之前。学会看图很重要‼️ https://t.co/rse7XLVFyz"
     },
@@ -641,8 +641,8 @@
       "createdAt": "2027-01-02T00:57:05.000Z",
       "url": "https://x.com/TheMarketMemo/status/2139164041931366609",
       "kind": "original",
-      "likes": 430,
-      "reposts": 67,
+      "likes": 436,
+      "reposts": 68,
       "textZh": "一些市场经验，2027 年依然适用：\n\n> 基本面与图形要结合运用。\n> 交易失败时，不要摊低成本。\n> 不要与趋势做对。\n> 一档下跌 50% 的股票，还可能再跌 50%。\n> 优秀的公司，也可能是糟糕的股票。\n> 持续新高，并不代表应该卖出，反之亦然。\n> 不能单靠本益比来衡量价值。\n> 部位规模与选股同样重要。\n> 绝不可让 YouTube 或 X 上的某个网红来决定你的投资。\n> 犯错无可避免。认错，还是继续错下去，则是你的选择。\n> 绝不可将失败的交易变成长期投资。\n> 不要对任何股票产生情感上的执着。\n> 学会做风险对冲，而不是在下跌中硬抗。\n> 长期持续投资具备优胜劣汰机制的大盘指数ETF，是普通投资者最容易积累财富的方式。\n\n市场不会因为你信仰执着就奖励你。它奖励的是做出好的决策，并做好风险管理。"
     },
     {
@@ -655,7 +655,7 @@
       "createdAt": "2027-01-01T16:49:56.000Z",
       "url": "https://x.com/TheMarketMemo/status/2139041446141555152",
       "kind": "original",
-      "likes": 327,
+      "likes": 333,
       "reposts": 0,
       "textZh": "祝大家新年快乐！2027 年开始，年年都有正收益！"
     },
@@ -669,7 +669,7 @@
       "createdAt": "2027-01-01T16:22:59.000Z",
       "url": "https://x.com/TheMarketMemo/status/2139034663846920304",
       "kind": "original",
-      "likes": 122,
+      "likes": 123,
       "reposts": 6,
       "textZh": "来自我之前笔记中的一个推测：\n\n为了维护美元霸权，并实现美国全球地位的战略收缩，华盛顿、五角大楼和美联储将共同长期维持一种局面：高通胀、紧缩政策、强势美元。\n\n如果这个逻辑成立，特朗普那些“疯狂”的举动就突然说得通了。\n\n切断对乌克兰的支持。对所有人发动关税战。与伊朗开战。突袭委内瑞拉。轰炸古巴。提高铜关税。\n\n这一切都不是随意的。它们在内在逻辑上完全一致——而且既服务于美国的国家利益，也服务于特朗普家族。"
     },
